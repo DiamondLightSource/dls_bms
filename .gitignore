@@ -55,6 +55,7 @@ cov.xml
 
 # Sphinx documentation
 docs/_build/
+build
 
 # PyBuilder
 target/
@@ -65,3 +66,6 @@ target/
 /lightweight-venv/
 /installed.files
 
+# test output
+tests/BMS-EPICS-2020-04-24-result.csv
+tests/BMS-EPICS-2020-04-24.err
