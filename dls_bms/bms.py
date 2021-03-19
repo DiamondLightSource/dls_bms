@@ -1,0 +1,940 @@
+"""Utility methods to support BMS automation"""
+import sys
+import re
+import csv
+from pathlib import Path
+from os import access, R_OK
+from dls_bms.macro import Macro
+from configobj import ConfigObj
+
+existing = [
+    'SV20I-BM-CR-01:TEMP',
+    'SV20I-BM-CR-01:SAT',
+    'SV-BM-CHILL-04:ENABLE',
+    'SV-BM-CH1-01:BAC:DSP:TEMP:COND:RET',
+]
+new = [
+    'SV20I-BM-IP1C-01:ICR2:INPUTS:CR2RMT',
+    'SV20I-BM-IP1C-01:ICR2:INPUTS:CR2SAT',
+    'SV-BM-CHILL-01:C4ENA',
+    'SV-BM-CH1-01:IO_DSPTCDSIN',
+]
+macros = ['$(SYS)', '$(CHILL)', '$(PUMPEVE)']
+IFM_FILE_TYPE = 1
+MASTER_FILE_TYPE = 2
+MAX_LENGTH = 60
+NONE = 'None'
+masterPvNames = []
+OBJECT_TYPE = -99
+DESCRIPTION = -99
+UNIT_CODE = -99
+ACTIVE_TEXT = -99
+INACTIVE_TEXT = -99
+
+
+def _print(message):
+    print(message, ',', end='', sep='')
+
+
+def prt(text, ul=False):
+    ul_on = '\033[4m'
+    ul_off = '\033[0m'
+    if ul:
+        print(ul_on + text + ul_off)
+    else:
+        print(text)
+
+
+def printError(message, stop=False):
+    """
+    Prints message to stderr and optionally exits
+
+    Args:
+        message (str): message to be printed
+        stop (bool): exit or not, default False
+    """
+    print(message, file=sys.stderr)
+    if stop:
+        exit(1)
+
+
+def checkFile(filename):
+    if filename is not None:
+        if not Path(filename).is_file():
+            printError(
+                'ERROR: ' + filename + ' does not exist as a file', True
+            )
+        if not access(filename, R_OK):
+            printError('ERROR: ' + filename + ' is not readable', True)
+
+
+def checkArgs(inputFileType, outputFormat, inputFilename, masterFilename):
+    # TODO: replace the hardcoded use of 10 here
+    if inputFileType == MASTER_FILE_TYPE and outputFormat == 10:
+        printError('ERROR: invalid format combination', True)
+    checkFile(inputFilename)
+    checkFile(masterFilename)
+
+
+def getBMSConfig(configFile):
+    config = None
+    try:
+        config = ConfigObj(configFile)
+    except Exception as e:
+        printError('Error: in BMS config file ' + configFile)
+        printError(e, True)
+    return config
+
+
+def extractIds(config):
+    objectIds = []
+    for objectId in config.sections:
+        if objectId.isnumeric():
+            objectIds.append(objectId)
+    return objectIds
+
+
+def extractTypes(config, objectIds):
+    types = []
+    for objectId in objectIds:
+        types.append(config[objectId]['type'])
+    return types
+
+
+def extractDuplicates(config):
+    duplicates = []
+    try:
+        duplicates = config['duplicates']
+    except KeyError:
+        pass
+    return duplicates
+
+
+def checkDuplicates(duplicates, config, objectId):
+    if 'duplicates' in config[objectId]:
+        newDuplicates = duplicates.copy()
+        for duplicate in config[objectId]['duplicates']:
+            if duplicate in newDuplicates:
+                newDuplicates.pop(duplicate)
+            keep = config[objectId]['duplicates'][duplicate]
+            if keep == 'exclude':
+                pass
+            else:
+                newDuplicates.update({duplicate: keep})
+    else:
+        newDuplicates = duplicates
+    return newDuplicates
+
+
+def checkDuplicates(duplicates, config, objectId):
+    if 'duplicates' in config[objectId]:
+        newDuplicates = duplicates.copy()
+        for duplicate in config[objectId]['duplicates']:
+            if duplicate in newDuplicates:
+                newDuplicates.pop(duplicate)
+            keep = config[objectId]['duplicates'][duplicate]
+            if keep == 'exclude':
+                pass
+            else:
+                newDuplicates.update({duplicate: keep})
+    else:
+        newDuplicates = duplicates
+    return newDuplicates
+
+
+def addIdDuplicate(duplicates, pvName):
+    newDuplicates = duplicates
+    elements = pvName.split(':')
+    if len(elements) > 0:
+        elements = elements[0].split('-')
+        if len(elements) > 0 and len(elements[0]) == 5:
+            if str.isdigit(elements[0][2:4]) and elements[0][4].isalpha():
+                objectId = elements[0][4] + elements[0][2:4]
+                newDuplicates = duplicates.copy()
+                newDuplicates.update({objectId: 'all'})
+    return newDuplicates
+
+
+def removeDuplicates(pvName, duplicates):
+    for duplicate in duplicates:
+        ndup = pvName.count(duplicate)
+        if ndup > 0:
+            keep = duplicates[duplicate].lower()
+            # first = remove first occurrences, keep last
+            if keep == 'first':
+                pvName = pvName.replace(duplicate, '', ndup - 1)
+            # last = remove last occurrences, keep first
+            elif keep == 'last':
+                pvName = pvName[::-1].replace(duplicate[::-1], '', ndup - 1)[
+                    ::-1
+                ]
+            # all = remove all occurrences
+            elif keep == 'all':
+                pvName = pvName.replace(duplicate, '')
+    # Deal with possibility for creating empty elements
+    if '::' in pvName:
+        pvName = pvName.replace('::', ':')
+    return pvName
+
+
+def getIdType(config, objectId):
+    return config[objectId]['type']
+
+
+def getIdRoot(config, objectId):
+    return config[objectId]['root']
+
+
+def getSpecifiedRoot(config, objectId, instance):
+    section = ''
+    for section in config[objectId].sections:
+        objects = config[objectId][section]['objects']
+        if instance in objects:
+            break
+    return section
+
+
+def removeRedundantContent(redundantContent, startingString, start=True):
+    #
+    # Potentially remove a single (count=1) redundant portion of a string,
+    # ignoring case (flags=re.I)
+    #
+    pattern = redundantContent
+    if start:
+        pattern = r'^' + redundantContent
+    return re.sub(pattern, "", startingString, count=1, flags=re.I)
+
+
+def extractComponent(root):
+    elements = root.split('-')
+    component = NONE
+    if len(elements) > 2:
+        component = elements[2]
+    return component
+
+
+def checkComponentRemoval(config, objectId):
+    status = False
+    try:
+        component = config[objectId]['component']
+        status = component.lower() in ('yes', 'true', 't', '1')
+    except KeyError:
+        pass
+    return status
+
+
+def appendToRoot(root, name, config, objectId, fieldCount):
+    pvName = root
+    elements = name.split('\'')
+    component = extractComponent(pvName)
+    pvName += ':'
+    i = fieldCount
+    componentRemovalOn = checkComponentRemoval(config, objectId)
+    for element in elements[fieldCount:]:
+        if i > fieldCount:
+            element = removeRedundantContent(elements[i - 1], elements[i])
+        if componentRemovalOn:
+            element = removeRedundantContent(component, element)
+        element = removeRedundantContent('modbus', element)
+        element = removeRedundantContent('mbus', element)
+        element = removeRedundantContent('inputs', element)
+        if element != '':
+            pvName += element
+            pvName += ':'
+        i += 1
+    pvName = pvName.rstrip(':')  # Remove the trailing colon
+    pvName = pvName.upper()
+    return pvName
+
+
+def getFieldCount(config, objectId):
+    fieldCount = 1
+    try:
+        fieldCount = int(config[objectId]['field_count'])
+    except KeyError:
+        pass
+    return fieldCount
+
+
+def getRootFieldRange(config, objectId):
+    success = False
+    istart = -99
+    iend = -99
+    try:
+        fields = config[objectId]['root_field_range'].split('-')
+        start = fields[0]
+        end = fields[0]
+        if len(fields) > 1:
+            end = fields[1]
+            if start.isnumeric() and end.isnumeric():
+                istart = int(start)
+                iend = int(end)
+                if iend >= istart:
+                    success = True
+    except (NameError, KeyError):
+        pass
+    if not success:
+        printError(
+            'ERROR in field range %s to %s for object %s'
+            % (start, end, objectId),
+            True,
+        )
+    return istart, iend
+
+
+def assignRootFromName(bacnetName, config, objectId):
+    root = NONE
+    rootId = ''
+    #
+    start, end = getRootFieldRange(config, objectId)
+    if start > 0 and end > 0:
+        try:
+            elements = bacnetName.split('\'')
+            if len(elements) >= end:
+                for n in range(start - 1, end):
+                    rootId += elements[n] + ':'
+                rootId = rootId.rstrip(':')
+                if rootId in config[objectId]:
+                    root = config[objectId][rootId]
+                else:
+                    root = config[objectId]['default']
+        except (NameError, KeyError):
+            pass
+    #
+    return root, rootId
+
+
+def createPvName(instance, name, config, objectId):
+    pvNameTypes = {
+        1: fixedRootPvName,
+        2: specifiedRootPvName,
+        3: variableRootPvName,
+    }
+    type_ = getIdType(config, objectId)
+    pvName = NONE
+    try:
+        pvName = pvNameTypes[int(type_)](instance, config, name, objectId)
+    except ValueError as e:
+        printError('PV conversion type ' + type_ + ' not an integer')
+        printError(e, True)
+    return pvName
+
+
+def checkPvNameLength(pvName):
+    length = len(pvName) + 1
+    if length > MAX_LENGTH:
+        printError(
+            'PV name '
+            + pvName
+            + ' length %d exceeds maximum length %d' % (length, MAX_LENGTH)
+        )
+
+
+def checkUniquePvNames(pvNames):
+    nPvNames = len(pvNames)
+    seen = set()
+    if nPvNames == len(set(pvNames)):
+        pass
+    else:
+        printError('ERROR: not all PV names are unique')
+        for pvName in pvNames:
+            if pvName not in seen:
+                seen.add(pvName)
+            else:
+                printError('PV name ' + pvName + ' is duplicated')
+
+
+def openCsvFile(csvFilename):
+    try:
+        csvfile = open(csvFilename, newline='')
+    except FileNotFoundError as e:
+        printError('CSV file ' + csvFilename + ' not found')
+        printError(e, True)
+    return csvfile
+
+
+def performPostgresSubstitutions(name):
+    name = name.replace('&', '&amp;')
+    name = name.replace('\'', '&apos;')
+    return name
+
+
+def skipHeader(reader, fileType, headerRows=8):
+    if fileType == MASTER_FILE_TYPE:
+        headerRows = 1
+    elif headerRows < 0:
+        headerRows = 8
+    for row in range(headerRows):
+        reader.__next__()
+    return reader
+
+
+def extractData(row, filetype):
+    data = []
+    global OBJECT_TYPE, DESCRIPTION, UNIT_CODE, ACTIVE_TEXT, INACTIVE_TEXT
+    if filetype == MASTER_FILE_TYPE:
+        objectId = row[0]
+        instance = row[3]
+        name = row[4]
+        existingPvName = row[6]
+    elif filetype == IFM_FILE_TYPE:
+        objectId = row[1]
+        instance = row[4]
+        name = row[2]
+        existingPvName = 'None'
+        OBJECT_TYPE = 0
+        data.append(row[3])  # object-type
+        DESCRIPTION = 1
+        data.append(row[5])  # description
+        UNIT_CODE = 2
+        data.append(row[16])  # unit-code
+        ACTIVE_TEXT = 3
+        data.append(row[15])  # active-text
+        INACTIVE_TEXT = 4
+        data.append(row[14])  # inactive-text
+    return objectId, instance, name, existingPvName, data
+
+
+def outputCsvData(
+    outputFormat, objectId, instance, name, existingPvName, data, pvName
+):
+    if outputFormat == 2:
+        print(name + ',' + pvName)
+    elif outputFormat == 4:
+        print(objectId + ',' + name + ',' + pvName + ',' + existingPvName)
+    elif outputFormat == 10:
+        _print(objectId)
+        _print(name)
+        _print(data[OBJECT_TYPE])
+        _print(instance)
+        _print(data[DESCRIPTION])
+        _print(data[UNIT_CODE])
+        _print('None')
+        _print(data[ACTIVE_TEXT])
+        _print(data[INACTIVE_TEXT])
+        print(pvName)
+
+
+def loadMasterFilePvs(masterFilename):
+    if masterFilename is not None:
+        csvfile = openCsvFile(masterFilename)
+        reader = csv.reader(csvfile, delimiter=',')
+        reader = skipHeader(reader, MASTER_FILE_TYPE)
+        for row in reader:
+            masterPvNames.append(row[6])
+
+
+def isPvInMaster(pvName):
+    if pvName in masterPvNames:
+        printError(
+            'Error: PV ' + pvName + ' already exists in the master file', True
+        )
+
+
+def generatePvNames(args, config, startingDuplicates):
+    fileType = args.inputFileType
+    idSelected = args.idSelected
+    postgresSubs = args.postgresSubs
+    inputFilename = args.inputFilename
+    outputFormat = args.outputFormat
+    #
+    csvfile = openCsvFile(inputFilename)
+    reader = csv.reader(csvfile, delimiter=',')
+    reader = skipHeader(reader, fileType, headerRows=args.headerRows)
+    pvNames = []
+    for row in reader:
+        objectId, instance, name, existingPvName, data = extractData(
+            row, fileType
+        )
+        id_duplicates_on = True
+        if objectId.isnumeric() and (
+            idSelected == NONE or objectId == idSelected
+        ):
+            pvName = createPvName(instance, name, config, objectId)
+            duplicates = checkDuplicates(startingDuplicates, config, objectId)
+            if (
+                'id_duplicates' in config[objectId]
+                and config[objectId]['id_duplicates'].lower() == 'off'
+            ):
+                id_duplicates_on = False
+            if id_duplicates_on:
+                duplicates = addIdDuplicate(duplicates, pvName)
+            pvName = removeDuplicates(pvName, duplicates)
+            checkPvNameLength(pvName)
+            pvNames.append(pvName)
+            if postgresSubs:
+                name = performPostgresSubstitutions(name)
+            if fileType == IFM_FILE_TYPE:
+                isPvInMaster(pvName)
+            outputCsvData(
+                outputFormat,
+                objectId,
+                instance,
+                name,
+                existingPvName,
+                data,
+                pvName,
+            )
+    checkUniquePvNames(pvNames)
+
+
+def fixedRootPvName(instance, config, name, objectId):
+    root = getIdRoot(config, objectId)  # Start with the standard root
+    fieldCount = getFieldCount(config, objectId)
+    pvName = appendToRoot(root, name, config, objectId, fieldCount)
+    return pvName
+
+
+def specifiedRootPvName(instance, config, name, objectId):
+    root = getSpecifiedRoot(config, objectId, instance)
+    pvName = appendToRoot(root, name, config, objectId, 1)
+    return pvName
+
+
+def variableRootPvName(instance, config, name, objectId):
+    root, rootId = assignRootFromName(name, config, objectId)
+    if root == NONE:
+        printError(
+            'ERROR determining PV root for BACnet object ID = ' + objectId,
+            True,
+        )
+    fieldCount = getFieldCount(config, objectId)
+    pvName = appendToRoot(root, name, config, objectId, fieldCount)
+    # The rootId string is effectively replacing the root string
+    pvName = removeRedundantContent(rootId + ':', pvName, False)
+    return pvName
+
+
+def openCsvFile(csvFilename):
+    try:
+        csvfile = open(csvFilename, newline='')
+    except FileNotFoundError as e:
+        printError('CSV file ' + csvFilename + ' not found')
+        printError(e, True)
+    return csvfile
+
+
+def readPvConversion(conversionFile):
+    """
+    Read file defining conversion between existing and new PV names.
+    This conversion for example used in processing XML GUI files.
+
+    Args:
+        conversionFile (str): absolute name of conversion file
+    """
+    print('Reading PV name conversion file:', conversionFile)
+    csvfile = openCsvFile(conversionFile)
+    reader = csv.reader(csvfile, delimiter=',')
+    global existing
+    global new
+    existing = []
+    new = []
+    for row in reader:
+        existing.append(row[3])
+        new.append(row[2])
+
+
+def replacePvNames(file, tag):
+    tags = file.getElementsByTagName(tag)
+    for tag in tags:
+        for PV in existing:
+            try:
+                value = tag.firstChild.nodeValue
+                if PV in value:
+                    index = existing.index(PV)
+                    newValue = value.replace(PV, new[index])
+                    tag.firstChild.replaceWholeText(newValue)
+            except (ValueError, AttributeError):
+                pass
+
+
+def locateMacroSection(pvName):
+    # Split the PV name and find which part has the macro
+    # Currently assumed to be in the first section only
+    macroSection = None
+    sections = pvName.split(':')
+    sections = sections[0].split('-')
+    for section in sections:
+        if '$' in section:
+            macroSection = section
+            break
+    #
+    return macroSection
+
+
+def getMacroRange(macroSection):
+    # Find the text before and after the macro
+    head = None
+    tail = None
+    m = re.match(
+        r"(?P<head>\w+)\$\([A-Za-z0-9_-]*\)(?P<tail>\w+)", macroSection
+    )
+    if m:
+        head = m.group('head')
+        tail = m.group('tail')
+    else:
+        m = re.match(r"(?P<head>\w+)\$\([A-Za-z0-9_-]*\)", macroSection)
+    if m:
+        head = m.group('head')
+    return head, tail
+
+
+def findRootMacroContext(pvName, head, tail):
+    pvns = pvName.split(':')
+    pvns = pvns[0].split('-')
+    nstart = 0
+    nend = 0
+    istart = -1
+    iend = -1
+    for ipvn, pvn in enumerate(pvns):
+        if head is not None and pvn.startswith(head):
+            nstart += 1
+            istart = ipvn
+        if tail is not None and pvn.endswith(tail):
+            nend += 1
+            iend = ipvn
+    return nstart, nend, istart, iend
+
+
+def findMacroContext(pvName, macro):
+    pvns = pvName.split(':')
+    nstart = 0
+    nend = 0
+    if macro.macroSectionId < len(pvns):
+        section = pvns[macro.macroSectionId]
+        if macro.head is not None and section.startswith(macro.head):
+            nstart += 1
+            if macro.tail is not None and section.endswith(macro.tail):
+                nend += 1
+    return nstart, nend
+
+
+def checkSuccess(nstart, nend, istart, iend):
+    success = True
+    if nstart > 1 or nend > 1:
+        success = False
+    if nstart == 0 and nend == 0:
+        success = False
+    if istart > -1 and iend > -1:
+        if istart != iend:
+            success = False
+    return success
+
+
+def checkWiderRootMacroContext(pvName, existing, istart):
+    match = False
+    #
+    pvns = pvName.split(':')
+    pvnRoot = pvns[0]
+    pvnrs = pvnRoot.split('-')
+    #
+    pves = existing.split(':')
+    pveRoot = pves[0]
+    pvers = pveRoot.split('-')
+    #
+    pvnrs[istart] = pvers[istart]
+    pvnRoot = '-'.join(pvnrs)
+    pvns[0] = pvnRoot
+    pvName = ':'.join(pvns)
+    #
+    if pvName == existing:
+        match = True
+    #
+    return match
+
+
+def getMacro(macroSection):
+    macro = None
+    start = macroSection.find('$')
+    end = macroSection.find(')', start)
+    if start > 0 and end > 0 and end > start:
+        macro = macroSection[start : end + 1]
+    return macro
+
+
+def applyMacro(pvName, macro, head, tail, istart):
+    pvns = pvName.split(':')
+    root_sections = pvns[0].split('-')
+    new = ''
+    for i, root_section in enumerate(root_sections):
+        if i == istart:
+            if head is not None:
+                new += head
+            new += macro
+            if tail is not None:
+                new += tail
+        else:
+            new += root_section
+        new += '-'
+    new = new[0 : len(new) - 1]
+    for i in range(1, len(pvns)):
+        new += ':'
+        new += pvns[i]
+    return new
+
+
+def generateMacroPvName(pvName, newPvName):
+    #
+    # pvName: a PV name, assumed to contain a macro, which has been found to fit
+    #         one to be replaced by a new form
+    # newPvName: a new PV name, corresponding to the one to be replaced, requiring
+    #            the addition of a macro as in pvName
+    #
+    newPvMacroName = None
+    #
+    try:
+        macroSection = locateMacroSection(pvName)
+        if macroSection is not None:
+            head, tail = getMacroRange(macroSection)
+            # Can macro context be found in the new PVName
+            nstart, nend, istart, iend = findRootMacroContext(
+                newPvName, head, tail
+            )
+            success = checkSuccess(nstart, nend, istart, iend)
+            if success:
+                macro = getMacro(macroSection)
+                newPvMacroName = applyMacro(
+                    newPvName, macro, head, tail, istart
+                )
+                # printError('Applying macro from\n%s\nto\n%s\ngives\n%s' %
+                # (pvName, newPvName, newPvMacroName))
+            else:
+                printError(
+                    'ERROR: finding macro range, %d %d %d %d'
+                    % (nstart, nend, istart, iend)
+                )
+        else:
+            printError('ERROR: macro section not found in %s' % (pvName))
+    except AssertionError as e:
+        print(e)
+    #
+    return newPvMacroName
+
+
+def checkExisting(pvName):
+    matched = False
+    match = -1
+    matchCount = 0
+    #
+    macroSection = locateMacroSection(pvName)
+    if macroSection is not None:
+        head, tail = getMacroRange(macroSection)
+        for i, pv in enumerate(existing):
+            nstart, nend, istart, iend = findRootMacroContext(pv, head, tail)
+            success = checkSuccess(nstart, nend, istart, iend)
+            if success:
+                if checkWiderRootMacroContext(pvName, pv, istart):
+                    matchCount += 1
+                    match = i
+        if matchCount > 0:
+            matched = True
+    return matched, match
+
+
+def itIsPvName(value):
+    # Clearly the logic needs improving
+    charSet = [':', '-']
+    return True in [c in value for c in charSet]
+
+
+def forwardSearch(value, index, end):
+    indices = []
+    indices.append(value.find(' ', index, end) - 1)
+    indices.append(value.find('\n', index, end))
+    indices.append(value.find('\r', index, end))
+    indices = [index for index in indices if index >= 0]
+    n = len(indices)
+    if n > 0:
+        indices = sorted(indices)
+        index = indices[0]
+    else:
+        index = end
+    return index
+
+
+def backwardSearch(value, index, end):
+    indices = []
+    indices.append(value.rfind(' ', 0, index) + 1)
+    indices.append(value.rfind('\n', 0, index))
+    indices.append(value.rfind('\r', 0, index))
+    indices = [index for index in indices if index >= 0]
+    n = len(indices)
+    if n > 0:
+        indices = sorted(indices)
+        index = indices[n - 1]
+    else:
+        index = 0
+    return index
+
+
+def matchPvName(value, macro):
+    pvName = None
+    matched = False
+    match = -1
+    value = value.upper()
+    macro = macro.upper()
+    n = value.count(macro)
+    start = 0
+    end = len(value)
+    for i in range(n):
+        index = value.find(macro, start, end)
+        start = index + len(macro)
+        index1 = backwardSearch(value, index, end)
+        index2 = forwardSearch(value, index, end)
+        if index1 != -1 and index2 != -1:
+            pvName = value[index1:index2]
+            if itIsPvName(pvName):
+                # print('Found a PV with macros:', pvName)
+                matched, match = checkExisting(pvName)
+    return pvName, matched, match
+
+
+def extractPvName(value, macro):
+    pvName = None
+    vu = value.upper()
+    mu = macro.macroName.upper()
+    n = vu.count(mu)
+    start = 0
+    end = len(vu)
+    for i in range(n):
+        index = vu.find(mu, start, end)
+        start = index + len(mu)
+        index1 = backwardSearch(vu, index, end)
+        index2 = forwardSearch(vu, index, end)
+        if index1 != -1 and index2 != -1:
+            # Should probably check if it matches some definition of a PV name
+            pvName = value[index1:index2]
+    macro.setPvName(pvName)
+    return pvName
+
+
+def isMacroUsed(value):
+    status = False
+    for macro in macros:
+        if macro.upper() in value.upper():
+            status = True
+            break
+    # TODO: this ONLY returns the first macro found.
+    return status, macro
+
+
+def areMacrosUsed(value):
+    macrosInUse = []
+    for macro in macros:
+        if macro.upper() in value.upper():
+            m = Macro(macro)
+            macrosInUse.append(m)
+    return macrosInUse
+
+
+def checkPvNamesMatch(macros):
+    match = False
+    n = len(macros)
+    pvName = macros[0].pvName
+    # TODO: implement check that all the macros relate to one pv name
+    match = True
+    return match
+
+
+def macrosMatch(macros):
+    count = 0
+    for macro in macros:
+        if macro.match:
+            count += 1
+    return count
+
+
+def searchPvNames(macros):
+    for i, existingPv in enumerate(existing):
+        eSections = existingPv.split(':')
+        nSections = len(eSections)
+        for macro in macros:
+            macro.setMatch(False)
+        for macro in macros:
+            macroSectionId = macro.macroSectionId
+            if macro.macroSectionId < nSections:
+                eSection = eSections[macro.macroSectionId]
+                if macro.macroSectionId == 0:
+                    nstart, nend = findMacroContext(existingPv, macro)
+                    if nstart == 1 or nend == 1:
+                        macro.setMatch(True)
+                else:
+                    nstart, nend = findMacroContext(existingPv, macro)
+                    if nstart == 1 or nend == 1:
+                        macro.setMatch(True)
+        if macrosMatch(macros) > 0:
+            newPvName = generateNewPvName(macros[0].pvName, existingPv, macros)
+            if newPvName == existingPv:
+                print(
+                    'Match Found: %s from %s vs %s'
+                    % (newPvName, macros[0].pvName, existingPv)
+                )
+
+
+def generateNewPvName(pvName, existingPv, macros):
+    #
+    # pvName : PV name containing matched macros
+    # existingPv : Name from list of existing PVs for possible replacement
+    # macros : List of macros which may have been matched in pvName
+    #
+    nameSections = pvName.split(':')
+    rootSections = nameSections[0].split('-')
+    existingNameSections = existingPv.split(':')
+    existingRootSections = existingNameSections[0].split('-')
+    for macro in macros:
+        if macro.match:
+            if macro.rootSectionId >= 0:
+                rootSections[macro.rootSectionId] = existingRootSections[
+                    macro.rootSectionId
+                ]
+            else:
+                nameSections[macro.macroSectionId] = existingNameSections[
+                    macro.macroSectionId
+                ]
+    nameSections[0] = '-'.join(rootSections)
+    newPvName = ':'.join(nameSections)
+    return newPvName
+
+
+def replaceRootMacroPvNames(file, tag):
+    tags = file.getElementsByTagName(tag)
+    for tag in tags:
+        try:
+            value = tag.firstChild.nodeValue
+            status, macro = isMacroUsed(value)
+            if status:
+                pvName, matched, match = matchPvName(value, macro)
+                if matched:
+                    newPvName = generateMacroPvName(pvName, new[match])
+                    newValue = value.replace(pvName, newPvName)
+                    tag.firstChild.replaceWholeText(newValue)
+        except (ValueError, AttributeError):
+            pass
+
+
+def replaceMacroPvNames(file, tag):
+    tags = file.getElementsByTagName(tag)
+    for tag in tags:
+        try:
+            value = tag.firstChild.nodeValue
+            prt('New Tag => %s' % (value), True)
+            macrosInUse = areMacrosUsed(value)
+            if macrosInUse:
+                print(*macrosInUse, sep='\n')
+                for macro in macrosInUse:
+                    prt(
+                        'Locating macro %s in tag value %s'
+                        % (macro.macroName, value),
+                        True,
+                    )
+                    pvName = extractPvName(value, macro)
+                    prt(
+                        'Macro at field %d in pvName %s'
+                        % (macro.macroSectionId, macro.pvName)
+                    )
+                if checkPvNamesMatch(macrosInUse):
+                    searchPvNames(macrosInUse)
+                else:
+                    printError('PV names for macros don\'t match')
+        except (ValueError, AttributeError):
+            pass
