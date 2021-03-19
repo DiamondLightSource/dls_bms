@@ -1,0 +1,8 @@
+#
+pipenv run dls-python3 ../bin/genPvNames.py -n -m -o 4 -r 1 BMS-EPICS-2020-04-24.csv > BMS-EPICS-2020-04-24-result.csv 2> BMS-EPICS-2020-04-24.err
+cmp --silent BMS-EPICS-2020-04-24-result.csv BMS-EPICS-2020-04-24-target.csv
+if [ "$?" != "0" ]; then
+  diffuse BMS-EPICS-2020-04-24-result.csv BMS-EPICS-2020-04-24-target.csv
+else
+  echo "Generated file matches target"
+fi
