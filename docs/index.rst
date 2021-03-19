@@ -1,73 +1,23 @@
-.. include:: ../README.rst
-    :end-before: when included in index.rst
+Documentation for Building Management Systems (BMS) Module
+==========================================================
 
-How the documentation is structured
------------------------------------
+A Python module supporting the auomation of tasks associated
+with the DLS BMS system and its use from EPICS.
 
-.. rst-class:: columns
-
-:ref:`tutorials`
-~~~~~~~~~~~~~~~~
-
-Tutorials for installation, library and commandline usage. New users start here.
-
-.. rst-class:: columns
-
-:ref:`how-to`
-~~~~~~~~~~~~~
-
-Practical step-by-step guides for the more experienced user.
-
-.. rst-class:: columns
-
-:ref:`explanations`
-~~~~~~~~~~~~~~~~~~~
-
-Explanation of how the library works and why it works that way.
-
-.. rst-class:: columns
-
-:ref:`reference`
-~~~~~~~~~~~~~~~~
-
-Technical reference material, for classes, methods, APIs, commands, and contributing to the project.
-
-.. rst-class:: endcolumns
-
-About the documentation
-~~~~~~~~~~~~~~~~~~~~~~~
-
-`Why is the documentation structured this way? <https://documentation.divio.com>`_
+Contents:
+---------
 
 .. toctree::
-    :caption: Tutorials
-    :name: tutorials
-    :maxdepth: 1
+   :maxdepth: 2
 
-    tutorials/installation
+   overview
+   genPvNames
+   guiProcess
+   dls_bms
 
-.. toctree::
-    :caption: How-to Guides
-    :name: how-to
-    :maxdepth: 1
-
-    how-to/accomplish-a-task
-
-.. toctree::
-    :caption: Explanations
-    :name: explanations
-    :maxdepth: 1
-
-    explanations/why-is-something-so
-
-.. rst-class:: no-margin-after-ul
-
-.. toctree::
-    :caption: Reference
-    :name: reference
-    :maxdepth: 1
-
-    reference/api
-    reference/contributing
+Indices and tables
+------------------
 
 * :ref:`genindex`
+* :ref:`modindex`
+* :ref:`search`
