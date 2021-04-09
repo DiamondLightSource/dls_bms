@@ -27,3 +27,74 @@ Usage
       -o {2,4,10}, --output_format {2,4,10}
                             Output column format (2|4|10, default = False)
       -r {1..98}, --header_rows {1..98}
+
+Input File Types
+----------------
+
+Two input file types are supported IFM and MASTER; IFM is the default and MASTER
+can be specified via use of the -m command line option. Both formats are CSV
+files commonly saved from Excel spreadsheets.
+
+IFM Format
+~~~~~~~~~~
+
+* Default number of header rows in CSV file = 8
+
+  - The number of header rows can be overriden using the -r command line switch
+
+* Column data are as follows (starting at 0):
+
++-------------+--------+
+| Data        | Column |
++=============+========+
+| Object ID   | 0      |
++-------------+--------+
+| Instance    | 3      |
++-------------+--------+
+| BACnet name | 4      |
++-------------+--------+
+| PV name     | 6      |
++-------------+--------+
+
+Master Format
+~~~~~~~~~~~~~
+
+* Number of header rows in CSV file = 1
+
+* Column data are as follows (starting at 0):
+
++---------------+--------+
+| Data          | Column |
++===============+========+
+| Object ID     | 1      |
++---------------+--------+
+| Instance      | 4      |
++---------------+--------+
+| BACnet name   | 2      |
++---------------+--------+
++---------------+--------+
+| Object type   | 3      |
++---------------+--------+
+| Description   | 5      |
++---------------+--------+
+| Inactive Text | 14     |
++---------------+--------+
+| Active text   | 15     |
++---------------+--------+
+| Unit code     | 16     |
++---------------+--------+
+
+Documentation
+-------------
+
+Documentation exists inline for the code. Formatted html documentation can be
+generated form the dls_bmsdocs directory. User documentation is also maitained
+here in ReST format. To generate/clean the html documentation:::
+
+  $ pipenv shell
+  $ cd docs
+  $ make html
+  ...
+  $ make clean
+
+This generates/cleans documentation under dls_bms/build/sphinx/html.
