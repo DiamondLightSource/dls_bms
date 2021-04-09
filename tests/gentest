@@ -1,8 +1,27 @@
+#!/bin/bash
+DIFF=0
+#
+# parse args
+#
+for i in $*
+do
+  case $i in
+  -d)
+    DIFF=1
+    let "NARGS--"
+    ;;
+  *)
+    # unknown option
+    ;;
+  esac
+done
 #
 pipenv run dls-python3 ../bin/genPvNames.py -n -m -o 4 -r 1 BMS-EPICS-2020-04-24.csv > BMS-EPICS-2020-04-24-result.csv 2> BMS-EPICS-2020-04-24.err
 cmp --silent BMS-EPICS-2020-04-24-result.csv BMS-EPICS-2020-04-24-target.csv
 if [ "$?" != "0" ]; then
-  diffuse BMS-EPICS-2020-04-24-result.csv BMS-EPICS-2020-04-24-target.csv
+  if [ $DIFF == 1 ]; then
+    diffuse BMS-EPICS-2020-04-24-result.csv BMS-EPICS-2020-04-24-target.csv
+  fi
 else
   echo "Generated file matches target"
 fi
