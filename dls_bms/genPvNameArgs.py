@@ -1,6 +1,8 @@
+from os import path
+
 class GenPvNameArgs:
   def __init__(self, inputFilename, masterFilename, idSelected, postgresSubs,
-               inputFileType, outputFormat, headerRows):
+               inputFileType, outputFormat, headerRows, configDir=None):
     self.inputFilename = inputFilename
     self.masterFilename = masterFilename
     self.idSelected = idSelected
@@ -8,3 +10,4 @@ class GenPvNameArgs:
     self.inputFileType = inputFileType
     self.outputFormat = outputFormat
     self.headerRows = headerRows
+    self.configDir = path.join(configDir, '')

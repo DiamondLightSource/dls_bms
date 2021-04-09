@@ -3,7 +3,7 @@ import sys
 import re
 import csv
 from pathlib import Path
-from os import access, R_OK
+from os import access, R_OK, getenv
 from dls_bms.macro import Macro
 from configobj import ConfigObj
 
@@ -32,6 +32,32 @@ ACTIVE_TEXT = -99
 INACTIVE_TEXT = -99
 
 
+def getConfigDir(args):
+    configDir = './'
+    envConfigDir = getenv('DLS_BMS_CONFIG_DIR')
+    if envConfigDir is not None:
+        configDir = envConfigDir
+    if args.configDir is not None:
+        configDir = args.configDir
+    return configDir
+
+
+def getIniFile(configDir):
+    iniFile = configDir + 'bms.ini'
+    checkFile(iniFile, type = 'INI file')
+    return iniFile
+
+
+def getMasterFile(configDir, args):
+    masterFile = 'master.csv'
+    if args.masterFilename is not None:
+        masterFile = args.masterFilename
+    masterFile = configDir + masterFile
+    printError(masterFile)
+    checkFile(masterFile, type = 'Master CSV file')
+    return masterFile
+
+
 def _print(message):
     print(message, ',', end='', sep='')
 
@@ -58,14 +84,16 @@ def printError(message, stop=False):
         exit(1)
 
 
-def checkFile(filename):
+def checkFile(filename, type = ''):
+    if type is not '':
+        type = type + ' '
     if filename is not None:
         if not Path(filename).is_file():
             printError(
-                'ERROR: ' + filename + ' does not exist as a file', True
+                'ERROR: ' + type + filename + ' does not exist as a file', True
             )
         if not access(filename, R_OK):
-            printError('ERROR: ' + filename + ' is not readable', True)
+            printError('ERROR: ' + type + filename + ' is not readable', True)
 
 
 def checkArgs(inputFileType, outputFormat, inputFilename, masterFilename):
@@ -73,7 +101,6 @@ def checkArgs(inputFileType, outputFormat, inputFilename, masterFilename):
     if inputFileType == MASTER_FILE_TYPE and outputFormat == 10:
         printError('ERROR: invalid format combination', True)
     checkFile(inputFilename)
-    checkFile(masterFilename)
 
 
 def getBMSConfig(configFile):

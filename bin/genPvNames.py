@@ -6,6 +6,9 @@ import csv
 from configobj import ConfigObj
 from dls_bms import bms
 from dls_bms.bms import (
+    getIniFile,
+    getMasterFile,
+    getConfigDir,
     printError,
     checkArgs,
     getBMSConfig,
@@ -66,6 +69,13 @@ def parseArgs():
         choices=range(1, 99),
         help='Input file header rows)',
     )
+    parser.add_argument(
+        '-d',
+        '--config_dir',
+        default=None,
+        type=str,
+        help='Directory containing BMS config files'
+    )
     args = parser.parse_args()
     inputFileType = bms.IFM_FILE_TYPE
     if args.master_list:
@@ -84,6 +94,7 @@ def parseArgs():
         inputFileType,
         outputFormat,
         args.header_rows,
+        args.config_dir,
     )
     return genPvNameArgs
 
@@ -91,10 +102,13 @@ def parseArgs():
 if __name__ == '__main__':
     #
     args = parseArgs()
+    configDir = getConfigDir(args)
+    iniFile = getIniFile(configDir)
     #
-    mainConfig = getBMSConfig('bms.ini')
+    mainConfig = getBMSConfig(iniFile)
     mainDuplicates = extractDuplicates(mainConfig)
     #
     if args.inputFileType == bms.IFM_FILE_TYPE:
-        loadMasterFilePvs(args.masterFilename)
+        masterFile = getMasterFile(configDir, args)
+        loadMasterFilePvs(masterFile)
     generatePvNames(args, mainConfig, mainDuplicates)
