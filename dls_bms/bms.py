@@ -30,7 +30,9 @@ DESCRIPTION = -99
 UNIT_CODE = -99
 ACTIVE_TEXT = -99
 INACTIVE_TEXT = -99
-
+INACTIVE_TEXT_COLUMN = 14
+ACTIVE_TEXT_COLUMN = 15
+TITLE_ROW = 7
 
 def getConfigDir(args):
     configDir = './'
@@ -373,7 +375,7 @@ def checkUniquePvNames(pvNames):
 
 def openCsvFile(csvFilename):
     try:
-        csvfile = open(csvFilename, newline='')
+        csvfile = open(csvFilename, newline='', encoding = 'latin-1')
     except FileNotFoundError as e:
         printError('CSV file ' + csvFilename + ' not found')
         printError(e, True)
@@ -386,13 +388,28 @@ def performPostgresSubstitutions(name):
     return name
 
 
+def checkHeaderRow(row, rowNumber):
+    headerOk = False
+    if rowNumber == TITLE_ROW:
+        if (
+                'Inactive-Text' in row[INACTIVE_TEXT_COLUMN] and
+                'Active-Text' in row[ACTIVE_TEXT_COLUMN]
+        ):
+            headerOk = True
+    else:
+        headerOk = True
+    if not headerOk:
+        printError('ERROR: header failure at row %d' % (rowNumber), True)
+
+
 def skipHeader(reader, fileType, headerRows=8):
     if fileType == MASTER_FILE_TYPE:
         headerRows = 1
     elif headerRows < 0:
         headerRows = 8
-    for row in range(headerRows):
-        reader.__next__()
+    for rowNumber in range(headerRows):
+        row = reader.__next__()
+        checkHeaderRow(row, rowNumber)
     return reader
 
 
@@ -530,15 +547,6 @@ def variableRootPvName(instance, config, name, objectId):
     # The rootId string is effectively replacing the root string
     pvName = removeRedundantContent(rootId + ':', pvName, False)
     return pvName
-
-
-def openCsvFile(csvFilename):
-    try:
-        csvfile = open(csvFilename, newline='')
-    except FileNotFoundError as e:
-        printError('CSV file ' + csvFilename + ' not found')
-        printError(e, True)
-    return csvfile
 
 
 def readPvConversion(conversionFile):
