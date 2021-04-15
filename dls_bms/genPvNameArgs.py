@@ -10,4 +10,7 @@ class GenPvNameArgs:
     self.inputFileType = inputFileType
     self.outputFormat = outputFormat
     self.headerRows = headerRows
-    self.configDir = path.join(configDir, '')
+    if configDir is None:
+        self.configDir = './'
+    else:
+        self.configDir = path.join(configDir, '')
