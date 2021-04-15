@@ -21,8 +21,8 @@ Usage
       -h, --help            show this help message and exit
       -i ID_SELECTED, --id_selected ID_SELECTED
                             Select a specific BACnet object id to use from file
-      -n, --no_postgres     Don't do any Postgres character substitution (default
-                            = False)
+      -n, --no_postgres     Don't do any Postgres character substitution
+                            (default = False)
       -m, --master_list     Use master list file as input form (default = False)
       -o {2,4,10}, --output_format {2,4,10}
                             Output column format (2|4|10, default = False)
@@ -41,25 +41,6 @@ IFM Format
 * Default number of header rows in CSV file = 8
 
   - The number of header rows can be overriden using the -r command line switch
-
-* Column data are as follows (starting at 0):
-
-+-------------+--------+
-| Data        | Column |
-+=============+========+
-| Object ID   | 0      |
-+-------------+--------+
-| Instance    | 3      |
-+-------------+--------+
-| BACnet name | 4      |
-+-------------+--------+
-| PV name     | 6      |
-+-------------+--------+
-
-Master Format
-~~~~~~~~~~~~~
-
-* Number of header rows in CSV file = 1
 
 * Column data are as follows (starting at 0):
 
@@ -83,6 +64,25 @@ Master Format
 +---------------+--------+
 | Unit code     | 16     |
 +---------------+--------+
+
+Master Format
+~~~~~~~~~~~~~
+
+* Number of header rows in CSV file = 1
+
+* Column data are as follows (starting at 0):
+
++-------------+--------+
+| Data        | Column |
++=============+========+
+| Object ID   | 0      |
++-------------+--------+
+| Instance    | 3      |
++-------------+--------+
+| BACnet name | 4      |
++-------------+--------+
+| PV name     | 6      |
++-------------+--------+
 
 Documentation
 -------------
