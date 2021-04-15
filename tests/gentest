@@ -1,5 +1,6 @@
 #!/bin/bash
 DIFF=0
+MASTER=''
 #
 # parse args
 #
@@ -16,12 +17,21 @@ do
   esac
 done
 #
-pipenv run dls-python3 ../bin/genPvNames.py -n -m -o 4 -r 1 BMS-EPICS-2020-04-24.csv > BMS-EPICS-2020-04-24-result.csv 2> BMS-EPICS-2020-04-24.err
-cmp --silent BMS-EPICS-2020-04-24-result.csv BMS-EPICS-2020-04-24-target.csv
-if [ "$?" != "0" ]; then
-  if [ $DIFF == 1 ]; then
-    diffuse BMS-EPICS-2020-04-24-result.csv BMS-EPICS-2020-04-24-target.csv
+function genPvNames {
+  echo "Testing genPvNames on $1.csv with output format of $2 columns"
+  pipenv run dls-python3 ../bin/genPvNames.py -n $MASTER -o $2 $1.csv > $1-result.csv 2> $1.err
+  cmp --silent $1-result.csv $1-target-$2.csv
+  if [ "$?" != "0" ]; then
+    if [ $DIFF == 1 ]; then
+      diffuse $1-result.csv $1-target-$2.csv
+    fi
+  else
+    echo "Generated file matches target"
   fi
-else
-  echo "Generated file matches target"
-fi
+}
+#
+MASTER="-m"
+genPvNames BMS-EPICS-2020-04-24 4
+MASTER=""
+genPvNames I05IP1C1c 2
+genPvNames I05IP1C1c 10
