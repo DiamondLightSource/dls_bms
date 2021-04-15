@@ -55,7 +55,6 @@ def getMasterFile(configDir, args):
     if args.masterFilename is not None:
         masterFile = args.masterFilename
     masterFile = configDir + masterFile
-    printError(masterFile)
     checkFile(masterFile, type = 'Master CSV file')
     return masterFile
 
