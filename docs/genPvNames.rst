@@ -88,7 +88,7 @@ Documentation
 -------------
 
 Documentation exists inline for the code. Formatted html documentation can be
-generated form the dls_bmsdocs directory. User documentation is also maitained
+generated from the dls_bms/docs directory. User documentation is also maintained
 here in ReST format. To generate/clean the html documentation:::
 
   $ pipenv shell
