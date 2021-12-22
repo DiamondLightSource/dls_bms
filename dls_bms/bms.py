@@ -216,8 +216,15 @@ def getIdRoot(config, objectId):
 def getSpecifiedRoot(config, objectId, instance):
     section = ''
     for section in config[objectId].sections:
-        objects = config[objectId][section]['objects']
-        if instance in objects:
+        try:
+            objects = config[objectId][section]['objects']
+        except Exception as e:
+            objects = []
+        try:
+            devices = config[objectId][section]['devices']
+        except Exception as e:
+            devices = []
+        if instance in objects or instance in devices:
             break
     return section
 
@@ -288,6 +295,7 @@ def getRootFieldRange(config, objectId):
     success = False
     istart = -99
     iend = -99
+    icount = 0
     try:
         fields = config[objectId]['root_field_range'].split('-')
         start = fields[0]
@@ -297,6 +305,7 @@ def getRootFieldRange(config, objectId):
             if start.isnumeric() and end.isnumeric():
                 istart = int(start)
                 iend = int(end)
+                icount = iend - istart + 1
                 if iend >= istart:
                     success = True
     except (NameError, KeyError):
@@ -307,32 +316,62 @@ def getRootFieldRange(config, objectId):
             % (start, end, objectId),
             True,
         )
-    return istart, iend
+    return istart, iend, icount
 
 
 def assignRootFromName(bacnetName, config, objectId):
-    root = NONE
-    rootId = ''
+    trying = True
+    decremented = 0
     #
-    start, end = getRootFieldRange(config, objectId)
-    if start > 0 and end > 0:
-        try:
-            elements = bacnetName.split('\'')
-            if len(elements) >= end:
+    start, end, icount = getRootFieldRange(config, objectId)
+    elements = bacnetName.split('\'')
+    if (len(elements) < end):
+        end = len(elements)
+    while trying:
+        root = NONE
+        rootId = ''
+        if start > 0 and end > 0:
+            try:
                 for n in range(start - 1, end):
                     rootId += elements[n] + ':'
                 rootId = rootId.rstrip(':')
                 if rootId in config[objectId]:
                     root = config[objectId][rootId]
+                    trying = False
                 else:
-                    root = config[objectId]['default']
-        except (NameError, KeyError):
-            pass
+                    # We have failed to find a match, use the default
+                    if end == start:
+                        trying = False
+                        root = config[objectId]['default']
+                        # When using the default we will replace the original
+                        # specified width of the BACnet name, set decremented 0
+                        decremented = 0
+                    else:
+                        if end < start:
+                            trying = False
+                        end -= 1
+                        decremented += 1
+            except (NameError, KeyError):
+                pass
     #
-    return root, rootId
+    return decremented, icount, root, rootId
 
 
 def createPvName(instance, name, config, objectId):
+    """
+    Entry point to conversion of BACnet property name to EPICS PV name.
+    Gets conversion type for the device. Uses this to dynamically call the
+    relevant conversion method. Coversion methods all need to have the same
+    arguments whther they are used or not.
+
+    Args:
+        instance (str): BACnet Object id. Whilst used as a string, the
+                        contenet is usually an integer.
+        name (str): Object name for conversion
+        config (list): Configuration data
+        objectId (str): BACnet Device id. Whilst used as a string, the
+                     content is usually an integer.
+    """
     pvNameTypes = {
         1: fixedRootPvName,
         2: specifiedRootPvName,
@@ -535,13 +574,17 @@ def specifiedRootPvName(instance, config, name, objectId):
 
 
 def variableRootPvName(instance, config, name, objectId):
-    root, rootId = assignRootFromName(name, config, objectId)
+    decremented, fieldCount, root, rootId = (
+        assignRootFromName(name, config, objectId))
     if root == NONE:
         printError(
             'ERROR determining PV root for BACnet object ID = ' + objectId,
             True,
         )
-    fieldCount = getFieldCount(config, objectId)
+    if fieldCount == 0:
+        fieldCount = getFieldCount(config, objectId) - decremented
+    else:
+        fieldCount -= decremented
     pvName = appendToRoot(root, name, config, objectId, fieldCount)
     # The rootId string is effectively replacing the root string
     pvName = removeRedundantContent(rootId + ':', pvName, False)
@@ -709,10 +752,10 @@ def applyMacro(pvName, macro, head, tail, istart):
 
 def generateMacroPvName(pvName, newPvName):
     #
-    # pvName: a PV name, assumed to contain a macro, which has been found to fit
-    #         one to be replaced by a new form
-    # newPvName: a new PV name, corresponding to the one to be replaced, requiring
-    #            the addition of a macro as in pvName
+    # pvName: a PV name, assumed to contain a macro, which has been found to
+    #         fit one to be replaced by a new form
+    # newPvName: a new PV name, corresponding to the one to be replaced,
+    #            requiring the addition of a macro as in pvName
     #
     newPvMacroName = None
     #
