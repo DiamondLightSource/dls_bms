@@ -11,6 +11,8 @@ Contents:
    :maxdepth: 2
 
    overview
+   pipenv
+   bms_ini
    genPvNames
    guiProcess
    dls_bms

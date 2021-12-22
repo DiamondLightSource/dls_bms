@@ -11,6 +11,7 @@ Usage
 
     usage: genPvNames.py [-h] [-i ID_SELECTED] [-n] [-m] [-o {2,4,10}]
                          [-r {1..98}]
+                         [-d CONFIG_DIR]
                          csv_filename [master_filename]
     
     positional arguments:
@@ -27,6 +28,42 @@ Usage
       -o {2,4,10}, --output_format {2,4,10}
                             Output column format (2|4|10, default = False)
       -r {1..98}, --header_rows {1..98}
+      -d CONFIG_DIR, --config_dir CONFIG_DIR
+                            Directory containing BMS config files
+
+Input Files
+-----------
+
+.. _configure_file_location:
+
+Configuration File Location
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The location of configuration files is by default assumed to be in the current
+working directory at the time of running the generator. This can be overridden
+in two ways:
+
+* The command line option -d (see above)
+* The environment variable DLS_BMS_CONFIG_DIR can be set to define which
+  directory the master file is in
+
+csv_file
+^^^^^^^^
+
+CSV file defining the BACnet device names to be processed.
+
+master_file
+^^^^^^^^^^^
+
+The master CSV file specifies a set of previously defined BACnet devices and
+corresponding EPICS PV names. This is used to check whether each automatically
+generated PV name has been already used, with the aim of preventing PV name
+duplication.
+
+It is optional to define the name of this file on the command line. By default
+the file name master.csv is used. Again by default this is assumed to be in the
+current working directory when running the generator. To override this the
+location of configuration files can be set as in :ref:`configure_file_location`.
 
 Input File Types
 ----------------
@@ -36,7 +73,7 @@ can be specified via use of the -m command line option. Both formats are CSV
 files commonly saved from Excel spreadsheets.
 
 IFM Format
-~~~~~~~~~~
+----------
 
 * Default number of header rows in CSV file = 8
 
@@ -66,7 +103,7 @@ IFM Format
 +---------------+--------+
 
 Master Format
-~~~~~~~~~~~~~
+-------------
 
 * Number of header rows in CSV file = 1
 
