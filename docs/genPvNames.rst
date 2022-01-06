@@ -43,9 +43,9 @@ The location of configuration files is by default assumed to be in the current
 working directory at the time of running the generator. This can be overridden
 in two ways:
 
-* The command line option -d (see above)
 * The environment variable DLS_BMS_CONFIG_DIR can be set to define which
   directory the master file is in
+* The command line option -d (see above)
 
 csv_file
 ^^^^^^^^

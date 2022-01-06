@@ -17,3 +17,8 @@
 -----------------------------------------------
 .. automodule:: dls_bms.macro
     :members:
+
+:mod:`dls_bms.genPvNameArgs` module
+-----------------------------------------------
+.. automodule:: dls_bms.genPvNameArgs
+    :members:

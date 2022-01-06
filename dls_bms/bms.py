@@ -6,6 +6,7 @@ from pathlib import Path
 from os import access, R_OK, getenv
 from dls_bms.macro import Macro
 from configobj import ConfigObj
+from dls_bms.genPvNameArgs import GenPvNameArgs
 
 existing = [
     'SV20I-BM-CR-01:TEMP',
@@ -35,6 +36,15 @@ ACTIVE_TEXT_COLUMN = 15
 TITLE_ROW = 7
 
 def getConfigDir(args):
+    """
+    Determine directory containing configuration file i.e. bms.ini.
+    Defaults to the current working directory.
+    Can be overridden via environment variable DLS_BMS_CONFIG_DIR or
+    the -d command line option, in that order.
+
+    Args:
+        args (`GenPvNameArgs`): a container holding the command line arguments
+    """
     configDir = './'
     envConfigDir = getenv('DLS_BMS_CONFIG_DIR')
     if envConfigDir is not None:
@@ -362,15 +372,15 @@ def createPvName(instance, name, config, objectId):
     Entry point to conversion of BACnet property name to EPICS PV name.
     Gets conversion type for the device. Uses this to dynamically call the
     relevant conversion method. Coversion methods all need to have the same
-    arguments whther they are used or not.
+    arguments whether they are used or not.
 
     Args:
         instance (str): BACnet Object id. Whilst used as a string, the
-                        contenet is usually an integer.
+                        content is usually an integer.
         name (str): Object name for conversion
         config (list): Configuration data
         objectId (str): BACnet Device id. Whilst used as a string, the
-                     content is usually an integer.
+                        content is usually an integer.
     """
     pvNameTypes = {
         1: fixedRootPvName,

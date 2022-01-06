@@ -1,6 +1,9 @@
 from os import path
 
 class GenPvNameArgs:
+  """
+  Container class holding the parsed command line arguments.
+  """
   def __init__(self, inputFilename, masterFilename, idSelected, postgresSubs,
                inputFileType, outputFormat, headerRows, configDir=None):
     self.inputFilename = inputFilename
