@@ -115,16 +115,25 @@ duplicates
 Some of the specified BACnet device names have duplicate elements in them that
 as a result are translated into the EPICS PV names. A duplicates element can be
 added per BACnet object that specifies how to treat these duplcated elements of
-the PV name. Within the duplicates element a number of name value pairs can be
-created. The name specifies the PV name duplicate as text and the value
-specifies how to treat such duplicated text, possible values = [first|last|all].
+the PV name, the **local** duplicates. Within the duplicates element a number of
+name value pairs can be created. The name specifies the PV name duplicate as
+text and the value specifies how to treat such duplicated text.
+
+A list of duplicates can also be set outside a particular BACnet object, the
+**global** duplicates. Duplicates set in this **global** way will be applied to
+the determination of ALL PV names.
+
+The set of duplicates checked and applied for each BACnet object is formed by
+a combination of the **global** and **local** sets.
+
+Possible values for items in the duplicates list are [first|last|all|exclude].
 
   * first: remove the first occurence
   * last: remove the last occurence
   * all: remove all occurences
+  * exclude : remove the duplicate from the list to be applied
 
-These can also be set outside a particular BACnet object. Duplicates set in this
-way will be applied to ALL PV names
+The value exclude ONLY makes sense when defined in a local duplicates list.
 
 .. _component:
 

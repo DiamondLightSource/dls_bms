@@ -166,13 +166,13 @@ def checkArgs(inputFileType, outputFormat, inputFilename, masterFilename):
 
 def getBMSConfig(configFile):
     """
-    Load config file into a :ref:`ConfigObj<configObj>` object.
+    Load config file into a :ref:`ConfigObj<configobj_top>` object.
 
     Args:
         configFile: fully specified name of config file.
 
     Returns:
-        A :ref:`ConfigObj<configObj>` object or `None`.
+        A :ref:`ConfigObj<configobj_top>` object or `None`.
     """
     config = None
     try:
@@ -185,7 +185,7 @@ def getBMSConfig(configFile):
 
 def extractIds(config):
     """
-    Extract object Ids from a :ref:`ConfigObj<configObj>` object.
+    Extract object Ids from a :ref:`ConfigObj<configobj_top>` object.
 
     Args:
         config: contents of ini file
@@ -202,7 +202,7 @@ def extractIds(config):
 
 def extractTypes(config, objectIds):
     """
-    Extract object types from a :ref:`ConfigObj<configObj>` object.
+    Extract object types from a :ref:`ConfigObj<configobj_top>` object.
 
     Args:
         config: contents of ini file
@@ -219,7 +219,7 @@ def extractTypes(config, objectIds):
 
 def extractDuplicates(config):
     """
-    Extract duplicates from a :ref:`ConfigObj<configObj>` object.
+    Extract duplicates from a :ref:`ConfigObj<configobj_top>` object.
 
     Args:
         config: contents of ini file
@@ -236,6 +236,21 @@ def extractDuplicates(config):
 
 
 def checkDuplicates(duplicates, config, objectId):
+    """
+    Check a BACnet object's local duplicates. Use these to adjust a starting
+    set of duplicates; the latter probably being the global set of duplicates.
+    If the duplicate already exists its value can be changed. If the duplicate
+    already exists, and its local value it set to 'exclude', it will be removed
+    from the starting duplicate list.
+
+    Args:
+        duplicates (dict): the starting/global set of duplicates
+        config: contents of init file
+        objectId (str): the current BACnet object ID
+
+    Returns:
+        The duplicates list with any local modifications applied.
+    """
     if 'duplicates' in config[objectId]:
         newDuplicates = duplicates.copy()
         for duplicate in config[objectId]['duplicates']:

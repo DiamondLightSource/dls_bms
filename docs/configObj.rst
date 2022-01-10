@@ -1,4 +1,4 @@
-.. _configObj_overview:
+.. _configobj_top:
 
 ConfigObj Python Module
 =======================
