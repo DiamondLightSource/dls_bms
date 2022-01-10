@@ -251,22 +251,6 @@ def checkDuplicates(duplicates, config, objectId):
     return newDuplicates
 
 
-def checkDuplicates(duplicates, config, objectId):
-    if 'duplicates' in config[objectId]:
-        newDuplicates = duplicates.copy()
-        for duplicate in config[objectId]['duplicates']:
-            if duplicate in newDuplicates:
-                newDuplicates.pop(duplicate)
-            keep = config[objectId]['duplicates'][duplicate]
-            if keep == 'exclude':
-                pass
-            else:
-                newDuplicates.update({duplicate: keep})
-    else:
-        newDuplicates = duplicates
-    return newDuplicates
-
-
 def addIdDuplicate(duplicates, pvName):
     newDuplicates = duplicates
     elements = pvName.split(':')
