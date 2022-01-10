@@ -37,7 +37,7 @@ TITLE_ROW = 7
 
 def getConfigDir(args):
     """
-    Determine directory containing configuration file i.e. bms.ini.
+    Determine directory containing configuration files e.g. bms.ini.
     Defaults to the current working directory.
     Can be overridden via environment variable DLS_BMS_CONFIG_DIR or
     the -d command line option, in that order.
@@ -55,12 +55,31 @@ def getConfigDir(args):
 
 
 def getIniFile(configDir):
+    """
+    Determine path to ini file and check that it is useable.
+
+    Args:
+        configDir (str): directory for configuration files.
+
+    Returns:
+        The ini file name.
+    """
     iniFile = configDir + 'bms.ini'
     checkFile(iniFile, type = 'INI file')
     return iniFile
 
 
 def getMasterFile(configDir, args):
+    """
+    Determine path to master PV name file and check that it is useable.
+
+    Args:
+        configDir (str): directory for configuration files.
+        args (`GenPvNameArgs`): a container holding the command line arguments.
+
+    Returns:
+        The master csv file name.
+    """
     masterFile = 'master.csv'
     if args.masterFilename is not None:
         masterFile = args.masterFilename
@@ -70,10 +89,23 @@ def getMasterFile(configDir, args):
 
 
 def _print(message):
+    """
+    Local print method. Multiple calls create a CSV record.
+
+    Args:
+        message (str): text to be printed.
+    """
     print(message, ',', end='', sep='')
 
 
 def prt(text, ul=False):
+    """
+    Configured print method, with option to underline
+
+    Args:
+        text (str): text to be printed.
+        ul (bool): whether to underline, default = False
+    """
     ul_on = '\033[4m'
     ul_off = '\033[0m'
     if ul:
@@ -96,6 +128,13 @@ def printError(message, stop=False):
 
 
 def checkFile(filename, type = ''):
+    """
+    Check file exists and readable.
+
+    Args:
+        filename (str): name of file to be checked
+        type (str): type of file, used only for error messages
+    """
     if type is not '':
         type = type + ' '
     if filename is not None:
@@ -108,6 +147,17 @@ def checkFile(filename, type = ''):
 
 
 def checkArgs(inputFileType, outputFormat, inputFilename, masterFilename):
+    """
+    Perform checks on command line arguments. Currently limited to some
+    checks on filenames and invalid combinations of arguments.
+
+    Args:
+        inputFileType (int): input CSV file type. See FILE_TYPE definitions
+                             e.g. IFM_FILE_TYPE, MASTER_FILE_TYPE
+        outputFormat (int): output column format (2|4|10)
+        inputFilename (str): name of input CSV file for conversion.
+        masterFilename (str): name of master PV name file.
+    """
     # TODO: replace the hardcoded use of 10 here
     if inputFileType == MASTER_FILE_TYPE and outputFormat == 10:
         printError('ERROR: invalid format combination', True)
@@ -115,6 +165,15 @@ def checkArgs(inputFileType, outputFormat, inputFilename, masterFilename):
 
 
 def getBMSConfig(configFile):
+    """
+    Load config file into a :ref:`ConfigObj<configObj>` object.
+
+    Args:
+        configFile: fully specified name of config file.
+
+    Returns:
+        A :ref:`ConfigObj<configObj>` object or `None`.
+    """
     config = None
     try:
         config = ConfigObj(configFile)
@@ -125,6 +184,15 @@ def getBMSConfig(configFile):
 
 
 def extractIds(config):
+    """
+    Extract object Ids from a :ref:`ConfigObj<configObj>` object.
+
+    Args:
+        config: contents of ini file
+
+    Return:
+        `List` of object Ids.
+    """
     objectIds = []
     for objectId in config.sections:
         if objectId.isnumeric():
@@ -133,6 +201,16 @@ def extractIds(config):
 
 
 def extractTypes(config, objectIds):
+    """
+    Extract object types from a :ref:`ConfigObj<configObj>` object.
+
+    Args:
+        config: contents of ini file
+        objectids (list): list of object ids to get types for
+
+    Return:
+        `List` of object types.
+    """
     types = []
     for objectId in objectIds:
         types.append(config[objectId]['type'])
@@ -140,6 +218,15 @@ def extractTypes(config, objectIds):
 
 
 def extractDuplicates(config):
+    """
+    Extract duplicates from a :ref:`ConfigObj<configObj>` object.
+
+    Args:
+        config: contents of ini file
+
+    Return:
+        `List` of object Ids.
+    """
     duplicates = []
     try:
         duplicates = config['duplicates']

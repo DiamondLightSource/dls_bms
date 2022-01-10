@@ -59,7 +59,7 @@ def parseArgs():
         default=2,
         type=int,
         choices=[2, 4, 10],
-        help='Output column format (2|4|10, default = False)',
+        help='Output column format (2|4|10, default = 2)',
     )
     parser.add_argument(
         '-r',

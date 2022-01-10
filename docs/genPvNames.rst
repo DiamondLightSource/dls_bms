@@ -26,7 +26,7 @@ Usage
                             (default = False)
       -m, --master_list     Use master list file as input form (default = False)
       -o {2,4,10}, --output_format {2,4,10}
-                            Output column format (2|4|10, default = False)
+                            Output column format (2|4|10, default = 2)
       -r {1..98}, --header_rows {1..98}
       -d CONFIG_DIR, --config_dir CONFIG_DIR
                             Directory containing BMS config files
@@ -120,6 +120,26 @@ Master Format
 +-------------+--------+
 | PV name     | 6      |
 +-------------+--------+
+
+Output Format
+-------------
+
+Specifies the columns in the selected output format, (2|4|10). The columns if
+each format are as follows:
+
++--------+-----------------------------------------------------------------------------------------------------+
+| Format | Columns                                                                                             |
++========+=====================================================================================================+
+| 2      | name, pvName                                                                                        |
++--------+-----------------------------------------------------------------------------------------------------+
+| 4      | objectId, name, pvName, existingPvName                                                              |
++--------+-----------------------------------------------------------------------------------------------------+
+| 10     | objectId, name, objectType, instance, description, unitCode, None, activeText, inactiveText, pvName |
++--------+-----------------------------------------------------------------------------------------------------+
+
+Output format 10 contains an enhanced set of values derived from input IFM
+files. As such it is only valid when using input file type IFM, required to get
+access to all the required output data.
 
 Documentation
 -------------

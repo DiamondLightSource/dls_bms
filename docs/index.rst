@@ -13,6 +13,7 @@ Contents:
    overview
    pipenv
    bms_ini
+   configObj
    genPvNames
    guiProcess
    dls_bms
