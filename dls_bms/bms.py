@@ -267,6 +267,21 @@ def checkDuplicates(duplicates, config, objectId):
 
 
 def addIdDuplicate(duplicates, pvName):
+    """
+    Determine if the PV name can be used to derive a standard ID name, in form
+    character and 2 digits e.g. I03. Splits the PV name and attempts to do
+    so from the first element e.g. SV03I from SV03I-BM-IP2C-01:IO3:CL3ASP.
+    If this can be done adds the constructed ID name to the duplates list.
+
+    For further information see :ref:`bms_ini<id_duplicates>`
+
+    Args:
+        duplicates (dict): the starting/global set of duplicates
+        pvName (str): the PV name
+
+    Returns:
+        The duplicates list with any local modifications applied.
+    """
     newDuplicates = duplicates
     elements = pvName.split(':')
     if len(elements) > 0:

@@ -135,6 +135,27 @@ Possible values for items in the duplicates list are [first|last|all|exclude].
 
 The value exclude ONLY makes sense when defined in a local duplicates list.
 
+.. _id_duplicates:
+
+id_duplicates
+"""""""""""""
+
+By default the PV name generation attempts to derive and add a PV location ID
+to the local duplicates list. If added this duplicate is set to 'all'
+(see :ref:`duplicates`. This is
+done by default as duplication of the PV name location, within the derived PV
+name, was found to be a common occurence. Making this behaviour a defult
+removes the need to specifiy it muliple times. 
+
+Initially the code looks to see if the PV name can be used to derive
+a standard ID name, in the form character and 2 digits e.g. I03. It splits
+the PV name and attempts to do so from the first element e.g. SV03I from
+SV03I-BM-IP2C-01:IO3:CL3ASP. If this can be done the constructed ID name
+is added to the local duplicates list.
+
+This behaviour can be disabled for individual BACnet object Ids by
+setting the id_duplicates name value pair to 'off'.
+
 .. _component:
 
 component
