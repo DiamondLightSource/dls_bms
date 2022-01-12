@@ -52,18 +52,26 @@ csv_file
 
 CSV file defining the BACnet device names to be processed.
 
+.. _master_file:
+
 master_file
 ^^^^^^^^^^^
 
 The master CSV file specifies a set of previously defined BACnet devices and
 corresponding EPICS PV names. This is used to check whether each automatically
-generated PV name has been already used, with the aim of preventing PV name
-duplication.
+generated PV name is already in active use, with the aim of detecting the
+generation of PV names that are **already in use**. PV names are taken from
+column 7, starting at 1. Row 1 of the file is assumed to be header defining
+the row contents. Current row definitions in the mater file are:
+
+Device, Device description, type, inst, Object BACnet name, Object description, EPICS name
 
 It is optional to define the name of this file on the command line. By default
 the file name master.csv is used. Again by default this is assumed to be in the
 current working directory when running the generator. To override this the
 location of configuration files can be set as in :ref:`configure_file_location`.
+
+.. _input_file_types:
 
 Input File Types
 ----------------
@@ -120,6 +128,8 @@ Master Format
 +-------------+--------+
 | PV name     | 6      |
 +-------------+--------+
+
+.. _output_format:
 
 Output Format
 -------------

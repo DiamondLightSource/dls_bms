@@ -35,6 +35,13 @@ INACTIVE_TEXT_COLUMN = 14
 ACTIVE_TEXT_COLUMN = 15
 TITLE_ROW = 7
 
+
+#
+# The following methods are associated with the automatic BACnet device PV
+# name generation.
+#
+
+
 def getConfigDir(args):
     """
     Determine directory containing configuration files e.g. bms.ini.
@@ -245,7 +252,7 @@ def checkDuplicates(duplicates, config, objectId):
 
     Args:
         duplicates (dict): the starting/global set of duplicates
-        config: contents of init file
+        config: contents of ini file
         objectId (str): the current BACnet object ID
 
     Returns:
@@ -295,6 +302,16 @@ def addIdDuplicate(duplicates, pvName):
 
 
 def removeDuplicates(pvName, duplicates):
+    """
+    Remove duplicates as specied via ini file in PV names
+
+    Args:
+        pvName (str): starting PV name
+        duplicates (dict): spcification of duplicates for removal
+
+    Returns:
+        pvName with duplicates removed
+    """
     for duplicate in duplicates:
         ndup = pvName.count(duplicate)
         if ndup > 0:
@@ -317,14 +334,49 @@ def removeDuplicates(pvName, duplicates):
 
 
 def getIdType(config, objectId):
+    """
+    Get BACnet type for an object Id
+
+    Args:
+        config : contents of ini file
+        objectid (str): the required BACnet object ID
+
+    Returns:
+        BACnet type for the object Id
+    """
     return config[objectId]['type']
 
 
 def getIdRoot(config, objectId):
+    """
+    Get BACnet root for an object Id
+    
+    Args:
+        config : contents of ini file
+        objectid (str): the required BACnet object ID
+
+    Returns:
+        BACnet root for the object Id
+    """
     return config[objectId]['root']
 
 
 def getSpecifiedRoot(config, objectId, instance):
+    """
+    Determines the PV root name for a specified device on a BACnet object.
+    The mapping between instances/devices and PV root names is specified in
+    the ini file (see :ref:`bms_ini<type>` and :ref:`bms_ini<devices>`).
+    The use of the objects name value pair is deprecated but kept for now
+    (see :ref:`bms_ini<devices>`).
+
+    Args:
+        config : contents of ini file
+        objectId (str): the required BACnet object ID
+        instance (str): the required device instance number
+
+    Returns:
+        The mapped PV root name.
+    """
     section = ''
     for section in config[objectId].sections:
         try:
@@ -341,6 +393,18 @@ def getSpecifiedRoot(config, objectId, instance):
 
 
 def removeRedundantContent(redundantContent, startingString, start=True):
+    """
+    Remove one instance of redundant content from a string.
+
+    Args:
+        redundantContent (str): the content to be removed
+        startingString (str): the initial string
+        start (bool): whether to remove content from the start or end of the
+                      initial string (default True = start).
+
+    Returns:
+        The string with content removed.
+    """
     #
     # Potentially remove a single (count=1) redundant portion of a string,
     # ignoring case (flags=re.I)
@@ -352,6 +416,16 @@ def removeRedundantContent(redundantContent, startingString, start=True):
 
 
 def extractComponent(root):
+    """
+    Extract 'component', the third element, from a PV root name
+    e.g. IP2C from SV03I-BM-IP2C-01.
+
+    Args:
+        root (str): PV root name
+
+    Returns:
+        component or NONE if failure.
+    """
     elements = root.split('-')
     component = NONE
     if len(elements) > 2:
@@ -360,6 +434,18 @@ def extractComponent(root):
 
 
 def checkComponentRemoval(config, objectId):
+    """
+    Determine whether component removal is on or off
+    see :ref:`ini file component name value<component>`.
+
+    Args:
+        config : contents of ini file
+        objectId (str): the required BACnet object ID
+
+    :return: Whether component removal is on (True) or off (False)
+    :rtype: bool
+
+    """
     status = False
     try:
         component = config[objectId]['component']
@@ -370,6 +456,21 @@ def checkComponentRemoval(config, objectId):
 
 
 def appendToRoot(root, name, config, objectId, fieldCount):
+    """
+    Construct detailed PV name by appending relevant sections of BACnet
+    device name to root.
+
+    Args:
+        root (str): PV root name
+        name (str): BACnet device name
+        config : contents of ini file
+        objectId (str): the required BACnet object ID
+        fieldCount (int): field count for start of relevant sections of
+                          BACnet device name.
+
+    :return: PV name
+    :rtype: str
+    """
     pvName = root
     elements = name.split('\'')
     component = extractComponent(pvName)
@@ -388,12 +489,22 @@ def appendToRoot(root, name, config, objectId, fieldCount):
             pvName += element
             pvName += ':'
         i += 1
-    pvName = pvName.rstrip(':')  # Remove the trailing colon
+    pvName = pvName.rstrip(':') # Remove the trailing colon
     pvName = pvName.upper()
     return pvName
 
 
 def getFieldCount(config, objectId):
+    """
+    Get field count for BACnet device name from ini file content.
+
+    Args:
+        config : contents of ini file
+        objectId (str): the required BACnet object ID
+
+    :return: fieldCount
+    :rtype: int
+    """
     fieldCount = 1
     try:
         fieldCount = int(config[objectId]['field_count'])
@@ -403,6 +514,21 @@ def getFieldCount(config, objectId):
 
 
 def getRootFieldRange(config, objectId):
+    """
+    Get field range for BACnet device name from ini file content.
+    Perform some checks to ensure this is specified sensibly.
+
+    Args:
+        config : contents of ini file
+        objectId (str): the required BACnet object ID
+
+    :return: start field
+    :rtype: int
+    :return: end field
+    :rtype: int
+    :return: field count
+    :rtype: int
+    """
     success = False
     istart = -99
     iend = -99
@@ -431,6 +557,28 @@ def getRootFieldRange(config, objectId):
 
 
 def assignRootFromName(bacnetName, config, objectId):
+    """
+    Assign root from BACnet device name, based on values specified via the ini
+    file. Search within the field range for a pattern that matches one of the
+    BACnet roots. The field range end is decremented, unitl = start, to try
+    and identify one of the variable size roots. If we fail to find a matching
+    BACnet root then use the specified default.
+
+    Args:
+        bacnetName (str): the BACnet device name
+        config : contents of ini file
+        objectId (str): the required BACnet object ID
+
+    :return: Number of times the field range end has been decremented.
+             Zero if search failed and the default was used.
+    :rtype: int
+    :return: Initial width of field range
+    :rtype: int
+    :return: PV root name
+    :rtype: str
+    :return: The BACnet device name root that was matched
+    :rtype: str
+    """
     trying = True
     decremented = 0
     #
@@ -472,7 +620,7 @@ def createPvName(instance, name, config, objectId):
     """
     Entry point to conversion of BACnet property name to EPICS PV name.
     Gets conversion type for the device. Uses this to dynamically call the
-    relevant conversion method. Coversion methods all need to have the same
+    relevant conversion method. Conversion methods all need to have the same
     arguments whether they are used or not.
 
     Args:
@@ -499,6 +647,13 @@ def createPvName(instance, name, config, objectId):
 
 
 def checkPvNameLength(pvName):
+    """
+    Check length of PV name doesn't exceed maximum.
+    Print message to standard error if any do axceed the maximum.
+
+    Args:
+        pvName (str): PV name
+    """
     length = len(pvName) + 1
     if length > MAX_LENGTH:
         printError(
@@ -509,6 +664,14 @@ def checkPvNameLength(pvName):
 
 
 def checkUniquePvNames(pvNames):
+    """
+    Check whether all the determined PV names are unique;
+    check that none are repeated. Print any that are not unique
+    to standard error.
+
+    Args:
+        pvNames (list): list of generated PV names
+    """
     nPvNames = len(pvNames)
     seen = set()
     if nPvNames == len(set(pvNames)):
@@ -523,6 +686,16 @@ def checkUniquePvNames(pvNames):
 
 
 def openCsvFile(csvFilename):
+    """
+    Open CSV file. print message to standard error and exit if get error
+    opening the file.
+
+    Args:
+        csvFilename (str): CSV file name
+
+    Returns:
+        On success a file object representing the opened file
+    """
     try:
         csvfile = open(csvFilename, newline='', encoding = 'latin-1')
     except FileNotFoundError as e:
@@ -532,12 +705,31 @@ def openCsvFile(csvFilename):
 
 
 def performPostgresSubstitutions(name):
+    """
+    Ensure Postgres database compatitbility by substituting certain
+    characters, ampersand => &amp and single quote => &apos.
+
+    Args:
+        name (str): name string
+
+    :return: Name with characters substituted
+    :rtype: str
+    """
     name = name.replace('&', '&amp;')
     name = name.replace('\'', '&apos;')
     return name
 
 
 def checkHeaderRow(row, rowNumber):
+    """
+    Perform checks on header format.
+    Currently somewhat limited.
+    Print message to standard error and exit on error.
+
+    Args:
+        row (list): contents of row from header
+        rowNumber (int): corresponding header row number
+    """
     headerOk = False
     if rowNumber == TITLE_ROW:
         if (
@@ -552,6 +744,19 @@ def checkHeaderRow(row, rowNumber):
 
 
 def skipHeader(reader, fileType, headerRows=8):
+    """
+    Skip and check header when reading CSV file.
+
+    Args:
+        reader : a reader object from the Python csv module, initially
+                 pointing to the start of the file
+        fileType (int): input CSV file type
+        headerRows (int): number of rows in header; default 8
+
+    Returns:
+        A reader object from the Python csv module, pointing to after the
+        header.
+    """
     if fileType == MASTER_FILE_TYPE:
         headerRows = 1
     elif headerRows < 0:
@@ -563,6 +768,25 @@ def skipHeader(reader, fileType, headerRows=8):
 
 
 def extractData(row, filetype):
+    """
+    Extract column values from CSV file row based on file type,
+    see :ref:`input file types<input_file_types>`
+
+    Args:
+        row (list): values in row
+        filetype (int): file type 
+
+    :return: BACnet object id
+    :rtype: str
+    :return: BACnet object instance
+    :rtype: str
+    :return: BACnet device name
+    :rtype: str
+    :return: previously existing PV name
+    :rtype: str
+    :return: list of BACnet parameter values
+    :rtype: list
+    """
     data = []
     global OBJECT_TYPE, DESCRIPTION, UNIT_CODE, ACTIVE_TEXT, INACTIVE_TEXT
     if filetype == MASTER_FILE_TYPE:
@@ -591,6 +815,20 @@ def extractData(row, filetype):
 def outputCsvData(
     outputFormat, objectId, instance, name, existingPvName, data, pvName
 ):
+    """
+    Output data in CSV format according to specified format,
+    see :ref:`output CSV format<output_format>`. Data sent to standard
+    output.
+
+    Args:
+        outputFormat (int): output CSV format
+        objectId (str): BACnet object id
+        instance (str): BACnet object instance
+        name (str): BACnet device name
+        existingPvName (str): previously existing PV name
+        data (list): list of BACnet parameter values
+        pvName (str): new PV name
+    """
     if outputFormat == 2:
         print(name + ',' + pvName)
     elif outputFormat == 4:
@@ -609,6 +847,13 @@ def outputCsvData(
 
 
 def loadMasterFilePvs(masterFilename):
+    """
+    Load PV names active from master CSV file,
+    see :ref:`master file<master_file>`
+
+    Args:
+        masterFilename (str): fully specified name of master CSV file
+    """
     if masterFilename is not None:
         csvfile = openCsvFile(masterFilename)
         reader = csv.reader(csvfile, delimiter=',')
@@ -618,6 +863,13 @@ def loadMasterFilePvs(masterFilename):
 
 
 def isPvInMaster(pvName):
+    """
+    Check whether PV name is defined in the master CSV file as already in use.
+    Print message to standard error and exit if so.
+
+    Args:
+        pvName (str): PV name
+    """
     if pvName in masterPvNames:
         printError(
             'Error: PV ' + pvName + ' already exists in the master file', True
@@ -625,6 +877,15 @@ def isPvInMaster(pvName):
 
 
 def generatePvNames(args, config, startingDuplicates):
+    """
+    Point of entry to generation of PV names.
+    Goes through the CSV file and so-ordinates generation of PV names.
+
+    Args:
+        args (`GenPvNameArgs`): a container holding the command line arguments
+        config : contents of ini file
+        startingDuplicates (dict) : starting (e.g. global) duplicates
+    """
     fileType = args.inputFileType
     idSelected = args.idSelected
     postgresSubs = args.postgresSubs
@@ -672,6 +933,21 @@ def generatePvNames(args, config, startingDuplicates):
 
 
 def fixedRootPvName(instance, config, name, objectId):
+    """
+    Fixed root PV name conversion method,
+    see :ref:`root name conversion type<type>`.
+
+    Args:
+        instance (str): BACnet Object id. Whilst used as a string, the
+                        content is usually an integer.
+        config (list): Configuration data
+        name (str): Object name for conversion
+        objectId (str): BACnet Device id. Whilst used as a string, the
+                        content is usually an integer.
+
+    :return: PV name
+    :rtype: str
+    """
     root = getIdRoot(config, objectId)  # Start with the standard root
     fieldCount = getFieldCount(config, objectId)
     pvName = appendToRoot(root, name, config, objectId, fieldCount)
@@ -679,12 +955,42 @@ def fixedRootPvName(instance, config, name, objectId):
 
 
 def specifiedRootPvName(instance, config, name, objectId):
+    """
+    Specified root PV name conversion method,
+    see :ref:`root name conversion type<type>`.
+
+    Args:
+        instance (str): BACnet Object id. Whilst used as a string, the
+                        content is usually an integer.
+        config (list): Configuration data
+        name (str): Object name for conversion
+        objectId (str): BACnet Device id. Whilst used as a string, the
+                        content is usually an integer.
+
+    :return: PV name
+    :rtype: str
+    """
     root = getSpecifiedRoot(config, objectId, instance)
     pvName = appendToRoot(root, name, config, objectId, 1)
     return pvName
 
 
 def variableRootPvName(instance, config, name, objectId):
+    """
+    Variable root PV name conversion method,
+    see :ref:`root name conversion type<type>`.
+
+    Args:
+        instance (str): BACnet Object id. Whilst used as a string, the
+                        content is usually an integer.
+        config (list): Configuration data
+        name (str): Object name for conversion
+        objectId (str): BACnet Device id. Whilst used as a string, the
+                        content is usually an integer.
+
+    :return: PV name
+    :rtype: str
+    """
     decremented, fieldCount, root, rootId = (
         assignRootFromName(name, config, objectId))
     if root == NONE:
@@ -700,6 +1006,15 @@ def variableRootPvName(instance, config, name, objectId):
     # The rootId string is effectively replacing the root string
     pvName = removeRedundantContent(rootId + ':', pvName, False)
     return pvName
+
+
+#
+# The following methods are associated with the conversion of existing files
+# that contain references to BACnet device PV names. The new automatic PV
+# name generation process will have resulted in a mapping between existing
+# and new PV names. These methods are part of the process of mapping bewteen
+# those in existing files/applications e.g. XML GUi files.
+#
 
 
 def readPvConversion(conversionFile):
