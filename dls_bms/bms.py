@@ -1038,6 +1038,16 @@ def readPvConversion(conversionFile):
 
 
 def replacePvNames(file, tag):
+    """
+    Replace existing PV names that occur in a specific XML tag with new
+    generated PV names. Searches every tag found of the specified type
+    for any value of the known existing PV names. If found replaces tag
+    value with new generated equivalent.
+
+    Args:
+        file : parsed content of XML file
+        tag (str) : tag to be searched for
+    """
     tags = file.getElementsByTagName(tag)
     for tag in tags:
         for PV in existing:
@@ -1052,8 +1062,17 @@ def replacePvNames(file, tag):
 
 
 def locateMacroSection(pvName):
-    # Split the PV name and find which part has the macro
-    # Currently assumed to be in the first section only
+    """
+    Locate section of PV name containing use of a macro.
+    Split the PV name and find which part has a macro.
+    Macro currently assumed to be in the first/root section of the PV name.
+
+    Args:
+        pvName (str): PV name
+
+    :return: the matched PV name section containing a macro
+    :rtype: str
+    """
     macroSection = None
     sections = pvName.split(':')
     sections = sections[0].split('-')
@@ -1066,7 +1085,18 @@ def locateMacroSection(pvName):
 
 
 def getMacroRange(macroSection):
-    # Find the text before and after the macro
+    """
+    Find text before and after the macro in the section of a PV name containing
+    a macro.
+
+    Args:
+        macroSection (str): the PV section containing a macro
+
+    :return: Text before the macro, or None
+    :rtype: str
+    :return: Text after the macro, or None
+    :rtype: str
+    """
     head = None
     tail = None
     m = re.match(
