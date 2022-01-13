@@ -1107,8 +1107,12 @@ def getMacroRange(macroSection):
         tail = m.group('tail')
     else:
         m = re.match(r"(?P<head>\w+)\$\([A-Za-z0-9_-]*\)", macroSection)
-    if m:
-        head = m.group('head')
+        if m:
+            head = m.group('head')
+        else:
+            m = re.match(r"\$\([A-Za-z0-9_-]*\)(?P<tail>\w+)", macroSection)
+            if m:
+                tail = m.group('tail')
     return head, tail
 
 
