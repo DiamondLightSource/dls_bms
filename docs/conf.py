@@ -47,6 +47,8 @@ extensions = [
     "sphinx.ext.inheritance_diagram",
     # Add multiple versions of documentation on CI
     "sphinx_multiversion",
+    # Add to do extension
+    "sphinx.ext.todo",
 ]
 
 # If true, Sphinx will warn about all references where the target cannot
@@ -105,6 +107,8 @@ rst_epilog = """
 .. _Diamond Light Source:
     http://www.diamond.ac.uk
 """
+
+todo_include_todos = True
 
 # -- Options for HTML output -------------------------------------------------
 

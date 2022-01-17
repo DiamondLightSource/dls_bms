@@ -21,6 +21,9 @@ class Macro:
         self.macroName = macroName
 
     def __str__(self):
+        """
+        Utility method to create string for user friendly printing.
+        """
         return 'Macro name %s' % (self.macroName)
 
     def setPvName(self, pvName):
@@ -58,8 +61,9 @@ class Macro:
     def __locateMacro(self):
         """
         Attempt to locate the macro in the PV name
+        
+        todo: Check macro only occurs once
         """
-        # TODO: check macro only occurs once
         count = 0
         self.macroSectionId = -1
         for i, pvNameSection in enumerate(self.pvNameSections):
@@ -78,7 +82,9 @@ class Macro:
             self.macroSection = self.pvNameSections[self.macroSectionId]
 
     def getMacroRange(self):
-        # Find the text before and after the macro
+        """
+        Find the text before and after the macro
+        """
         self.head = None
         self.tail = None
         m = re.match(
@@ -97,4 +103,10 @@ class Macro:
                 self.head = m.group('head')
 
     def setMatch(self, match):
+        """
+        Set whether a match has been found for this macro.
+
+        Args:
+            match (bool): whether a match has been found
+        """
         self.match = match

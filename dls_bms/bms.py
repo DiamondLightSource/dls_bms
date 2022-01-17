@@ -164,8 +164,9 @@ def checkArgs(inputFileType, outputFormat, inputFilename, masterFilename):
         outputFormat (int): output column format (2|4|10)
         inputFilename (str): name of input CSV file for conversion.
         masterFilename (str): name of master PV name file.
+
+    :todo: replace the hardcoded use of outputFormat = 10
     """
-    # TODO: replace the hardcoded use of 10 here
     if inputFileType == MASTER_FILE_TYPE and outputFormat == 10:
         printError('ERROR: invalid format combination', True)
     checkFile(inputFilename)
@@ -1086,11 +1087,11 @@ def locateMacroSection(pvName):
 
 def getMacroRange(macroSection):
     """
-    Find text before and after the macro in the section of a PV name containing
-    a macro.
+    Find text before and after the macro in the section of a PV name
+    possibly containing use of a macro.
 
     Args:
-        macroSection (str): the PV section containing a macro
+        macroSection (str): the PV section that may contain a macro
 
     :return: Text before the macro, or None
     :rtype: str
@@ -1117,6 +1118,24 @@ def getMacroRange(macroSection):
 
 
 def findRootMacroContext(pvName, head, tail):
+    """
+    Based on head and tail from a macro determination find possible
+    context in the root of a PV name that doesn't contain a macro.
+
+    Args:
+        pvName (str): PV name
+        head (str): text before macro or None
+        tail (str): text after macro or None
+
+    :return: Number of times text before macro found
+    :rtype: int
+    :return: Number of times text after macro found
+    :rtype: int
+    :return: Index of root section text before macro last found at
+    :rtype: int
+    :return: Index of root section text after macro last found at
+    :rtype: int
+    """
     pvns = pvName.split(':')
     pvns = pvns[0].split('-')
     nstart = 0
@@ -1134,24 +1153,62 @@ def findRootMacroContext(pvName, head, tail):
 
 
 def findMacroContext(pvName, macro):
+    """
+    Based on head and tail from a macro determination find possible context in
+    a PV name that doesn't contain a macro.
+    Looks for matching head **and** tail within the relevant section of the
+    PV name.
+
+    Args:
+        pvName (str): 
+        macro : a `Macro` object
+
+    :return: number of times head found
+    :rtype: int
+    :return: number of times tail found
+    :rtype: int
+    """
     pvns = pvName.split(':')
     nstart = 0
     nend = 0
+    # Is the macro section within this PV name?
     if macro.macroSectionId < len(pvns):
+        # Extract the section
         section = pvns[macro.macroSectionId]
+        # Is the macro head present?
         if macro.head is not None and section.startswith(macro.head):
             nstart += 1
+            # Is the macro tail also present?
             if macro.tail is not None and section.endswith(macro.tail):
                 nend += 1
     return nstart, nend
 
 
 def checkSuccess(nstart, nend, istart, iend):
+    """
+    Based on results of macro context search e.g. from findRootMacroContext
+    check some success criterion for that search.
+
+    Args:
+        nstart (int): Number of times text before macro found
+        nend (int): Number of times text after macro found
+        istart (int): Index of root section text before macro last found at
+        iend (int): Index of root section text after macro last found at
+
+    :return: Result of check on success criterion
+    :rtype: bool
+
+    :todo: Re-visit condition for to at least find are start or end. Would
+           a standalone macro be ok?
+    """
     success = True
+    # The macro context should only be found once
     if nstart > 1 or nend > 1:
         success = False
+    # There needs to be some context, at least a start or end
     if nstart == 0 and nend == 0:
         success = False
+    # If we find a start and end they should be in the same section
     if istart > -1 and iend > -1:
         if istart != iend:
             success = False
@@ -1159,6 +1216,20 @@ def checkSuccess(nstart, nend, istart, iend):
 
 
 def checkWiderRootMacroContext(pvName, existing, istart):
+    """
+    Check whether a PV name containing a macro could be expanded to
+    match an existing PV name.
+    Replaces the macro field with the corresponding field in the existing
+    PV name and checks for a match.
+
+    Args:
+        pvName (str): PV name containing macro
+        existing (str): an existing PV name
+        istart (int): the root field in the PV name containing a macro
+
+    :return: Whether a match is found
+    :rtype: bool
+    """
     match = False
     #
     pvns = pvName.split(':')
@@ -1181,6 +1252,15 @@ def checkWiderRootMacroContext(pvName, existing, istart):
 
 
 def getMacro(macroSection):
+    """
+    Get the macro from a string believed to contain one.
+
+    Args:
+        macroSection (str): macro containing string
+
+    :return: The macro
+    :rtype: str
+    """
     macro = None
     start = macroSection.find('$')
     end = macroSection.find(')', start)
@@ -1190,6 +1270,19 @@ def getMacro(macroSection):
 
 
 def applyMacro(pvName, macro, head, tail, istart):
+    """
+    Replace part of a PV name with the use of a macro.
+
+    Args:
+        pvName (str): PV name for macro replacement
+        macro (str): macro to be inserted in PV name
+        head (str): text to go before macro
+        tail (str): text to go after macro
+        istart (int): field in root of PV name to take macro
+
+    :return: PV name with macro
+    :rtype: str
+    """
     pvns = pvName.split(':')
     root_sections = pvns[0].split('-')
     new = ''
@@ -1211,14 +1304,20 @@ def applyMacro(pvName, macro, head, tail, istart):
 
 
 def generateMacroPvName(pvName, newPvName):
-    #
-    # pvName: a PV name, assumed to contain a macro, which has been found to
-    #         fit one to be replaced by a new form
-    # newPvName: a new PV name, corresponding to the one to be replaced,
-    #            requiring the addition of a macro as in pvName
-    #
+    """
+    Co-ordinate process of applying a macro found in one PV name to another
+    PV name found suitable for application of the macro.
+
+    Args:
+        pvName (str): a PV name, assumed to contain a macro, which has been
+                      found to fit one to be replaced by a new form
+        newPvName: a new PV name, corresponding to the one to be replaced,
+                   requiring the addition of a macro as in pvName
+
+    :return: New PV name with macro aaplied
+    :rtype: str
+    """
     newPvMacroName = None
-    #
     try:
         macroSection = locateMacroSection(pvName)
         if macroSection is not None:
@@ -1249,6 +1348,17 @@ def generateMacroPvName(pvName, newPvName):
 
 
 def checkExisting(pvName):
+    """
+    Check list of existing PVs for macro, and context, found in PV name
+
+    Args:
+        pvName (str): initial PV name to search for macro
+
+    :return: whether macro and context has been matched in the PV name
+    :rtype: bool
+    :return: location of match in existing PV list
+    :rtype: int
+    """
     matched = False
     match = -1
     matchCount = 0
@@ -1269,12 +1379,36 @@ def checkExisting(pvName):
 
 
 def itIsPvName(value):
-    # Clearly the logic needs improving
+    """
+    Check if string is a valid PV name.
+
+    Args:
+        value (str): possible PV name
+
+    :return: Whether passes validity tests
+    :rtype: bool
+
+    :todo: validity test need improving
+    """
     charSet = [':', '-']
     return True in [c in value for c in charSet]
 
 
 def forwardSearch(value, index, end):
+    """
+    Search a string for certain characters. The search covers a region of the
+    string from a given point to the end of the string e.g. going forward in
+    the string. The position of the character found closest to the search start
+    point is returned, or the end of the string.
+
+    Args:
+        value (str): string to be searched
+        index (int): index to start point for search
+        end (int): index to end of string
+
+    :return: index to character or end of string
+    :return: int
+    """
     indices = []
     indices.append(value.find(' ', index, end) - 1)
     indices.append(value.find('\n', index, end))
@@ -1290,6 +1424,20 @@ def forwardSearch(value, index, end):
 
 
 def backwardSearch(value, index, end):
+    """
+    Search a string for certain characters. The search covers a region of the
+    string from a given point to the beginning of the string e.g. going
+    backward in the string. The position of the character found closest to the
+    search start point is returned, or the beginning of the string i.e. 0.
+
+    Args:
+        value (str): string to be searched
+        index (int): index to start point for search
+        end (int): index to end of string
+
+    :return: index to character or beginning of string i.e. 0
+    :return: int
+    """
     indices = []
     indices.append(value.rfind(' ', 0, index) + 1)
     indices.append(value.rfind('\n', 0, index))
@@ -1305,11 +1453,28 @@ def backwardSearch(value, index, end):
 
 
 def matchPvName(value, macro):
+    """
+    Look for macro in passed string. If macro found in what looks like a
+    PV name go on to check if the macro is found in any PV names in the list
+    of existing PV names.
+
+    Args:
+        value (str): string to search
+        macro (str): macro to look for
+
+    :return: PV name containing macro
+    :rtype: str
+    :return: Whether macro and context is matched in existing PV name list
+    :rtype: bool
+    :return: Location of match in existing PV name list
+    :rtype: int
+    """
     pvName = None
     matched = False
     match = -1
     value = value.upper()
     macro = macro.upper()
+    # Count occurences of macro in value
     n = value.count(macro)
     start = 0
     end = len(value)
@@ -1321,12 +1486,23 @@ def matchPvName(value, macro):
         if index1 != -1 and index2 != -1:
             pvName = value[index1:index2]
             if itIsPvName(pvName):
-                # print('Found a PV with macros:', pvName)
+                # Found a PV with macro(s)
                 matched, match = checkExisting(pvName)
     return pvName, matched, match
 
 
 def extractPvName(value, macro):
+    """
+    Extract PV containing macro from string; return and set in the passed macro
+    object.
+
+    Args:
+        value (str): string containing a macro
+        macro : a `Macro` object
+
+    :return: The PV name
+    :rtype: str
+    """
     pvName = None
     vu = value.upper()
     mu = macro.macroName.upper()
@@ -1346,16 +1522,37 @@ def extractPvName(value, macro):
 
 
 def isMacroUsed(value):
+    """
+    Check if any of list of macros defined in module are contained in a string
+
+    Args:
+        value (str): string to check
+
+    :return: Whether macro(s) found
+    :rtype: bool
+    :return: First macro found
+    :rtype: str
+
+    :todo: ONLY returns the first macro found
+    """
     status = False
     for macro in macros:
         if macro.upper() in value.upper():
             status = True
             break
-    # TODO: this ONLY returns the first macro found.
     return status, macro
 
 
 def areMacrosUsed(value):
+    """
+    Check if any of list of macros defined in module are contained in string
+
+    Args:
+        value (str): string to check
+
+    :return: List of macros found, as `Macro` objects
+    :rtype: list
+    """
     macrosInUse = []
     for macro in macros:
         if macro.upper() in value.upper():
@@ -1365,15 +1562,35 @@ def areMacrosUsed(value):
 
 
 def checkPvNamesMatch(macros):
+    """
+    Check that all the macros relate to one pv name.
+    Work in progress, currently just returns True.
+
+    Args:
+        macros: list of macros, as `Macro` objects
+
+    :return: Whether all macros relate to one PV name
+    :rtype: bool
+
+    :todo: Implement check that all the macros relate to one pv name
+    """
     match = False
     n = len(macros)
     pvName = macros[0].pvName
-    # TODO: implement check that all the macros relate to one pv name
     match = True
     return match
 
 
 def macrosMatch(macros):
+    """
+    Count how many macros in list have been found to match.
+
+    Args:
+        macros: list of macros, as `Macro` objects
+    
+    :return: Match count
+    :rtype: int
+    """
     count = 0
     for macro in macros:
         if macro.match:
@@ -1382,6 +1599,18 @@ def macrosMatch(macros):
 
 
 def searchPvNames(macros):
+    """
+    Check if any of list of the macros defined in this module can have their
+    context matched in the list of existing PVs.
+    Generate a new PV name if so.
+
+    :todo: This is incomplete work. The only result currently is a print
+           on standard output. The GUI file output isn't changed.
+
+    :todo: There clearly should be some difference between the two case in the
+           macro.macroSectionId test. My guess is that the first one should use
+           findRootMacroContext rather than findMacroContext.
+    """
     for i, existingPv in enumerate(existing):
         eSections = existingPv.split(':')
         nSections = len(eSections)
@@ -1409,11 +1638,19 @@ def searchPvNames(macros):
 
 
 def generateNewPvName(pvName, existingPv, macros):
-    #
-    # pvName : PV name containing matched macros
-    # existingPv : Name from list of existing PVs for possible replacement
-    # macros : List of macros which may have been matched in pvName
-    #
+    """
+    Take macro and its context in a PV name and apply it to another existing
+    PV name to generate a version of that existing PV name using the macro.
+
+    Args:
+        pvName (str): PV name containing matched macros
+        existingPv (str): Name from list of existing PVs for possible replacement
+        macros : List of macros, as `Macro` objects, which may have been
+                 matched in pvName
+
+    :return: New PV name using macro
+    :rtype: str
+    """
     nameSections = pvName.split(':')
     rootSections = nameSections[0].split('-')
     existingNameSections = existingPv.split(':')
@@ -1434,6 +1671,18 @@ def generateNewPvName(pvName, existingPv, macros):
 
 
 def replaceRootMacroPvNames(file, tag):
+    """
+    Replace existing PV with new form, containing a root macro, integrating
+    the use of macro from the existing form. Apply only for specified XML tag
+    type.
+
+    Args:
+        file: Minidom document for writing the XML conversion
+        tag (str): XML tag
+
+    todo: One of the last works in development.
+          This should be re-visited, checked, tested etc
+    """
     tags = file.getElementsByTagName(tag)
     for tag in tags:
         try:
@@ -1450,6 +1699,19 @@ def replaceRootMacroPvNames(file, tag):
 
 
 def replaceMacroPvNames(file, tag):
+    """
+    Replace existing PV with new form integrating the use of macro from the
+    existing form. Apply only for specified XML tag type.
+
+    Args:
+        file: Minidom document for writing the XML conversion
+        tag (str): XML tag
+
+    todo: One of the last works in development.
+          This needs to be developed, checked, tested etc
+
+    todo: This doesn't change the XML output as yet
+    """
     tags = file.getElementsByTagName(tag)
     for tag in tags:
         try:

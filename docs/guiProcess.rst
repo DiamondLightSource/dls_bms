@@ -14,6 +14,17 @@ Parsing of the XML files is done via the
 `xml.dom.minidom <https://docs.python.org/3/library/xml.dom.minidom.html>`_
 module.
 
+A significant amount of effort was put into this and it should provide some
+assistance in converting usage of PV names between previously defined
+(existing) and new generated PV names. One major area of difficulty
+was the translation of PV names that contain macros to be fully defined at a
+later time. Time ran out on this contract and this latter work should seen as
+in progress and to be more fully completed. Whether to resurrect this line of
+work would obviously depend on the perceived benefits of converting GUI file
+use of PV names between their existing and new forms automatically versus
+manually. The code in bms.py has been documented, post development, to try and
+enable its continued use at a later date.
+
 Usage
 -----
 
