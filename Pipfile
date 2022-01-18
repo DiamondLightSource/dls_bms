@@ -26,10 +26,6 @@ typing-extensions = {version = ">=3.7.4.3", markers="python_version >= '3.7'" }
 [packages]
 # All other package requirements from setup.cfg
 dls_bms = {editable = true,path = "."}
-configobj = "*"
-sphinx = "*"
-sphinx-multiversion = "*"
-sphinx-rtd-theme = "*"
 
 [scripts]
 # Put coverage here so we don't interfere with debugging in the IDE
