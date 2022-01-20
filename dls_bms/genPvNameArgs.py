@@ -1,9 +1,11 @@
 from os import path
 
+
 class GenPvNameArgs:
     """
     Container class holding the parsed command line arguments.
     """
+
     def __init__(
         self,
         inputFilename,
@@ -13,7 +15,7 @@ class GenPvNameArgs:
         inputFileType,
         outputFormat,
         headerRows,
-        configDir=None
+        configDir=None,
     ):
         self.inputFilename = inputFilename
         self.masterFilename = masterFilename
