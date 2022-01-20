@@ -22,57 +22,54 @@ def parseGenPvNamesArgs():
     # Instantiate the parser
     parser = argparse.ArgumentParser()
     # Required positional arguments
-    parser.add_argument('csv_filename', help='Name of csv file')
+    parser.add_argument("csv_filename", help="Name of csv file")
     # Optional positional arguments
     parser.add_argument(
-        'master_filename',
-        help='Name of master csv file',
-        nargs='?',
-        default=None,
+        "master_filename", help="Name of master csv file", nargs="?", default=None,
     )
     # Optional arguments
     parser.add_argument(
-        '-i',
-        '--id_selected',
+        "-i",
+        "--id_selected",
         default=bms.NONE,
-        help='Select a specific BACnet object id to use from file',
+        help="Select a specific BACnet object id to use from file",
     )
     parser.add_argument(
-        '-n',
-        '--no_postgres',
-        action='store_true',
+        "-n",
+        "--no_postgres",
+        action="store_true",
         default=False,
-        help='Don\'t do any Postgres character substitution (default = False)',
+        help="Don't do any Postgres character substitution (default = False)",
     )
     parser.add_argument(
-        '-m',
-        '--master_list',
-        action='store_true',
+        "-m",
+        "--master_list",
+        action="store_true",
         default=False,
-        help='Use master list file as input form (default = False)',
+        help="Use master list file as input form (default = False)",
     )
     parser.add_argument(
-        '-o',
-        '--output_format',
+        "-o",
+        "--output_format",
         default=2,
         type=int,
         choices=[2, 4, 10],
-        help='Output column format (2|4|10, default = 2)',
+        help="Output column format (2|4|10, default = 2)",
     )
     parser.add_argument(
-        '-r',
-        '--header_rows',
+        "-r",
+        "--header_rows",
         default=-1,
         type=int,
         choices=range(1, 99),
-        help='Input file header rows)',
+        help="Input file header rows)",
     )
     parser.add_argument(
-        '-d',
-        '--config_dir',
+        "-d",
+        "--config_dir",
         default=None,
         type=str,
-        help='Directory containing BMS config files'
+        help="Directory containing BMS config files",
     )
     args = parser.parse_args()
     inputFileType = bms.IFM_FILE_TYPE
@@ -101,13 +98,13 @@ def parseGuiProcessArgs():
     # Instantiate the parser
     parser = argparse.ArgumentParser()
     # Required positional arguments
-    parser.add_argument('infile', help='Input file')
-    parser.add_argument('outfile', help='Output file')
+    parser.add_argument("infile", help="Input file")
+    parser.add_argument("outfile", help="Output file")
     parser.add_argument(
-        'confile',
-        help='PV name conversion file',
-        nargs='?',
-        default='pvname_convert.csv',
+        "confile",
+        help="PV name conversion file",
+        nargs="?",
+        default="pvname_convert.csv",
     )
     args = parser.parse_args()
     return args.infile, args.outfile, args.confile
@@ -132,16 +129,16 @@ def guiProcess(args=None):
     readPvConversion(confile)
     file = md.parse(infile)
     #
-    replaceMacroPvNames(file, 'pv')
+    replaceMacroPvNames(file, "pv")
     #
-    replaceRootMacroPvNames(file, 'Temp-pv')
-    replaceRootMacroPvNames(file, 'pv')
-    replaceRootMacroPvNames(file, 'pv_name')
+    replaceRootMacroPvNames(file, "Temp-pv")
+    replaceRootMacroPvNames(file, "pv")
+    replaceRootMacroPvNames(file, "pv_name")
     #
-    replacePvNames(file, 'name')
-    replacePvNames(file, 'pv')
-    replacePvNames(file, 'pv_name')
+    replacePvNames(file, "name")
+    replacePvNames(file, "pv")
+    replacePvNames(file, "pv_name")
     #
-    fp = open(outfile, 'w')
+    fp = open(outfile, "w")
     fp.write(file.toxml())
     fp.close()

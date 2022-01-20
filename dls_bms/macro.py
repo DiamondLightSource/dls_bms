@@ -24,7 +24,7 @@ class Macro:
         """
         Utility method to create string for user friendly printing.
         """
-        return 'Macro name %s' % (self.macroName)
+        return "Macro name %s" % (self.macroName)
 
     def setPvName(self, pvName):
         """
@@ -35,9 +35,9 @@ class Macro:
             pvName (str): PV name
         """
         self.pvName = pvName
-        self.pvNameSections = pvName.split(':')
+        self.pvNameSections = pvName.split(":")
         self.nNameSections = len(self.pvNameSections)
-        self.pvRootSections = self.pvNameSections[0].split('-')
+        self.pvRootSections = self.pvNameSections[0].split("-")
         self.nRootSections = len(self.pvRootSections)
         self.__locateMacro()
         self.getMacroRange()
@@ -50,11 +50,7 @@ class Macro:
             sectionId (int): the PV name section required
         """
         section = None
-        if (
-            self.pvNameSections
-            and sectionId >= 0
-            and sectionId < self.nNameSections
-        ):
+        if self.pvNameSections and sectionId >= 0 and sectionId < self.nNameSections:
             section = self.pvNameSections[sectionId]
         return section
 
@@ -92,15 +88,14 @@ class Macro:
             self.macroSection,
         )
         if m:
-            self.head = m.group('head')
-            self.tail = m.group('tail')
+            self.head = m.group("head")
+            self.tail = m.group("tail")
         else:
             m = re.match(
-                r"(?P<head>[a-zA-Z0-9_-]+)\$\([A-Za-z0-9_-]*\)",
-                self.macroSection,
+                r"(?P<head>[a-zA-Z0-9_-]+)\$\([A-Za-z0-9_-]*\)", self.macroSection,
             )
             if m:
-                self.head = m.group('head')
+                self.head = m.group("head")
 
     def setMatch(self, match):
         """
