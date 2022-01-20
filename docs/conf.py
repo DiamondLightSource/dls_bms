@@ -25,14 +25,14 @@ copyright = "2021, Diamond Light Source"
 author = "Steve Kinder"
 
 # The full version, including alpha/beta/rc tags.
-release = dls_bms.__version__
+# release = dls_bms.__version__
 
 # The short X.Y version.
-if "+" in release:
-    # Not on a tag
-    version = "master"
-else:
-    version = release
+# if "+" in release:
+#     # Not on a tag
+#     version = "master"
+# else:
+#    version = release
 
 extensions = [
     # Use this for generating API docs
