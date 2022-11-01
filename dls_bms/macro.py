@@ -57,7 +57,7 @@ class Macro:
     def __locateMacro(self):
         """
         Attempt to locate the macro in the PV name
-        
+
         todo: Check macro only occurs once
         """
         count = 0
@@ -92,7 +92,8 @@ class Macro:
             self.tail = m.group("tail")
         else:
             m = re.match(
-                r"(?P<head>[a-zA-Z0-9_-]+)\$\([A-Za-z0-9_-]*\)", self.macroSection,
+                r"(?P<head>[a-zA-Z0-9_-]+)\$\([A-Za-z0-9_-]*\)",
+                self.macroSection,
             )
             if m:
                 self.head = m.group("head")

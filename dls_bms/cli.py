@@ -1,19 +1,20 @@
 import argparse
 import xml.dom.minidom as md
+
 from dls_bms import bms
 from dls_bms.bms import (
+    checkArgs,
+    extractDuplicates,
+    generatePvNames,
+    getBMSConfig,
+    getConfigDir,
     getIniFile,
     getMasterFile,
-    getConfigDir,
-    checkArgs,
-    getBMSConfig,
-    extractDuplicates,
     loadMasterFilePvs,
-    generatePvNames,
-    replaceRootMacroPvNames,
-    replacePvNames,
     readPvConversion,
     replaceMacroPvNames,
+    replacePvNames,
+    replaceRootMacroPvNames,
 )
 from dls_bms.genPvNameArgs import GenPvNameArgs
 
@@ -25,7 +26,10 @@ def parseGenPvNamesArgs():
     parser.add_argument("csv_filename", help="Name of csv file")
     # Optional positional arguments
     parser.add_argument(
-        "master_filename", help="Name of master csv file", nargs="?", default=None,
+        "master_filename",
+        help="Name of master csv file",
+        nargs="?",
+        default=None,
     )
     # Optional arguments
     parser.add_argument(
@@ -62,6 +66,7 @@ def parseGenPvNamesArgs():
         default=-1,
         type=int,
         choices=range(1, 99),
+        metavar="{1-99}",  # Suppress printing every value from 1 to 99
         help="Input file header rows)",
     )
     parser.add_argument(

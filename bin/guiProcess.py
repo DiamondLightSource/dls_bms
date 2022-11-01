@@ -4,14 +4,13 @@ Replaces PV names found in certain XML tags.
 """
 import argparse
 import xml.dom.minidom as md
-import sys
 
 #
 from dls_bms.bms import (
-    replaceRootMacroPvNames,
-    replacePvNames,
     readPvConversion,
     replaceMacroPvNames,
+    replacePvNames,
+    replaceRootMacroPvNames,
 )
 
 

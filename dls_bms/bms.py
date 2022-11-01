@@ -1,12 +1,13 @@
 """Utility methods to support BMS automation"""
-import sys
-import re
 import csv
+import re
+import sys
+from os import R_OK, access, getenv
 from pathlib import Path
-from os import access, R_OK, getenv
-from dls_bms.macro import Macro
+
 from configobj import ConfigObj
-from dls_bms.genPvNameArgs import GenPvNameArgs
+
+from dls_bms.macro import Macro
 
 existing = [
     "SV20I-BM-CR-01:TEMP",
@@ -142,7 +143,7 @@ def checkFile(filename, type=""):
         filename (str): name of file to be checked
         type (str): type of file, used only for error messages
     """
-    if type is not "":
+    if type != "":
         type = type + " "
     if filename is not None:
         if not Path(filename).is_file():
@@ -347,7 +348,7 @@ def getIdType(config, objectId):
 def getIdRoot(config, objectId):
     """
     Get BACnet root for an object Id
-    
+
     Args:
         config : contents of ini file
         objectid (str): the required BACnet object ID
@@ -378,11 +379,11 @@ def getSpecifiedRoot(config, objectId, instance):
     for section in config[objectId].sections:
         try:
             objects = config[objectId][section]["objects"]
-        except Exception as e:
+        except Exception:
             objects = []
         try:
             devices = config[objectId][section]["devices"]
-        except Exception as e:
+        except Exception:
             devices = []
         if instance in objects or instance in devices:
             break
@@ -770,7 +771,7 @@ def extractData(row, filetype):
 
     Args:
         row (list): values in row
-        filetype (int): file type 
+        filetype (int): file type
 
     :return: BACnet object id
     :rtype: str
@@ -909,7 +910,13 @@ def generatePvNames(args, config, startingDuplicates):
             if fileType == IFM_FILE_TYPE:
                 isPvInMaster(pvName)
             outputCsvData(
-                outputFormat, objectId, instance, name, existingPvName, data, pvName,
+                outputFormat,
+                objectId,
+                instance,
+                name,
+                existingPvName,
+                data,
+                pvName,
             )
     checkUniquePvNames(pvNames)
 
@@ -976,7 +983,8 @@ def variableRootPvName(instance, config, name, objectId):
     decremented, fieldCount, root, rootId = assignRootFromName(name, config, objectId)
     if root == NONE:
         printError(
-            "ERROR determining PV root for BACnet object ID = " + objectId, True,
+            "ERROR determining PV root for BACnet object ID = " + objectId,
+            True,
         )
     if fieldCount == 0:
         fieldCount = getFieldCount(config, objectId) - decremented
@@ -1137,7 +1145,7 @@ def findMacroContext(pvName, macro):
     PV name.
 
     Args:
-        pvName (str): 
+        pvName (str):
         macro : a `Macro` object
 
     :return: number of times head found
@@ -1548,8 +1556,8 @@ def checkPvNamesMatch(macros):
     :todo: Implement check that all the macros relate to one pv name
     """
     match = False
-    n = len(macros)
-    pvName = macros[0].pvName
+    # n = len(macros)
+    # pvName = macros[0].pvName
     match = True
     return match
 
@@ -1560,7 +1568,7 @@ def macrosMatch(macros):
 
     Args:
         macros: list of macros, as `Macro` objects
-    
+
     :return: Match count
     :rtype: int
     """
@@ -1590,9 +1598,9 @@ def searchPvNames(macros):
         for macro in macros:
             macro.setMatch(False)
         for macro in macros:
-            macroSectionId = macro.macroSectionId
+            # macroSectionId = macro.macroSectionId
             if macro.macroSectionId < nSections:
-                eSection = eSections[macro.macroSectionId]
+                # eSection = eSections[macro.macroSectionId]
                 if macro.macroSectionId == 0:
                     nstart, nend = findMacroContext(existingPv, macro)
                     if nstart == 1 or nend == 1:
@@ -1698,7 +1706,7 @@ def replaceMacroPvNames(file, tag):
                         "Locating macro %s in tag value %s" % (macro.macroName, value),
                         True,
                     )
-                    pvName = extractPvName(value, macro)
+                    # pvName = extractPvName(value, macro)
                     prt(
                         "Macro at field %d in pvName %s"
                         % (macro.macroSectionId, macro.pvName)

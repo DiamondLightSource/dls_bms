@@ -2,20 +2,17 @@
 Generate EPICS PV names from csv files derived from IFM Excel spreadsheet.
 """
 import argparse
-import csv
-from configobj import ConfigObj
+
 from dls_bms import bms
 from dls_bms.bms import (
+    checkArgs,
+    extractDuplicates,
+    generatePvNames,
+    getBMSConfig,
+    getConfigDir,
     getIniFile,
     getMasterFile,
-    getConfigDir,
-    printError,
-    checkArgs,
-    getBMSConfig,
-    extractTypes,
-    extractDuplicates,
     loadMasterFilePvs,
-    generatePvNames,
 )
 from dls_bms.genPvNameArgs import GenPvNameArgs
 
@@ -27,7 +24,10 @@ def parseArgs():
     parser.add_argument("csv_filename", help="Name of csv file")
     # Optional positional arguments
     parser.add_argument(
-        "master_filename", help="Name of master csv file", nargs="?", default=None,
+        "master_filename",
+        help="Name of master csv file",
+        nargs="?",
+        default=None,
     )
     # Optional arguments
     parser.add_argument(
