@@ -481,16 +481,16 @@ def appendToRoot(root, name, config, objectId, fieldCount):
         if componentRemovalOn:
             element = removeRedundantContent(component, element)
         element = removeRedundantContent("modbus", element)
-        element = removeRedundantContent('bap1', element)
-        element = removeRedundantContent('bap', element)
-        element = removeRedundantContent('bms1', element)
-        element = removeRedundantContent('bms', element)
-        element = removeRedundantContent('mod1', element)
-        element = removeRedundantContent('mod', element)
-        element = removeRedundantContent('mbus', element)
-        element = removeRedundantContent('inputs', element)
-        element = removeRedundantContent('outputs', element)
-        element = removeRedundantContent('electmon', element)
+        element = removeRedundantContent("bap1", element)
+        element = removeRedundantContent("bap", element)
+        element = removeRedundantContent("bms1", element)
+        element = removeRedundantContent("bms", element)
+        element = removeRedundantContent("mod1", element)
+        element = removeRedundantContent("mod", element)
+        element = removeRedundantContent("mbus", element)
+        element = removeRedundantContent("inputs", element)
+        element = removeRedundantContent("outputs", element)
+        element = removeRedundantContent("electmon", element)
         if element != "":
             pvName += element
             pvName += ":"
@@ -991,7 +991,10 @@ def variableRootPvName(instance, config, name, objectId):
     decremented, fieldCount, root, rootId = assignRootFromName(name, config, objectId)
     if root == NONE:
         printError(
-            "ERROR determining PV root for BACnet object ID, name = " + objectId + ' ' +name,
+            "ERROR determining PV root for BACnet object ID, name = "
+            + objectId
+            + " "
+            + name,
             True,
         )
     if fieldCount == 0:
