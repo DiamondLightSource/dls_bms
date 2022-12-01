@@ -23,11 +23,13 @@ def parseGenPvNamesArgs():
     # Instantiate the parser
     parser = argparse.ArgumentParser()
     # Required positional arguments
-    parser.add_argument("csv_filename", help="Name of csv file")
+    parser.add_argument(
+        "input_filename", help="Name input file. May be csv, xls, or xlsx format."
+    )
     # Optional positional arguments
     parser.add_argument(
         "master_filename",
-        help="Name of master csv file",
+        help="Name of master csv file. Defaults to 'master.csv'",
         nargs="?",
         default=None,
     )
@@ -67,7 +69,7 @@ def parseGenPvNamesArgs():
         type=int,
         choices=range(1, 99),
         metavar="{1-99}",  # Suppress printing every value from 1 to 99
-        help="Input file header rows)",
+        help="Input file header rows",
     )
     parser.add_argument(
         "-d",
@@ -80,14 +82,14 @@ def parseGenPvNamesArgs():
     inputFileType = bms.IFM_FILE_TYPE
     if args.master_list:
         inputFileType = bms.MASTER_FILE_TYPE
-    inputFilename = args.csv_filename
+    inputFilename = args.input_filename
     masterFilename = args.master_filename
     postgresSubs = not args.no_postgres
     outputFormat = args.output_format
     checkArgs(inputFileType, outputFormat, inputFilename, masterFilename)
     # Package the arguments
     genPvNameArgs = GenPvNameArgs(
-        args.csv_filename,
+        args.input_filename,
         masterFilename,
         args.id_selected,
         postgresSubs,

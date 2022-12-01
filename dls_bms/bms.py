@@ -2,9 +2,11 @@
 import csv
 import re
 import sys
+from io import StringIO
 from os import R_OK, access, getenv
 from pathlib import Path
 
+import pandas
 from configobj import ConfigObj
 
 from dls_bms.macro import Macro
@@ -709,6 +711,21 @@ def openCsvFile(csvFilename):
     return csvfile
 
 
+def openExcelFile(excelFilename):
+    """
+    Create an in-memory CSV file from an Excel file. Accepts either .xls or .xlsx
+    file format.
+
+    Args:
+        excelFilename (str): Excel file name
+
+    Returns:
+        On success a file-like object representing the opened file
+    """
+    data = pandas.read_excel(excelFilename, sheet_name="EDE")
+    return StringIO(data.to_csv(None, index=False))
+
+
 def performPostgresSubstitutions(name):
     """
     Ensure Postgres database compatitbility by substituting certain
@@ -801,11 +818,12 @@ def extractData(row, filetype):
         existingPvName = row[6]
     elif filetype == IFM_FILE_TYPE:
         objectId = row[1]
-        instance = row[4]
         name = row[2]
+        objectType = row[3]
+        instance = row[4]
         existingPvName = "None"
         OBJECT_TYPE = 0
-        data.append(row[3])  # object-type
+        data.append(objectType)
         DESCRIPTION = 1
         data.append(row[5])  # description
         UNIT_CODE = 2
@@ -814,6 +832,14 @@ def extractData(row, filetype):
         data.append(row[15])  # active-text
         INACTIVE_TEXT = 4
         data.append(row[14])  # inactive-text
+
+        # Check no invalid object types - "5" is Binary Value and the "largest"
+        # type supported
+        if int(objectType) > 5:
+            printError(
+                f"Invalid object-type value {objectType} for object-name {name}", True
+            )
+
     return objectId, instance, name, existingPvName, data
 
 
@@ -890,10 +916,15 @@ def generatePvNames(args, config, startingDuplicates):
     fileType = args.inputFileType
     idSelected = args.idSelected
     postgresSubs = args.postgresSubs
-    inputFilename = args.inputFilename
+    inputFilename = Path(args.inputFilename)
     outputFormat = args.outputFormat
-    #
-    csvfile = openCsvFile(inputFilename)
+
+    # Check if input file is .xls or .xlsx
+    if inputFilename.suffix.startswith(".xls"):
+        csvfile = openExcelFile(inputFilename)
+    else:
+        csvfile = openCsvFile(inputFilename)
+
     reader = csv.reader(csvfile, delimiter=",")
     reader = skipHeader(reader, fileType, headerRows=args.headerRows)
     pvNames = []

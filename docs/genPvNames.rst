@@ -1,7 +1,7 @@
 Generate EPICS PV names
 =======================
 
-The Python script genPvNames.py is used to generate EPICS PV names
+The Python script genPvNames is used to generate EPICS PV names
 from a source csv file saved from an IFM Excel spreadsheet.
 
 Usage
@@ -9,15 +9,15 @@ Usage
 
 ::
 
-    usage: genPvNames.py [-h] [-i ID_SELECTED] [-n] [-m] [-o {2,4,10}]
-                         [-r {1..98}]
-                         [-d CONFIG_DIR]
-                         csv_filename [master_filename]
-    
+    usage: genPvNames [-h] [-i ID_SELECTED] [-n] [-m] [-o {2,4,10}]
+                      [-r {1..98}]
+                      [-d CONFIG_DIR]
+                      input_filename [master_filename]
+
     positional arguments:
-      csv_filename          Name of csv file
-      master_filename       Name of master csv file
-    
+      input_filename        Name input file. May be csv, xls, or xlsx format.
+      master_filename       Name of master csv file. Defaults to 'master.csv'
+
     optional arguments:
       -h, --help            show this help message and exit
       -i ID_SELECTED, --id_selected ID_SELECTED
@@ -28,6 +28,7 @@ Usage
       -o {2,4,10}, --output_format {2,4,10}
                             Output column format (2|4|10, default = 2)
       -r {1..98}, --header_rows {1..98}
+                            Input file header rows
       -d CONFIG_DIR, --config_dir CONFIG_DIR
                             Directory containing BMS config files
 
@@ -47,10 +48,10 @@ in two ways:
   directory the master file is in
 * The command line option -d (see above)
 
-csv_file
+input_filename
 ^^^^^^^^
 
-CSV file defining the BACnet device names to be processed.
+Filename defining the BACnet device names to be processed. This may be a .csv, .xls, or .xlsx file.
 
 .. _master_file:
 
