@@ -49,7 +49,7 @@ in two ways:
 * The command line option -d (see above)
 
 input_filename
-^^^^^^^^
+^^^^^^^^^^^^^^
 
 Filename defining the BACnet device names to be processed. This may be a .csv, .xls, or .xlsx file.
 
