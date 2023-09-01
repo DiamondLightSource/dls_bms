@@ -280,7 +280,7 @@ def addIdDuplicate(duplicates, pvName):
     Determine if the PV name can be used to derive a standard ID name, in form
     character and 2 digits e.g. I03. Splits the PV name and attempts to do
     so from the first element e.g. SV03I from SV03I-BM-IP2C-01:IO3:CL3ASP.
-    If this can be done adds the constructed ID name to the duplates list.
+    If this can be done add the constructed ID name to the duplicates list.
 
     For further information see :ref:`bms_ini<id_duplicates>`
 
@@ -305,7 +305,7 @@ def addIdDuplicate(duplicates, pvName):
 
 def removeDuplicates(pvName, duplicates):
     """
-    Remove duplicates as specied via ini file in PV names
+    Remove duplicates as specified via ini file in PV names
 
     Args:
         pvName (str): starting PV name
@@ -497,6 +497,8 @@ def appendToRoot(root, name, config, objectId, fieldCount):
             pvName += element
             pvName += ":"
         i += 1
+    pvName = pvName.replace("(","") #Remove any parenthesis
+    pvName = pvName.replace(")","")
     pvName = pvName.rstrip(":")  # Remove the trailing colon
     pvName = pvName.upper()
     return pvName
