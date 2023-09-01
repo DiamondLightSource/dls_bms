@@ -1,4 +1,3 @@
-Device,Device description , type , inst ,Object BACnet name ,Object description,EPICS name
 193,Chiller #1,0,2538,IO_DspTCdsOut,Dsp.TCdsOut,SV-BM-CH1-01:BAC:DSP:TEMP:COND:FLOW
 193,Chiller #1,0,3079,IO_Trb4ReqPwr,Trb4.ReqPwr,SV-BM-CH1-01:BAC:TRB:COMP4:REQ:PWR
 193,Chiller #1,0,7311,IO_Trb1SuctTmp,Trb1.SuctTmp,SV-BM-CH1-01:BAC:TRB:COMP1:SUCT:TEMP
@@ -8123,6 +8122,123 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2101371,I11 Internal P2C1,1,7,I11P2C1'AHU01'Outputs'ValClg,I11 EH2 AHU 01 Cooling Valve Sig,SV11I-BM-AHU-01:EH2:COOL:VALVE
 2101371,I11 Internal P2C1,1,9,I11P2C1'AHU02'Outputs'ValClgCC1,I11 CC1 AHU 02 Cooling Valve Sig,SV11I-BM-AHU-02:CC1:COOL:VALVE
 2101371,I11 Internal P2C1,1,10,I11P2C1'AHU02'Outputs'ValClgCC2,I11 CC2 AHU 02 Cooling Valve Sig,SV11I-BM-AHU-02:CC2:COOL:VALVE
+2101381,Optics Metrology Lab 2,0,57,OML2P1C1'AHU'HumBnet'ActCap,OML2 Humidifier Actual Capacity,BL-BM-OML2-01:AHU:HUMBNET:ACTCAP
+2101381,Optics Metrology Lab 2,0,58,OML2P1C1'AHU'HumBnet'SystDmd,OML2 Humidifier System Demand,BL-BM-OML2-01:AHU:HUMBNET:SYSTDMD
+2101381,Optics Metrology Lab 2,0,59,OML2P1C1'AHU'Inputs'ChwFT,OML2 Chilled Water Flow Temperature,BL-BM-OML2-01:AHU:CHWFT
+2101381,Optics Metrology Lab 2,0,60,OML2P1C1'AHU'Inputs'ChwRT,OML2 Chilled Water Return Temperature,BL-BM-OML2-01:AHU:CHWRT
+2101381,Optics Metrology Lab 2,0,61,OML2P1C1'AHU'Inputs'DAH,OML2 Dehumidifier Supply Air Humidity,BL-BM-OML2-01:AHU:DAH
+2101381,Optics Metrology Lab 2,0,62,OML2P1C1'AHU'Inputs'DAT,OML2 Dehumidifier Supply Air Temperature,BL-BM-OML2-01:AHU:DAT
+2101381,Optics Metrology Lab 2,0,63,OML2P1C1'AHU'Inputs'EAH,OML2 AHU Return Air Humidity,BL-BM-OML2-01:AHU:EAH
+2101381,Optics Metrology Lab 2,0,64,OML2P1C1'AHU'Inputs'EAT,OML2 AHU Return Air Temperature,BL-BM-OML2-01:AHU:EAT
+2101381,Optics Metrology Lab 2,0,65,OML2P1C1'AHU'Inputs'EHAQ,OML2 Experimental Hall Air Quality,BL-BM-OML2-01:AHU:EHAQ
+2101381,Optics Metrology Lab 2,0,66,OML2P1C1'AHU'Inputs'EHRAH,OML2 Experimental Hall Humidity,BL-BM-OML2-01:AHU:EHRAH
+2101381,Optics Metrology Lab 2,0,67,OML2P1C1'AHU'Inputs'EHRAT,OML2 Experimental Hall Temperature,BL-BM-OML2-01:AHU:EHRAT
+2101381,Optics Metrology Lab 2,0,68,OML2P1C1'AHU'Inputs'FBagS,OML2 AHU Bag Filter Supply,BL-BM-OML2-01:AHU:FBAGS
+2101381,Optics Metrology Lab 2,0,69,OML2P1C1'AHU'Inputs'FHEPAS,OML2 AHU HEPA Filter,BL-BM-OML2-01:AHU:FHEPAS
+2101381,Optics Metrology Lab 2,0,70,OML2P1C1'AHU'Inputs'FPanS,OML2 AHU Panel Filter Supply,BL-BM-OML2-01:AHU:FPANS
+2101381,Optics Metrology Lab 2,0,71,OML2P1C1'AHU'Inputs'RAH,OML2 Experimental Area Humidity,BL-BM-OML2-01:AHU:RAH
+2101381,Optics Metrology Lab 2,0,72,OML2P1C1'AHU'Inputs'RAT,OML2 Experimental Area Temperature,BL-BM-OML2-01:AHU:RAT
+2101381,Optics Metrology Lab 2,0,73,OML2P1C1'AHU'Inputs'RAV,OML2 AHU Return Air Volume,BL-BM-OML2-01:AHU:RAV
+2101381,Optics Metrology Lab 2,0,74,OML2P1C1'AHU'Inputs'SAH,OML2 AHU Supply Air Humidity,BL-BM-OML2-01:AHU:SAH
+2101381,Optics Metrology Lab 2,0,75,OML2P1C1'AHU'Inputs'SAT,OML2 AHU Supply Air Temperature,BL-BM-OML2-01:AHU:SAT
+2101381,Optics Metrology Lab 2,0,76,OML2P1C1'AHU'Inputs'SAV1,OML2 AHU Supply Air Volume Sensor No.1,BL-BM-OML2-01:AHU:SAV1
+2101381,Optics Metrology Lab 2,0,77,OML2P1C1'AHU'Inputs'SAV2,OML2 AHU Supply Air Volume Sensor No.2,BL-BM-OML2-01:AHU:SAV2
+2101381,Optics Metrology Lab 2,0,78,OML2P1C1'AHU'Inputs'SAV3,OML2 AHU Supply Air Volume Sensor No.3,BL-BM-OML2-01:AHU:SAV3
+2101381,Optics Metrology Lab 2,0,85,OML2P1C1'EmLtg'EMGLE1'ActLev,OML2 Emergency Lighting Experimental Area No.1 Actual Level,BL-BM-OML2-01:EMLTG:EMGLE1:ACTLEV
+2101381,Optics Metrology Lab 2,0,86,OML2P1C1'EmLtg'EMGLE2'ActLev,OML2 Emergency Lighting Experimental Area No.2 Actual Level,BL-BM-OML2-01:EMLTG:EMGLE2:ACTLEV
+2101381,Optics Metrology Lab 2,0,87,OML2P1C1'EmLtg'EMGLE3'ActLev,OML2 Emergency Lighting Experimental Area  No.3 Actual Level,BL-BM-OML2-01:EMLTG:EMGLE3:ACTLEV
+2101381,Optics Metrology Lab 2,0,88,OML2P1C1'EmLtg'EMGLP1'ActLev,OML2 Emergency Lighting Porch No.1 Actual Level,BL-BM-OML2-01:EMLTG:EMGLP1:ACTLEV
+2101381,Optics Metrology Lab 2,0,89,OML2P1C1'EmLtg'EMGLV1'ActLev,OML2 Emergency Lighting Vestibule  No.1 Actual Level,BL-BM-OML2-01:EMLTG:EMGLV1:ACTLEV
+2101381,Optics Metrology Lab 2,0,90,OML2P1C1'EmLtg'EMGLV2'ActLev,OML2 Emergency Lighting Vestibule  No.2 Actual Level,BL-BM-OML2-01:EMLTG:EMGLV2:ACTLEV
+2101381,Optics Metrology Lab 2,1,9,OML2P1C1'AHU'Outputs'DehumS,OML2 AHU Dehumidifier Signal,BL-BM-OML2-01:AHU:DEHUMS
+2101381,Optics Metrology Lab 2,1,10,OML2P1C1'AHU'Outputs'HumS,OML2 AHU Humidifier Signal,BL-BM-OML2-01:AHU:HUMS
+2101381,Optics Metrology Lab 2,1,11,OML2P1C1'AHU'Outputs'SFS,OML2 AHU Supply Fan Speed,BL-BM-OML2-01:AHU:SFS
+2101381,Optics Metrology Lab 2,1,12,OML2P1C1'AHU'Outputs'ValClg,OML2 AHU Cooling Valve,BL-BM-OML2-01:AHU:VALCLG
+2101381,Optics Metrology Lab 2,2,101,OML2P1C1'AHU'FanCtrl'CalTAV,OML2 AHU Calculated Supply Total Air Volume,BL-BM-OML2-01:AHU:FANCTRL:CALTAV
+2101381,Optics Metrology Lab 2,2,102,OML2P1C1'AHU'FanCtrl'VSDHzR,OML2 AHU Supply Fan VSD Hz Reading,BL-BM-OML2-01:AHU:FANCTRL:VSDHZR
+2101381,Optics Metrology Lab 2,2,119,OML2P1C1'AHU'PlantCtrl'PltMode,OML2 Plant Mode,BL-BM-OML2-01:AHU:PLANTCTRL:PLTMODE
+2101381,Optics Metrology Lab 2,2,120,OML2P1C1'AHU'Setpoints'PrSpVfl,OML2 AHU Supply Air Volume flow Setpoint,BL-BM-OML2-01:AHU:SETPOINTS:PRSPVFL
+2101381,Optics Metrology Lab 2,2,121,OML2P1C1'AHU'Setpoints'SpHiHuRel,OML2 AHU Supply Air Humidity High Limit Setpoint,BL-BM-OML2-01:AHU:SETPOINTS:SPHIHUREL
+2101381,Optics Metrology Lab 2,2,122,OML2P1C1'AHU'Setpoints'SpHiTSu,OML2 AHU Supply Air Temperature High Limit Setpoint,BL-BM-OML2-01:AHU:SETPOINTS:SPHITSU
+2101381,Optics Metrology Lab 2,2,123,OML2P1C1'AHU'Setpoints'SpHu,OML2 AHU Humidity Setpoint,BL-BM-OML2-01:AHU:SETPOINTS:SPHU
+2101381,Optics Metrology Lab 2,2,124,OML2P1C1'AHU'Setpoints'SpHuD,OML2 AHU Humidity Deadband Setpoint,BL-BM-OML2-01:AHU:SETPOINTS:SPHUD
+2101381,Optics Metrology Lab 2,2,125,OML2P1C1'AHU'Setpoints'SpLoHuRel,OML2 AHU Supply Air Humidity Low Limit Setpoint,BL-BM-OML2-01:AHU:SETPOINTS:SPLOHUREL
+2101381,Optics Metrology Lab 2,2,126,OML2P1C1'AHU'Setpoints'SpLoTSu,OML2 AHU Supply Air Temperature Low Limit Setpoint,BL-BM-OML2-01:AHU:SETPOINTS:SPLOTSU
+2101381,Optics Metrology Lab 2,2,127,OML2P1C1'AHU'Setpoints'SpTR,OML2 AHU Room temperature Setpoint,BL-BM-OML2-01:AHU:SETPOINTS:SPTR
+2101381,Optics Metrology Lab 2,2,158,OML2P1C1'AHU'Inputs'DHSEnDPt,OML2 AHU Dehum Supply Air Dewpoint Temp,BL-BM-OML2-01:AHU:DHSENDPT
+2101381,Optics Metrology Lab 2,2,159,OML2P1C1'AHU'Inputs'DHSEnHAbs,OML2 AHU Dehum Supply Air Absolute Humidity,BL-BM-OML2-01:AHU:DHSENHABS
+2101381,Optics Metrology Lab 2,2,168,OML2P1C1'AHU'Inputs'EHEnDPt,OML2 Experimental Hall Dewpoint Temp,BL-BM-OML2-01:AHU:EHENDPT
+2101381,Optics Metrology Lab 2,2,169,OML2P1C1'AHU'Inputs'EHEnHAbs,OML2 Experimental Hall Absolute Humidity,BL-BM-OML2-01:AHU:EHENHABS
+2101381,Optics Metrology Lab 2,2,170,OML2P1C1'AHU'Inputs'RAEnDPt,OML2 Return Air Dewpoint Temp,BL-BM-OML2-01:AHU:RAENDPT
+2101381,Optics Metrology Lab 2,2,171,OML2P1C1'AHU'Inputs'RAEnHAbs,OML2 Return Air Absolute Humidity,BL-BM-OML2-01:AHU:RAENHABS
+2101381,Optics Metrology Lab 2,2,180,OML2P1C1'AHU'Inputs'RmEnDPt,OML2 Experimental Area Dewpoint Temp,BL-BM-OML2-01:AHU:RMENDPT
+2101381,Optics Metrology Lab 2,2,181,OML2P1C1'AHU'Inputs'RmEnHAbs,OML2 Experimental Area Room Absolute Humidity,BL-BM-OML2-01:AHU:RMENHABS
+2101381,Optics Metrology Lab 2,2,190,OML2P1C1'AHU'Inputs'SAEnDPt,OML2 AHU Supply Air Dewpoint Temp,BL-BM-OML2-01:AHU:SAENDPT
+2101381,Optics Metrology Lab 2,2,191,OML2P1C1'AHU'Inputs'SAEnHAbs,OML2 AHU Supply Air Absolute Humidity,BL-BM-OML2-01:AHU:SAENHABS
+2101381,Optics Metrology Lab 2,2,201,OML2P1C1'AHU'THCtrl'Sp,OML2 AHU Calculated Supply Air Temperature Setpoint,BL-BM-OML2-01:AHU:THCTRL:SP
+2101381,Optics Metrology Lab 2,3,27,OML2P1C1'AHU'Inputs'DeHumFlt,OML2 AHU Dehumidifier Fault,BL-BM-OML2-01:AHU:DEHUMFLT
+2101381,Optics Metrology Lab 2,3,28,OML2P1C1'AHU'Inputs'DeHumRun,OML2 AHU Dehumidifier Run,BL-BM-OML2-01:AHU:DEHUMRUN
+2101381,Optics Metrology Lab 2,3,29,OML2P1C1'AHU'Inputs'EmerStop,OML2 Emergency Stop,BL-BM-OML2-01:AHU:EMERSTOP
+2101381,Optics Metrology Lab 2,3,30,OML2P1C1'AHU'Inputs'FireA,OML2 Fire Alarm Status,BL-BM-OML2-01:AHU:FIREA
+2101381,Optics Metrology Lab 2,3,31,OML2P1C1'AHU'Inputs'HumFlt,OML2 Humidifier/Reverse Osmosis Fault,BL-BM-OML2-01:AHU:HUMFLT
+2101381,Optics Metrology Lab 2,3,32,OML2P1C1'AHU'Inputs'ROPLeak,OML2 Humidifier/ Reverse Osmosis Plant Leak Detection,BL-BM-OML2-01:AHU:ROPLEAK
+2101381,Optics Metrology Lab 2,3,33,OML2P1C1'AHU'Inputs'ROPRun,OML2 Humidifier/ Reverse Osmosis Plant Run Signal,BL-BM-OML2-01:AHU:ROPRUN
+2101381,Optics Metrology Lab 2,3,34,OML2P1C1'AHU'Inputs'SAHHiLim,OML2 AHU Supply Air Humidistat,BL-BM-OML2-01:AHU:SAHHILIM
+2101381,Optics Metrology Lab 2,3,35,OML2P1C1'AHU'Inputs'SFIFlt,OML2 AHU Supply Fan Fault,BL-BM-OML2-01:AHU:SFIFLT
+2101381,Optics Metrology Lab 2,3,42,OML2P1C1'EmLtg'EMGLE1'BallLF,OML2 Emergency Lighting Experimental Area  No.1 Ballast Lamp Failure,BL-BM-OML2-01:EMLTG:EMGLE1:BALLLF
+2101381,Optics Metrology Lab 2,3,43,OML2P1C1'EmLtg'EMGLE2'BallLF,OML2 Emergency Lighting Experimental Area No.2 Ballast Lamp Failure,BL-BM-OML2-01:EMLTG:EMGLE2:BALLLF
+2101381,Optics Metrology Lab 2,3,44,OML2P1C1'EmLtg'EMGLE3'BallLF,OML2 Emergency Lighting Experimental Area  No.3 Ballast Lamp Failure,BL-BM-OML2-01:EMLTG:EMGLE3:BALLLF
+2101381,Optics Metrology Lab 2,3,45,OML2P1C1'EmLtg'EMGLP1'BallLF,OML2 Emergency Lighting Porch No.1 Ballast Lamp Failure,BL-BM-OML2-01:EMLTG:EMGLP1:BALLLF
+2101381,Optics Metrology Lab 2,3,46,OML2P1C1'EmLtg'EMGLV1'BallLF,OML2 Emergency Lighting Vestibule  No.1 Ballast Lamp Failure,BL-BM-OML2-01:EMLTG:EMGLV1:BALLLF
+2101381,Optics Metrology Lab 2,3,47,OML2P1C1'EmLtg'EMGLV2'BallLF,OML2 Emergency Lighting Vestibule  No.2 Ballast Lamp Failure,BL-BM-OML2-01:EMLTG:EMGLV2:BALLLF
+2101381,Optics Metrology Lab 2,4,25,OML2P1C1'AHU'Outputs'DehumE,OML2 AHU Dehumidifer Enable,BL-BM-OML2-01:AHU:DEHUME
+2101381,Optics Metrology Lab 2,4,26,OML2P1C1'AHU'Outputs'HumE,OML2 AHU Humidifier Enable,BL-BM-OML2-01:AHU:HUME
+2101381,Optics Metrology Lab 2,4,27,OML2P1C1'AHU'Outputs'SFE,OML2 AHU Supply Fan Enable,BL-BM-OML2-01:AHU:SFE
+2101381,Optics Metrology Lab 2,4,46,OML2P1C1'EmLtg'EMGLE1'InitDur,OML2 Emergency Lighting Experimental Area  No.1 Duration Test Start,BL-BM-OML2-01:EMLTG:EMGLE1:INITDUR
+2101381,Optics Metrology Lab 2,4,47,OML2P1C1'EmLtg'EMGLE1'InitFunc,OML2 Emergency Lighting Experimental Area  No.1 Function Test Start,BL-BM-OML2-01:EMLTG:EMGLE1:INITFUNC
+2101381,Optics Metrology Lab 2,4,48,OML2P1C1'EmLtg'EMGLE1'StopTest,OML2 Emergency Lighting Experimental Area  No.1 Stop Duration Test,BL-BM-OML2-01:EMLTG:EMGLE1:STOPTEST
+2101381,Optics Metrology Lab 2,4,49,OML2P1C1'EmLtg'EMGLE2'InitDur,OML2 Emergency Lighting Experimental Area No.2 Duration Test Start,BL-BM-OML2-01:EMLTG:EMGLE2:INITDUR
+2101381,Optics Metrology Lab 2,4,50,OML2P1C1'EmLtg'EMGLE2'InitFunc,OML2 Emergency Lighting Experimental Area No.2 Function Test Start,BL-BM-OML2-01:EMLTG:EMGLE2:INITFUNC
+2101381,Optics Metrology Lab 2,4,51,OML2P1C1'EmLtg'EMGLE2'StopTest,OML2 Emergency Lighting Experimental Area No.2 Stop Duration Test,BL-BM-OML2-01:EMLTG:EMGLE2:STOPTEST
+2101381,Optics Metrology Lab 2,4,52,OML2P1C1'EmLtg'EMGLE3'InitDur,OML2 Emergency Lighting Experimental Area  No.3 Duration Test Start,BL-BM-OML2-01:EMLTG:EMGLE3:INITDUR
+2101381,Optics Metrology Lab 2,4,53,OML2P1C1'EmLtg'EMGLE3'InitFunc,OML2 Emergency Lighting Experimental Area  No.3 Function Test Start,BL-BM-OML2-01:EMLTG:EMGLE3:INITFUNC
+2101381,Optics Metrology Lab 2,4,54,OML2P1C1'EmLtg'EMGLE3'StopTest,OML2 Emergency Lighting Experimental Area  No.3 Stop Duration Test,BL-BM-OML2-01:EMLTG:EMGLE3:STOPTEST
+2101381,Optics Metrology Lab 2,4,55,OML2P1C1'EmLtg'EMGLP1'InitDur,OML2 Emergency Lighting Porch No.1 Duration Test Start,BL-BM-OML2-01:EMLTG:EMGLP1:INITDUR
+2101381,Optics Metrology Lab 2,4,56,OML2P1C1'EmLtg'EMGLP1'InitFunc,OML2 Emergency Lighting Porch No.1 Function Test Start,BL-BM-OML2-01:EMLTG:EMGLP1:INITFUNC
+2101381,Optics Metrology Lab 2,4,57,OML2P1C1'EmLtg'EMGLP1'StopTest,OML2 Emergency Lighting Porch No.1 Stop Duration Test,BL-BM-OML2-01:EMLTG:EMGLP1:STOPTEST
+2101381,Optics Metrology Lab 2,4,58,OML2P1C1'EmLtg'EMGLV1'InitDur,OML2 Emergency Lighting Vestibule  No.1 Duration Test Start,BL-BM-OML2-01:EMLTG:EMGLV1:INITDUR
+2101381,Optics Metrology Lab 2,4,59,OML2P1C1'EmLtg'EMGLV1'InitFunc,OML2 Emergency Lighting Vestibule  No.1 Function Test Start,BL-BM-OML2-01:EMLTG:EMGLV1:INITFUNC
+2101381,Optics Metrology Lab 2,4,60,OML2P1C1'EmLtg'EMGLV1'StopTest,OML2 Emergency Lighting Vestibule  No.1 Stop Duration Test,BL-BM-OML2-01:EMLTG:EMGLV1:STOPTEST
+2101381,Optics Metrology Lab 2,4,61,OML2P1C1'EmLtg'EMGLV2'InitDur,OML2 Emergency Lighting Vestibule  No.2 Duration Test Start,BL-BM-OML2-01:EMLTG:EMGLV2:INITDUR
+2101381,Optics Metrology Lab 2,4,62,OML2P1C1'EmLtg'EMGLV2'InitFunc,OML2 Emergency Lighting Vestibule  No.2 Function Test Start,BL-BM-OML2-01:EMLTG:EMGLV2:INITFUNC
+2101381,Optics Metrology Lab 2,4,63,OML2P1C1'EmLtg'EMGLV2'StopTest,OML2 Emergency Lighting Vestibule  No.2 Stop Duration Test,BL-BM-OML2-01:EMLTG:EMGLV2:STOPTEST
+2101381,Optics Metrology Lab 2,5,35,OML2P1C1'AHU'Demand'MainMod,OML2 Plant Maintenance Mode,BL-BM-OML2-01:AHU:DEMAND:MAINMOD
+2101381,Optics Metrology Lab 2,5,36,OML2P1C1'AHU'Demand'ValveOR,OML2 Valve Override Routine,BL-BM-OML2-01:AHU:DEMAND:VALVEOR
+2101381,Optics Metrology Lab 2,5,37,OML2P1C1'AHU'Outputs'SFDP,OML2 AHU Supply Fan DP,BL-BM-OML2-01:AHU:SFDP
+2101381,Optics Metrology Lab 2,5,44,OML2P1C1'CTLWDG,OML2 Main Controller Watchdog,BL-BM-OML2-01:CTLWDG
+2101381,Optics Metrology Lab 2,5,49,OML2P1C1'AHU'Outputs'SF,OML2 AHU Supply Fan Failed,BL-BM-OML2-01:AHU:SF
+2101381,Optics Metrology Lab 2,5,50,OML2P1C1'AHU'THCtrl'DeHumReqd,OML2 Experimental Area De-Humidification Required,BL-BM-OML2-01:AHU:THCTRL:DEHUMREQD
+2101381,Optics Metrology Lab 2,5,51,OML2P1C1'AHU'THCtrl'HumReqd,OML2 Experimental Area Humidification Required,BL-BM-OML2-01:AHU:THCTRL:HUMREQD
+2101383,Optics Metrology Lab 2 Modbus,0,32,OML2P1C2'Dehum'OMLDeHu,OML2 Dehum Unit Humidity,BL-BM-OML2-02:DEHUM:OMLDEHU
+2101383,Optics Metrology Lab 2 Modbus,0,33,OML2P1C2'Dehum'OMLDeTmp,OML2 Dehum Unit Temperture,BL-BM-OML2-02:DEHUM:OMLDETMP
+2101383,Optics Metrology Lab 2 Modbus,0,34,OML2P1C2'Modbus'VSDSF1'CumPwrGWh,OML2 AHU Supply Fan 1 VSD Cum. Power,BL-BM-OML2-02:VSDSF1:CUMPWRGWH
+2101383,Optics Metrology Lab 2 Modbus,0,35,OML2P1C2'Modbus'VSDSF1'CumPwrMWh,OML2 AHU Supply Fan 1 VSD Cum. Power,BL-BM-OML2-02:VSDSF1:CUMPWRMWH
+2101383,Optics Metrology Lab 2 Modbus,0,36,OML2P1C2'Modbus'VSDSF1'CumPwrkWh,OML2 AHU Supply Fan 1 VSD Cum. Power,BL-BM-OML2-02:VSDSF1:CUMPWRKWH
+2101383,Optics Metrology Lab 2 Modbus,0,37,OML2P1C2'Modbus'VSDSF1'HourRun,OML2 AHU Supply Fan 1 VSD Hours Run,BL-BM-OML2-02:VSDSF1:HOURRUN
+2101383,Optics Metrology Lab 2 Modbus,0,38,OML2P1C2'Modbus'VSDSF1'InstPower,OML2 AHU Supply Fan 1 VSD Inst. Power,BL-BM-OML2-02:VSDSF1:INSTPOWER
+2101383,Optics Metrology Lab 2 Modbus,0,39,OML2P1C2'Modbus'VSDSF1'OutFreq,OML2 AHU Supply Fan 1 VSD Output Freq.,BL-BM-OML2-02:VSDSF1:OUTFREQ
+2101383,Optics Metrology Lab 2 Modbus,0,40,OML2P1C2'Modbus'VSDSF1'Speed,OML2 AHU Supply Fan 1 VSD Speed,BL-BM-OML2-02:VSDSF1:SPEED
+2101383,Optics Metrology Lab 2 Modbus,0,41,OML2P1C2'Dehum'OMLDeOS,OML2 Dehum Unit Output Signal,BL-BM-OML2-02:DEHUM:OMLDEOS
+2101383,Optics Metrology Lab 2 Modbus,0,42,OML2P1C2'Dehum'OMLDeAlm,OML2 Dehum Unit Alarm,BL-BM-OML2-02:DEHUM:OMLDEALM
+2101383,Optics Metrology Lab 2 Modbus,0,43,OML2P1C2'Dehum'OMLDeDpt,OML2 Dehum Unit Dew Point,BL-BM-OML2-02:DEHUM:OMLDEDPT
+2101383,Optics Metrology Lab 2 Modbus,2,109,OML2P1C2'Modbus'VSDSF1'TotPwr,Supply Fan 1 Total Cumulative Power,BL-BM-OML2-02:VSDSF1:TOTPWR
+2101383,Optics Metrology Lab 2 Modbus,3,7,OML2P1C2'Modbus'VSDSF1'Control,OML2 AHU Supply Fan 1 VSD Control,BL-BM-OML2-02:VSDSF1:CONTROL
+2101383,Optics Metrology Lab 2 Modbus,3,8,OML2P1C2'Modbus'VSDSF1'Trip,OML2 AHU Supply Fan 1 VSD Trip Alarm,BL-BM-OML2-02:VSDSF1:TRIP
+2101383,Optics Metrology Lab 2 Modbus,5,21,OML2P1C2'CTLWDG,OML2 Modbus Controller Watchdog,BL-BM-OML2-02:CTLWDG
+2101383,Optics Metrology Lab 2 Modbus,5,22,OML2P1C2'Dehum'Alm0,OML2 Dehum Unit No Alarm,BL-BM-OML2-02:DEHUM:ALM0
+2101383,Optics Metrology Lab 2 Modbus,5,23,OML2P1C2'Dehum'Alm1,OML2 Dehum Unit Alarm Limit 1 Tripped,BL-BM-OML2-02:DEHUM:ALM1
+2101383,Optics Metrology Lab 2 Modbus,5,24,OML2P1C2'Dehum'Alm2,OML2 Dehum Unit Alarm Limit 2 Tripped,BL-BM-OML2-02:DEHUM:ALM2
+2101383,Optics Metrology Lab 2 Modbus,5,25,OML2P1C2'Dehum'Alm3,OML2 Dehum Unit Alarm Limit 1 and 2 Tripped,BL-BM-OML2-02:DEHUM:ALM3
 2102274,Zones 7&8 Offices,5,181,Zn0708'Zone07'111001'Enable,Enable,SV-BM-ZONE-07:1110:ENABLE
 2102274,Zones 7&8 Offices,5,198,Zn0708'Zone07'111901'Enable,Enable,SV-BM-ZONE-07:1119:ENABLE
 2102276,Zones 11&12 Offices,5,130,Zn1112'Zone11'118301'Enable,Enable,SV-BM-ZONE-11:1183:ENABLE
