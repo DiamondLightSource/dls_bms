@@ -2,6 +2,7 @@
 import csv
 import re
 import sys
+import string
 from io import StringIO
 from os import R_OK, access, getenv
 from pathlib import Path
@@ -38,6 +39,8 @@ INACTIVE_TEXT_COLUMN = 14
 ACTIVE_TEXT_COLUMN = 15
 TITLE_ROW = 7
 
+# Permitted character set for PVs
+permittedChars = set(string.ascii_uppercase + string.digits + ':' + '-')
 
 #
 # The following methods are associated with the automatic BACnet device PV
@@ -497,10 +500,13 @@ def appendToRoot(root, name, config, objectId, fieldCount):
             pvName += element
             pvName += ":"
         i += 1
-    pvName = pvName.replace("(","") #Remove any parenthesis
+    pvName = pvName.replace("(","")  #Remove any parenthesis
     pvName = pvName.replace(")","")
-    pvName = pvName.rstrip(":")  # Remove the trailing colon
+    pvName = pvName.rstrip(":")      #Remove the trailing colon
+    pvName = pvName.replace(".","-") #Replace any dots
     pvName = pvName.upper()
+    if not set(pvName) <= permittedChars:
+        printError("Generated PV name,", pvName, "contains invalid characters")
     return pvName
 
 
