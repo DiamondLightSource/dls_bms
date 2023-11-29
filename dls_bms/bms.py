@@ -1,8 +1,8 @@
 """Utility methods to support BMS automation"""
 import csv
 import re
-import sys
 import string
+import sys
 from io import StringIO
 from os import R_OK, access, getenv
 from pathlib import Path
@@ -40,7 +40,7 @@ ACTIVE_TEXT_COLUMN = 15
 TITLE_ROW = 7
 
 # Permitted character set for PVs
-permittedChars = set(string.ascii_uppercase + string.digits + ':' + '-')
+permittedChars = set(string.ascii_uppercase + string.digits + ":" + "-")
 
 #
 # The following methods are associated with the automatic BACnet device PV
@@ -500,10 +500,10 @@ def appendToRoot(root, name, config, objectId, fieldCount):
             pvName += element
             pvName += ":"
         i += 1
-    pvName = pvName.replace("(","")  #Remove any parenthesis
-    pvName = pvName.replace(")","")
-    pvName = pvName.rstrip(":")      #Remove the trailing colon
-    pvName = pvName.replace(".","-") #Replace any dots
+    pvName = pvName.replace("(", "")  # Remove any parenthesis
+    pvName = pvName.replace(")", "")
+    pvName = pvName.rstrip(":")  # Remove the trailing colon
+    pvName = pvName.replace(".", "-")  # Replace any dots
     pvName = pvName.upper()
     if not set(pvName) <= permittedChars:
         printError("Generated PV name,", pvName, "contains invalid characters")
