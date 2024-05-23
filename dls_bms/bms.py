@@ -502,11 +502,11 @@ def appendToRoot(root, name, config, objectId, fieldCount):
         i += 1
     pvName = pvName.replace("(", "")  # Remove any parenthesis
     pvName = pvName.replace(")", "")
-    pvName = pvName.rstrip(":")  # Remove the trailing colon
-    pvName = pvName.replace(".", "-")  # Replace any dots
-    pvName = pvName.upper()
+    pvName = pvName.rstrip(":")       # Remove the trailing colon
+    pvName = pvName.replace(".", "-") # Replace any dots
+    pvName = pvName.upper()           # Make all upper case
     if not set(pvName) <= permittedChars:
-        printError("Generated PV name,", pvName, "contains invalid characters")
+        printError("Generated PV name, " + pvName + " contains invalid characters")
     return pvName
 
 
