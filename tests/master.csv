@@ -442,11 +442,11 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 85101,Solar Panel Interface 01,2,358,Synchrotron'Roof'PVsQ(1)'TotKW,Total Instantaneous Power,SV-BM-SRPV-01:TOTKW
 85101,Solar Panel Interface 01,2,360,Synchrotron'Roof'PVsQ(1)'TotMWh,Total Cumulative Energy,SV-BM-SRPV-01:TOTMWH
 85102,Solar Panel Interface 02,0,18,Synchrotron'Roof'PVsQ(2)'Inv(10)'OpState,Operating State Raw,SV-BM-SRPV-02:INV10:OPSTATE
-85102,Solar Panel Interface 02,0,75,Synchrotron'Roof'PVsQ(2)'Inv(14)'OpState,Operating state Raw,SV-BM-SRPV-02:INV14:OPSTATE
-85102,Solar Panel Interface 02,0,99,Synchrotron'Roof'PVsQ(2)'Inv(9)'OpState,Operating State Raw,SV-BM-SRPV-02:INV9:OPSTATE
-85102,Solar Panel Interface 02,0,119,Synchrotron'Roof'PVsQ(2)'Inv(11)'OpState,Operating state Raw,SV-BM-SRPV-02:INV11:OPSTATE
-85102,Solar Panel Interface 02,0,139,Synchrotron'Roof'PVsQ(2)'Inv(13)'OpState,Operating state Raw,SV-BM-SRPV-02:INV13:OPSTATE
-85102,Solar Panel Interface 02,0,159,Synchrotron'Roof'PVsQ(2)'Inv(12)'OpState,Operating state Raw,SV-BM-SRPV-02:INV12:OPSTATE
+85102,Solar Panel Interface 02,0,75,Synchrotron'Roof'PVsQ(2)'Inv(14)'OpState,Operating State Raw,SV-BM-SRPV-02:INV14:OPSTATE
+85102,Solar Panel Interface 02,0,99,Synchrotron'Roof'PVsQ(2)'Inv(9)'Op_State,Operating State Raw,SV-BM-SRPV-02:INV9:OPSTATE
+85102,Solar Panel Interface 02,0,119,Synchrotron'Roof'PVsQ(2)'Inv(11)'Op_State,Operating State Raw,SV-BM-SRPV-02:INV11:OPSTATE
+85102,Solar Panel Interface 02,0,139,Synchrotron'Roof'PVsQ(2)'Inv(13)'OpState,Operating State Raw,SV-BM-SRPV-02:INV13:OPSTATE
+85102,Solar Panel Interface 02,0,159,Synchrotron'Roof'PVsQ(2)'Inv(12)'Op_State,Operating State Raw,SV-BM-SRPV-02:INV12:OPSTATE
 85102,Solar Panel Interface 02,2,149,Synchrotron'Roof'PVsQ(2)'Inv(9)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-02:INV9:L3AMPS
 85102,Solar Panel Interface 02,2,150,Synchrotron'Roof'PVsQ(2)'Inv(9)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-02:INV9:L1AMPS
 85102,Solar Panel Interface 02,2,151,Synchrotron'Roof'PVsQ(2)'Inv(9)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-02:INV9:L2AMPS
@@ -513,8 +513,8 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 85102,Solar Panel Interface 02,2,333,Synchrotron'Roof'PVsQ(2)'Inv(14)'VA,Apparent Power (Scaled),SV-BM-SRPV-02:INV14:VA
 85102,Solar Panel Interface 02,2,334,Synchrotron'Roof'PVsQ(2)'Inv(14)'VAR,Reactive Power (Scaled),SV-BM-SRPV-02:INV14:VAR
 85102,Solar Panel Interface 02,2,335,Synchrotron'Roof'PVsQ(2)'Inv(14)'Hz,Frequency (Scaled),SV-BM-SRPV-02:INV14:HZ
-85102,Solar Panel Interface 02,2,358,Synchrotron'Roof'PVsQ(2)'TotMWh,Total Cumulative Energy,SV-BM-SRPV-02:TOTMWH
-85102,Solar Panel Interface 02,2,359,Synchrotron'Roof'PVsQ(2)'TotKW,Total Instantaneous Power,SV-BM-SRPV-02:TOTKW
+85102,Solar Panel Interface 02,2,358,Synchrotron'Roof'PVsQ(2)'TotMWh,Total Energy for Quadrant 2 (Calc),SV-BM-SRPV-02:TOTMWH
+85102,Solar Panel Interface 02,2,360,Synchrotron'Roof'PVsQ(2)'TotPwr(Q2),Total Power for Quadrant 2 (Calc),SV-BM-SRPV-02:TOTPWRQ2
 85103,Solar Panel Interface 03,0,18,Synchrotron'Roof'PVsQ(3)'Inv(16)'OpState,Operating State Raw,SV-BM-SRPV-03:INV16:OPSTATE
 85103,Solar Panel Interface 03,0,37,Synchrotron'Roof'PVsQ(3)'Inv(21)'OpState,Operating state Raw,SV-BM-SRPV-03:INV21:OPSTATE
 85103,Solar Panel Interface 03,0,56,Synchrotron'Roof'PVsQ(3)'Inv(22)'OpState,Operating state Raw,SV-BM-SRPV-03:INV22:OPSTATE
@@ -993,7 +993,6 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2098188,Plantroom AHU11,2,515,EHAHU11'PrcFr'FROCLT,Demin A SR Tun L01 /L10 Sub Tot,SV-BM-EHAHU-11:DEMIN:FLOW:LABS:TOT
 2098188,Plantroom AHU11,3,129,EHAHU11'A11EFANR,EH AHU 11 Extract Fan Air Flow,SV-BM-EHAHU-11:EXT:FANR
 2098188,Plantroom AHU11,3,131,EHAHU11'A11FIREA,EH AHU 11 Fire Alarm,SV-BM-EHAHU-11:FIRE:ALARM
-2098188,Plantroom AHU11,3,133,EHAHU11'A11LEAK2,EH AHU 11 RF Hall Leak Detection,SV-BM-EHAHU-11:RF:HALL:LEAK
 2098188,Plantroom AHU11,3,135,EHAHU11'A11SFANR,EH AHU 11 Supply Fan Air Flow,SV-BM-EHAHU-11:SUP:FANR
 2098188,Plantroom AHU11,3,138,EHAHU11'A19SFANR,SR AHU 19 Supply Fan Air Flow,SR18C-BM-TUNNL-01:SUP:FANR
 2098188,Plantroom AHU11,3,154,EHAHU11'RFHEFANR,RF Hall AHU Extract Fan Air Flow,SV-BM-EHAHU-11:RF:HALL:EXT:FAN:FLOW
@@ -1211,9 +1210,7 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2098194,Mechanical Room 2,4,38,Mech2'AMBPumps'P2E,AMB LPHW Pump No.2 Enable,SV-BM-MECH-02:AMBPUMPS:P2E
 2098194,Mechanical Room 2,5,59,Mech2'AMBPumps'PLL,AMB LPHW Pumps  Lead Lag,SV-BM-MECH-02:AMBPUMPS:PLL
 2098194,Mechanical Room 2,5,60,Mech2'AMBPumps'P1FA,AMB LPHW Pump No.1 Flow Alarm,SV-BM-MECH-02:AMBPUMPS:P1FA
-2098194,Mechanical Room 2,5,61,Mech2'AMBPumps'P1FA1,AMB LPHW Pump No.1 Flow Alarm,SV-BM-MECH-02:AMBPUMPS:P1FA1
 2098194,Mechanical Room 2,5,62,Mech2'AMBPumps'P2FA,AMB LPHW Pump No.2 Flow Alarm,SV-BM-MECH-02:AMBPUMPS:P2FA
-2098194,Mechanical Room 2,5,63,Mech2'AMBPumps'P2FA2,AMB LPHW Pump No.2 Flow Alarm,SV-BM-MECH-02:AMBPUMPS:P2FA2
 2098195,Mechanical Room 6,0,20,Mech6'TWaste'TWTemp,Trade Waste Temperature,SV-BM-MECH-06:TWASTE:TEMP
 2098195,Mechanical Room 6,0,21,Mech6'TWaste'TWpH,Trade Waste pH,SV-BM-MECH-06:TWASTE:PH
 2098195,Mechanical Room 6,0,26,Mech6'LN2'APLn2P,LN2 AP Tank Liquid Nitrogen Tank Pressure,SV-BM-MECH-06:LN2:ZN6:TANK:P
@@ -1586,32 +1583,35 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2098203,Chiller Plantroom MCC5,3,23,CHMCC5'DPt'Inputs'DPtVPS,Sterling Vacuum Pump Run,SV-BM-CHPLT-05:DEMIN:VAC:RUN
 2098203,Chiller Plantroom MCC5,3,24,CHMCC5'DPt'Inputs'DPtVSLv,Vacumn Set Low Vacumn,SV-BM-CHPLT-05:SET:LOW:VAC
 2098204,Zone 2 COSHH,0,12,Z2COSHH'Z02CoshhA'Z2CsAFFb,Zone 2 Coshh A Fan Speed Fb,SV-BM-COSHH-02:A:Z2CSAFFB
+2098204,Zone 2 COSHH,0,13,Z2COSHH'Z02CoshhA'Z2CshAPr,Zone 2 Coshh A Pressure,SV-BM-COSHH-02:B:Z2CSHAPR
 2098204,Zone 2 COSHH,0,14,Z2COSHH'Z02CoshhB'Z2CsBFFb,Zone 2 Coshh B Fan Speed Fb,SV-BM-COSHH-02:B:Z2CSBFFB
 2098204,Zone 2 COSHH,0,15,Z2COSHH'Z02CoshhB'Z2CshBPr,Zone 2 Coshh B Pressure,SV-BM-COSHH-02:B:Z2CSHBPR
 2098204,Zone 2 COSHH,1,15,Z2COSHH'Z02CoshhA'Z2CshAFS,Zone 2 Coshh A Fan Speed Op,SV-BM-COSHH-02:A:Z2CSHAFS
 2098204,Zone 2 COSHH,1,17,Z2COSHH'Z02CoshhB'Z2CshBFS,Zone 2 Coshh B Fan Speed Op,SV-BM-COSHH-02:B:Z2CSHBFS
+2098204,Zone 2 COSHH,2,61,Z2COSHH'Z02CoshhA'Z2CshASP,Zone 2 Coshh A Press. SP,SV-BM-COSHH-02:B:Z2CSHASP
 2098204,Zone 2 COSHH,2,65,Z2COSHH'Z02CoshhB'Z2CshBSP,Zone 2 Coshh B Press. SP,SV-BM-COSHH-02:B:Z2CSHBSP
 2098204,Zone 2 COSHH,3,20,Z2COSHH'Z2KlaxRA,Zone 2 Klaxon Alarm,SV-BM-ZONE-02:KLAXON
-2098205,IOT AHU (IOT Booths),0,1,AHUIOT'Inputs'EATemp,IOT AHU Extract Air Temperature,SV-BM-IOT-01:EXT:TEMP
-2098205,IOT AHU (IOT Booths),0,3,AHUIOT'Inputs'SAPress,IOT AHU Supply Pressure,SV-BM-IOT-01:SUP:P
-2098205,IOT AHU (IOT Booths),0,4,AHUIOT'Inputs'SATemp,IOT AHU Supply Air Temperature,SV-BM-IOT-01:SUP:AIR:TEMP
-2098205,IOT AHU (IOT Booths),0,5,AHUIOT'Inputs'SAVel,IOT AHU Supply Velocity,SV-BM-IOT-01:SUP:AIR:VEL
-2098205,IOT AHU (IOT Booths),0,9,AHUIOT'RFTmp,RF Hall Test Temp (Wirless),SV-BM-IOT-01:RF:HALL:TEMP
-2098205,IOT AHU (IOT Booths),1,1,AHUIOT'Outputs'ClgVlv,IOT AHU Cooling Valve,SV-BM-IOT-01:COOL:VALVE
-2098205,IOT AHU (IOT Booths),1,2,AHUIOT'Outputs'EFanC1,IOT AHU Extract Fan Control,SV-BM-IOT-01:EXT:FAN:CTRL
-2098205,IOT AHU (IOT Booths),1,3,AHUIOT'Outputs'SFanC,IOT AHU Supply Fan Control,SV-BM-IOT-01:SUP:FAN:CTRL
-2098205,IOT AHU (IOT Booths),2,2,AHUIOT'SPs'EFnVSP,Extract Fan Speed Setpoint,SV-BM-IOT-01:EXT:FAN:SETP
-2098205,IOT AHU (IOT Booths),2,5,AHUIOT'SPs'RASP,Return Air Setpoint,SV-BM-IOT-01:EXT:RET:SETP
-2098205,IOT AHU (IOT Booths),2,6,AHUIOT'SPs'SFnVSP,Supply Fan Speed Setpoint,SV-BM-IOT-01:SUP:FAN:SETP
-2098205,IOT AHU (IOT Booths),3,2,AHUIOT'Inputs'EFnFlt,IOT AHU Extract Fan Fault,SV-BM-IOT-01:EXT:FAN:FAULT
-2098205,IOT AHU (IOT Booths),3,3,AHUIOT'Inputs'EFnFlw,IOT AHU Extract Fan Airflow,SV-BM-IOT-01:EXT:FAN:FLOW
-2098205,IOT AHU (IOT Booths),3,4,AHUIOT'Inputs'FireAlm,Fire Alarm,SV-BM-IOT-01:FIRE:ALARM
-2098205,IOT AHU (IOT Booths),3,6,AHUIOT'Inputs'SFnFlt,IOT AHU Supply Fan Fault,SV-BM-IOT-01:SUP:FAN:FAULT
-2098205,IOT AHU (IOT Booths),3,7,AHUIOT'Inputs'SFnFlw,IOT AHU Supply Fan Airflow,SV-BM-IOT-01:SUP:FAN:FLOW
-2098205,IOT AHU (IOT Booths),4,1,AHUIOT'Outputs'EFanEn,IOT AHU Extract Fan Enable,SV-BM-IOT-01:EXT:FAN:ENABLE
-2098205,IOT AHU (IOT Booths),4,3,AHUIOT'Outputs'SFanEn,IOT AHU Supply Fan Enable,SV-BM-IOT-01:SUP:FAN:ENABLE
-2098205,IOT AHU (IOT Booths),5,7,AHUIOT'FanCtrl'EFanAF,Extract Fan Air Flow Failure,SV-BM-IOT-01:EXT:FLOW:FAIL
-2098205,IOT AHU (IOT Booths),5,8,AHUIOT'FanCtrl'SFanAF,Supply Fan Air Flow Failure,SV-BM-IOT-01:SUP:FAN:FAIL
+2098205,IOT AHU (IOT Booths),0,10,AHUIOT'Inputs'EATemp,IOT AHU Extract Air Temperature,SV-BM-IOT-01:EXT:TEMP
+2098205,IOT AHU (IOT Booths),0,11,AHUIOT'Inputs'FiltPre,Filter Pressure,SV-BM-IOT-01:FILTPRE
+2098205,IOT AHU (IOT Booths),0,12,AHUIOT'Inputs'SAPress,IOT AHU Supply Pressure,SV-BM-IOT-01:SUP:P
+2098205,IOT AHU (IOT Booths),0,13,AHUIOT'Inputs'SATemp,IOT AHU Supply Air Temperature,SV-BM-IOT-01:SUP:AIR:TEMP
+2098205,IOT AHU (IOT Booths),0,14,AHUIOT'Inputs'SAVel,IOT AHU Supply Velocity,SV-BM-IOT-01:SUP:AIR:VEL
+2098205,IOT AHU (IOT Booths),0,15,AHUIOT'RFTmp,RF Hall Test Temp (Wirless),SV-BM-IOT-01:RF:HALL:TEMP
+2098205,IOT AHU (IOT Booths),1,4,AHUIOT'Outputs'ClgVlv,IOT AHU Cooling Valve,SV-BM-IOT-01:COOL:VALVE
+2098205,IOT AHU (IOT Booths),1,5,AHUIOT'Outputs'EFanC1,IOT AHU Extract Fan Control,SV-BM-IOT-01:EXT:FAN:CTRL
+2098205,IOT AHU (IOT Booths),1,6,AHUIOT'Outputs'SFanC,IOT AHU Supply Fan Control,SV-BM-IOT-01:SUP:FAN:CTRL
+2098205,IOT AHU (IOT Booths),2,10,AHUIOT'SPs'EFnVSP,Extract Fan Speed Setpoint,SV-BM-IOT-01:EXT:FAN:SETP
+2098205,IOT AHU (IOT Booths),2,13,AHUIOT'SPs'RASP,Return Air Setpoint,SV-BM-IOT-01:EXT:RET:SETP
+2098205,IOT AHU (IOT Booths),2,14,AHUIOT'SPs'SFnVSP,Supply Fan Speed Setpoint,SV-BM-IOT-01:SUP:FAN:SETP
+2098205,IOT AHU (IOT Booths),3,9,AHUIOT'Inputs'EFnFlt,IOT AHU Extract Fan Fault,SV-BM-IOT-01:EXT:FAN:FAULT
+2098205,IOT AHU (IOT Booths),3,10,AHUIOT'Inputs'EFnFlw,IOT AHU Extract Fan Airflow,SV-BM-IOT-01:EXT:FAN:FLOW
+2098205,IOT AHU (IOT Booths),3,11,AHUIOT'Inputs'FireAlm,Fire Alarm,SV-BM-IOT-01:FIRE:ALARM
+2098205,IOT AHU (IOT Booths),3,13,AHUIOT'Inputs'SFnFlt,IOT AHU Supply Fan Fault,SV-BM-IOT-01:SUP:FAN:FAULT
+2098205,IOT AHU (IOT Booths),3,14,AHUIOT'Inputs'SFnFlw,IOT AHU Supply Fan Airflow,SV-BM-IOT-01:SUP:FAN:FLOW
+2098205,IOT AHU (IOT Booths),4,4,AHUIOT'Outputs'EFanEn,IOT AHU Extract Fan Enable,SV-BM-IOT-01:EXT:FAN:ENABLE
+2098205,IOT AHU (IOT Booths),4,6,AHUIOT'Outputs'SFanEn,IOT AHU Supply Fan Enable,SV-BM-IOT-01:SUP:FAN:ENABLE
+2098205,IOT AHU (IOT Booths),5,18,AHUIOT'FanCtrl'EFanAF,Extract Fan Air Flow Failure,SV-BM-IOT-01:EXT:FLOW:FAIL
+2098205,IOT AHU (IOT Booths),5,19,AHUIOT'FanCtrl'SFanAF,Supply Fan Air Flow Failure,SV-BM-IOT-01:SUP:FAN:FAIL
 2098208,RF Drive Amp Panel,0,2,RFDrvA'PCDATemp,PCDA Temperature,SV-BM-RFDA-01:PCDA:TEMP
 2098208,RF Drive Amp Panel,3,17,RFDrvA'PCDAPress,PCDA Pressure Proving Relay,SV-BM-RFDA-01:PCDA:P
 2098208,RF Drive Amp Panel,3,18,RFDrvA'PCDAP51R,PCDA Pump No.51 Running,SV-BM-RFDA-01:PCDA:P51:RUN
@@ -4164,10 +4164,12 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2099203,Zone 4 COSHH,3,18,Z4COSHH'ElectMon'UpsBBatt,LV Switch X UPS A On Battery,SV-BM-COSHH-04:LVSWRMX:UPSBBATT
 2099203,Zone 4 COSHH,3,19,Z4COSHH'ElectMon'UpsBFlt1,LV Switch X UPS B Fault,SV-BM-COSHH-04:LVSWRMX:UPSBFLT
 2099205,Zone 6 COSHH,0,11,Z6COSHH'Z06CoshhA'Z6CsAFFb,Zone 6 Coshh A Fan Speed Fb,SV-BM-COSHH-06:A:Z6CSAFFB
+2099205,Zone 6 COSHH,0,12,Z6COSHH'Z06CoshhA'Z6CshAPr,Zone 6 Coshh A Pressure,SV-BM-COSHH-06:B:Z6CSHAPR
 2099205,Zone 6 COSHH,0,13,Z6COSHH'Z06CoshhB'Z6CsBFFb,Zone 6 Coshh B Fan Speed Fb,SV-BM-COSHH-06:B:Z6CSBFFB
 2099205,Zone 6 COSHH,0,14,Z6COSHH'Z06CoshhB'Z6CshBPr,Zone 6 Coshh B Pressure,SV-BM-COSHH-06:B:Z6CSHBPR
 2099205,Zone 6 COSHH,1,12,Z6COSHH'Z06CoshhA'Z6CshAFS,Zone 6 Coshh A Fan Speed Op,SV-BM-COSHH-06:A:Z6CSHAFS
 2099205,Zone 6 COSHH,1,14,Z6COSHH'Z06CoshhB'Z6CshBFS,Zone 6 Coshh B Fan Speed Op,SV-BM-COSHH-06:B:Z6CSHBFS
+2099205,Zone 6 COSHH,2,30,Z6COSHH'Z06CoshhA'Z6CshASP,Zone 6 Coshh A Press. SP,SV-BM-COSHH-06:B:Z6CSHASP
 2099205,Zone 6 COSHH,2,32,Z6COSHH'Z06CoshhB'Z6CshBSP,Zone 6 Coshh B Press. SP,SV-BM-COSHH-06:B:Z6CSHBSP
 2099205,Zone 6 COSHH,3,30,Z6COSHH'ElectMon'LvSwRmZ'PFFlt1,LV Switch Z 3Z/1 Power Factor Fault,SV-BM-COSHH-06:LVSWRMZ:PFFLT1
 2099205,Zone 6 COSHH,3,31,Z6COSHH'ElectMon'LvSwRmZ'PFFlt2,LV Switch Z 3Z/2 Power Factor Fault,SV-BM-COSHH-06:LVSWRMZ:PFFLT2
@@ -4176,16 +4178,20 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2099205,Zone 6 COSHH,3,34,Z6COSHH'ElectMon'LvSwRmZ'UpsBBatt,LV Switch Z UPS B on Battery,SV-BM-COSHH-06:LVSWRMZ:UPSBBATT
 2099205,Zone 6 COSHH,3,35,Z6COSHH'ElectMon'LvSwRmZ'UpsBFlt,LV Switch Z UPS B Fault/Bypass,SV-BM-COSHH-06:LVSWRMZ:UPSBFLT
 2099207,Zone 8 COSHH,0,11,Z8COSHH'Z08CoshhA'Z8CsAFFb,Zone 8 Coshh A Fan Speed Fb,SV-BM-COSHH-08:A:Z8CSAFFB
+2099207,Zone 8 COSHH,0,12,Z8COSHH'Z08CoshhA'Z8CshAPr,Zone 8 Coshh A Pressure,SV-BM-COSHH-08:B:Z8CSHAPR
 2099207,Zone 8 COSHH,0,13,Z8COSHH'Z08CoshhB'Z8CsBFFb,Zone 8 Coshh B Fan Speed Fb,SV-BM-COSHH-08:B:Z8CSBFFB
 2099207,Zone 8 COSHH,0,14,Z8COSHH'Z08CoshhB'Z8CshBPr,Zone 8 Coshh B Pressure,SV-BM-COSHH-08:B:Z8CSHBPR
 2099207,Zone 8 COSHH,1,12,Z8COSHH'Z08CoshhA'Z8CshAFS,Zone 8 Coshh A Fan Speed Op,SV-BM-COSHH-08:A:Z8CSHAFS
 2099207,Zone 8 COSHH,1,14,Z8COSHH'Z08CoshhB'Z8CshBFS,Zone 8 Coshh B Fan Speed Op,SV-BM-COSHH-08:B:Z8CSHBFS
+2099207,Zone 8 COSHH,2,52,Z8COSHH'Z08CoshhA'Z8CshASP,Zone 8 Coshh A Press. SP,SV-BM-COSHH-08:B:Z8CSHASP
 2099207,Zone 8 COSHH,2,56,Z8COSHH'Z08CoshhB'Z8CshBSP,Zone 8 Coshh B Press. SP,SV-BM-COSHH-08:B:Z8CSHBSP
 2099209,Zone 10 COSHH,0,11,Z10COSHH'Z10CoshhA'Z10CsAFFb,Zone 10 Coshh A Fan Speed Fb,SV-BM-COSHH-10:A:Z10CSAFFB
+2099209,Zone 10 COSHH,0,12,Z10COSHH'Z10CoshhA'Z10CshAPr,Zone 10 Coshh A Pressure,SV-BM-COSHH-10:B:Z10CSHAPR
 2099209,Zone 10 COSHH,0,13,Z10COSHH'Z10CoshhB'Z10CsBFFb,Zone 10 Coshh Fan B Speed Fb,SV-BM-COSHH-10:B:Z10CSBFFB
 2099209,Zone 10 COSHH,0,14,Z10COSHH'Z10CoshhB'Z10CshBPr,Zone 10 Coshh B Pressure,SV-BM-COSHH-10:B:Z10CSHBPR
 2099209,Zone 10 COSHH,1,12,Z10COSHH'Z10CoshhA'Z10CshAFS,Zone 10 Coshh A Fan Speed Op,SV-BM-COSHH-10:A:Z10CSHAFS
 2099209,Zone 10 COSHH,1,14,Z10COSHH'Z10CoshhB'Z10CshBFS,Zone 10 Coshh B Fan Speed Op,SV-BM-COSHH-10:B:Z10CSHBFS
+2099209,Zone 10 COSHH,2,38,Z10COSHH'Z10CoshhA'Z10CshASp,Zone 10 Coshh A Press. SP,SV-BM-COSHH-10:B:Z10CSHASP
 2099209,Zone 10 COSHH,2,42,Z10COSHH'Z10CoshhB'Z10CshBSP,Zone 10 Coshh B Press. SP,SV-BM-COSHH-10:B:Z10CSHBSP
 2099209,Zone 10 COSHH,3,36,Z10COSHH'ElectMon'LvSwRmR'PFFlt1,LV Switch R 3R/1 Power Factor Fault,SV-BM-COSHH-10:LVSWRMR:PFFLT1
 2099209,Zone 10 COSHH,3,37,Z10COSHH'ElectMon'LvSwRmR'PFFlt2,LV Switch R 3R/2 Power Factor Fault,SV-BM-COSHH-10:LVSWRMR:PFFLT2
@@ -4194,10 +4200,12 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2099209,Zone 10 COSHH,3,40,Z10COSHH'ElectMon'LvSwRmR'UpsBBatt,LV Switch R UPS B on Battery,SV-BM-COSHH-10:LVSWRMR:UPSBBATT
 2099209,Zone 10 COSHH,3,41,Z10COSHH'ElectMon'LvSwRmR'UpsBFlt,LV Switch R UPS B Fault/Bypass,SV-BM-COSHH-10:LVSWRMR:UPSBFLT
 2099211,Zone 12 COSHH,0,16,Z12COSHH'Z12CoshhA'Z12CsAFFb,Zone 12 Coshh A Fan Speed Fb,SV-BM-COSHH-12:A:Z12CSAFFB
+2099211,Zone 12 COSHH,0,17,Z12COSHH'Z12CoshhA'Z12CshAPr,Zone 12 Coshh A Pressure,SV-BM-COSHH-12:B:Z12CSHAPR
 2099211,Zone 12 COSHH,0,18,Z12COSHH'Z12CoshhB'Z12CsBFFb,Zone 12 Coshh B Fan Speed Fb,SV-BM-COSHH-12:B:Z12CSBFFB
 2099211,Zone 12 COSHH,0,19,Z12COSHH'Z12CoshhB'Z12CshBPr,Zone 12 Coshh B Pressure,SV-BM-COSHH-12:B:Z12CSHBPR
 2099211,Zone 12 COSHH,1,14,Z12COSHH'Z12CoshhA'Z12CshAFS,Zone 12 Coshh A Fan Speed Op,SV-BM-COSHH-12:A:Z12CSHAFS
 2099211,Zone 12 COSHH,1,16,Z12COSHH'Z12CoshhB'Z12CshBFS,Zone 12 Coshh B Fan Speed Op,SV-BM-COSHH-12:B:Z12CSHBFS
+2099211,Zone 12 COSHH,2,38,Z12COSHH'Z12CoshhA'Z12CshASP,Zone 12 Coshh A Press. SP,SV-BM-COSHH-12:B:Z12CSHASP
 2099211,Zone 12 COSHH,2,42,Z12COSHH'Z12CoshhB'Z12CshBSP,Zone 12 Coshh B Press. SP,SV-BM-COSHH-12:B:Z12CSHBSP
 2099211,Zone 12 COSHH,3,35,Z12COSHH'ElectMon'LvSwRmT'1K1PfF,LV Switch T  3T/2 Power Factor Correction Fault,SV-BM-COSHH-12:LVSWRMT:PFFLT1
 2099211,Zone 12 COSHH,3,36,Z12COSHH'ElectMon'LvSwRmT'2K1PfF,LV Switch T 3T/1 Power Factor Correction Fault,SV-BM-COSHH-12:LVSWRMT:PFFLT2
@@ -5619,6 +5627,358 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2099330,Active Materials Building,0,24,AMBMCC1M'SolarPV'kWh,AMB Solar PV Electrical Meter kWh,SV-BM-AMBM-01:SOLARPV:KWH
 2099330,Active Materials Building,0,25,AMBMCC1M'SolarPV'Power,AMB Solar PV Total System Power (W),SV-BM-AMBM-01:SOLARPV:POWER
 2099330,Active Materials Building,2,88,AMBMCC1M'BldLoad,Building Load,SV-BM-AMBM-01:BLDLOAD
+2099331,Optical Fabrication Building,0,56,OFBMCC1'AHU'Inputs'ClgCT,OFB AHU Off Cooling Coil Temperature,SV-BM-OFB-01:AHU:CLGCT
+2099331,Optical Fabrication Building,0,57,OFBMCC1'AHU'Inputs'EAT,OFB AHU Extract Air Temperature,SV-BM-OFB-01:AHU:EAT
+2099331,Optical Fabrication Building,0,58,OFBMCC1'AHU'Inputs'EAV,OFB AHU Extract Air Volume,SV-BM-OFB-01:AHU:EAV
+2099331,Optical Fabrication Building,0,59,OFBMCC1'AHU'Inputs'FBagE,OFB AHU Panel Filter Extract,SV-BM-OFB-01:AHU:FBAGE
+2099331,Optical Fabrication Building,0,60,OFBMCC1'AHU'Inputs'FBagS,OFB AHU Bag Filter Supply,SV-BM-OFB-01:AHU:FBAGS
+2099331,Optical Fabrication Building,0,61,OFBMCC1'AHU'Inputs'FCT,OFB AHU Frost Coil Temperature,SV-BM-OFB-01:AHU:FCT
+2099331,Optical Fabrication Building,0,62,OFBMCC1'AHU'Inputs'FPanS,OFB AHU Panel Filter Supply,SV-BM-OFB-01:AHU:FPANS
+2099331,Optical Fabrication Building,0,63,OFBMCC1'AHU'Inputs'IAT,OFB AHU Intake Air Temperature,SV-BM-OFB-01:AHU:IAT
+2099331,Optical Fabrication Building,0,64,OFBMCC1'AHU'Inputs'RecupT,OFB AHU Recuperator Off Temperature,SV-BM-OFB-01:AHU:RECUPT
+2099331,Optical Fabrication Building,0,65,OFBMCC1'AHU'Inputs'SAT,OFB AHU Supply Air Temperature,SV-BM-OFB-01:AHU:SAT
+2099331,Optical Fabrication Building,0,66,OFBMCC1'AHU'Inputs'SAV,OFB AHU Supply Air Volume,SV-BM-OFB-01:AHU:SAV
+2099331,Optical Fabrication Building,0,67,OFBMCC1'Circ'RAT,OFB Circulation Room Temperature,SV-BM-OFB-01:CIRC:RAT
+2099331,Optical Fabrication Building,0,68,OFBMCC1'EmLtg'Lamp0'ActLev,OFB EmLtg Lamp 0 Actual Level,SV-BM-OFB-01:EMLTG:LAMP0:ACTLEV
+2099331,Optical Fabrication Building,0,69,OFBMCC1'EmLtg'Lamp1'ActLev,OFB EmLtg Lamp 1 Actual Level,SV-BM-OFB-01:EMLTG:LAMP1:ACTLEV
+2099331,Optical Fabrication Building,0,70,OFBMCC1'EmLtg'Lamp10'ActLev,OFB EmLtg Lamp 10 Actual Level,SV-BM-OFB-01:EMLTG:LAMP10:ACTLEV
+2099331,Optical Fabrication Building,0,71,OFBMCC1'EmLtg'Lamp11'ActLev,OFB EmLtg Lamp 11 Actual Level,SV-BM-OFB-01:EMLTG:LAMP11:ACTLEV
+2099331,Optical Fabrication Building,0,72,OFBMCC1'EmLtg'Lamp12'ActLev,OFB EmLtg Lamp 12 Actual Level,SV-BM-OFB-01:EMLTG:LAMP12:ACTLEV
+2099331,Optical Fabrication Building,0,73,OFBMCC1'EmLtg'Lamp13'ActLev,OFB EmLtg Lamp 13 Actual Level,SV-BM-OFB-01:EMLTG:LAMP13:ACTLEV
+2099331,Optical Fabrication Building,0,74,OFBMCC1'EmLtg'Lamp14'ActLev,OFB EmLtg Lamp 14 Actual Level,SV-BM-OFB-01:EMLTG:LAMP14:ACTLEV
+2099331,Optical Fabrication Building,0,75,OFBMCC1'EmLtg'Lamp15'ActLev,OFB EmLtg Lamp 15 Actual Level,SV-BM-OFB-01:EMLTG:LAMP15:ACTLEV
+2099331,Optical Fabrication Building,0,76,OFBMCC1'EmLtg'Lamp16'ActLev,OFB EmLtg Lamp 16 Actual Level,SV-BM-OFB-01:EMLTG:LAMP16:ACTLEV
+2099331,Optical Fabrication Building,0,77,OFBMCC1'EmLtg'Lamp17'ActLev,OFB EmLtg Lamp 17 Actual Level,SV-BM-OFB-01:EMLTG:LAMP17:ACTLEV
+2099331,Optical Fabrication Building,0,78,OFBMCC1'EmLtg'Lamp18'ActLev,OFB EmLtg Lamp 18 Actual Level,SV-BM-OFB-01:EMLTG:LAMP18:ACTLEV
+2099331,Optical Fabrication Building,0,79,OFBMCC1'EmLtg'Lamp19'ActLev,OFB EmLtg Lamp 19 Actual Level,SV-BM-OFB-01:EMLTG:LAMP19:ACTLEV
+2099331,Optical Fabrication Building,0,80,OFBMCC1'EmLtg'Lamp2'ActLev,OFB EmLtg Lamp 2 Actual Level,SV-BM-OFB-01:EMLTG:LAMP2:ACTLEV
+2099331,Optical Fabrication Building,0,81,OFBMCC1'EmLtg'Lamp20'ActLev,OFB EmLtg Lamp 20 Actual Level,SV-BM-OFB-01:EMLTG:LAMP20:ACTLEV
+2099331,Optical Fabrication Building,0,82,OFBMCC1'EmLtg'Lamp21'ActLev,OFB EmLtg Lamp 21 Actual Level,SV-BM-OFB-01:EMLTG:LAMP21:ACTLEV
+2099331,Optical Fabrication Building,0,83,OFBMCC1'EmLtg'Lamp22'ActLev,OFB EmLtg Lamp 22 Actual Level,SV-BM-OFB-01:EMLTG:LAMP22:ACTLEV
+2099331,Optical Fabrication Building,0,84,OFBMCC1'EmLtg'Lamp23'ActLev,OFB EmLtg Lamp 23 Actual Level,SV-BM-OFB-01:EMLTG:LAMP23:ACTLEV
+2099331,Optical Fabrication Building,0,85,OFBMCC1'EmLtg'Lamp3'ActLev,OFB EmLtg Lamp 3 Actual Level,SV-BM-OFB-01:EMLTG:LAMP3:ACTLEV
+2099331,Optical Fabrication Building,0,86,OFBMCC1'EmLtg'Lamp4'ActLev,OFB EmLtg Lamp 4 Actual Level,SV-BM-OFB-01:EMLTG:LAMP4:ACTLEV
+2099331,Optical Fabrication Building,0,87,OFBMCC1'EmLtg'Lamp5'ActLev,OFB EmLtg Lamp 5 Actual Level,SV-BM-OFB-01:EMLTG:LAMP5:ACTLEV
+2099331,Optical Fabrication Building,0,88,OFBMCC1'EmLtg'Lamp6'ActLev,OFB EmLtg Lamp 6 Actual Level,SV-BM-OFB-01:EMLTG:LAMP6:ACTLEV
+2099331,Optical Fabrication Building,0,89,OFBMCC1'EmLtg'Lamp7'ActLev,OFB EmLtg Lamp 7 Actual Level,SV-BM-OFB-01:EMLTG:LAMP7:ACTLEV
+2099331,Optical Fabrication Building,0,90,OFBMCC1'EmLtg'Lamp8'ActLev,OFB EmLtg Lamp 8 Actual Level,SV-BM-OFB-01:EMLTG:LAMP8:ACTLEV
+2099331,Optical Fabrication Building,0,91,OFBMCC1'EmLtg'Lamp9'ActLev,OFB EmLtg Lamp 9 Actual Level,SV-BM-OFB-01:EMLTG:LAMP9:ACTLEV
+2099331,Optical Fabrication Building,0,92,OFBMCC1'OAH,OFB Outside Air Humidity,SV-BM-OFB-01:OAH
+2099331,Optical Fabrication Building,0,93,OFBMCC1'OAT,OFB Outside Air Temperature,SV-BM-OFB-01:OAT
+2099331,Optical Fabrication Building,0,94,OFBMCC1'OFBCFL2'EAT,OFB Crystal Fabrication (Lab 2) Extract Air Temperature,SV-BM-OFB-01:CFL2:EAT
+2099331,Optical Fabrication Building,0,95,OFBMCC1'OFBCFL2'RAT,OFB Crystal Fabrication (Lab 2) Room Temperature,SV-BM-OFB-01:CFL2:RAT
+2099331,Optical Fabrication Building,0,96,OFBMCC1'OFBCFL2'RATSP,OFB Crystal Fabrication (Lab 2) Setpoint Adjuster,SV-BM-OFB-01:CFL2:RATSP
+2099331,Optical Fabrication Building,0,97,OFBMCC1'OFBCFL2'SAT,OFB Crystal Fabrication (Lab 2) Supply Air Temperature,SV-BM-OFB-01:CFL2:SAT
+2099331,Optical Fabrication Building,0,98,OFBMCC1'OFBCL'EAT,OFB Characterisation Laboratory (Lab 5) Extract Air Temperature,SV-BM-OFB-01:CL:EAT
+2099331,Optical Fabrication Building,0,99,OFBMCC1'OFBCL'RAT,OFB Characterisation Laboratory (Lab 5) Room Temperature,SV-BM-OFB-01:CL:RAT
+2099331,Optical Fabrication Building,0,100,OFBMCC1'OFBCL'RATSP,OFB Characterisation Laboratory (Lab 5) Setpoint Adjuster,SV-BM-OFB-01:CL:RATSP
+2099331,Optical Fabrication Building,0,101,OFBMCC1'OFBCL'SAT,OFB Characterisation Laboratory (Lab 5) Supply Air Temperature,SV-BM-OFB-01:CL:SAT
+2099331,Optical Fabrication Building,0,102,OFBMCC1'OFBCL1OC'EAT,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Extract Air Temperature,SV-BM-OFB-01:CL1OC:EAT
+2099331,Optical Fabrication Building,0,103,OFBMCC1'OFBCL1OC'RAT,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Room Temperature,SV-BM-OFB-01:CL1OC:RAT
+2099331,Optical Fabrication Building,0,104,OFBMCC1'OFBCL1OC'RATSP,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Setpoint Adjuster,SV-BM-OFB-01:CL1OC:RATSP
+2099331,Optical Fabrication Building,0,105,OFBMCC1'OFBCL1OC'SAT,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Supply Air Temperature,SV-BM-OFB-01:CL1OC:SAT
+2099331,Optical Fabrication Building,0,106,OFBMCC1'OFBMLDL'EAH,OFB Multilayer Deposition Laboratory (Lab 4) Extract Humidity,SV-BM-OFB-01:MLDL:EAH
+2099331,Optical Fabrication Building,0,107,OFBMCC1'OFBMLDL'EAT,OFB Multilayer Deposition Laboratory (Lab 4) Extract Air Temperature,SV-BM-OFB-01:MLDL:EAT
+2099331,Optical Fabrication Building,0,110,OFBMCC1'OFBMLDL'RATSP,OFB Multilayer Deposition Laboratory (Lab 4) Setpoint Adjuster,SV-BM-OFB-01:MLDL:RATSP
+2099331,Optical Fabrication Building,0,111,OFBMCC1'OFBMLDL'SAT,OFB Multilayer Deposition Laboratory (Lab 4) Supply Air Temperature,SV-BM-OFB-01:MLDL:SAT
+2099331,Optical Fabrication Building,0,112,OFBMCC1'OFBOLS'EAT,OFB Optical Laboratory Store (Lab 1) Extract Air Temperature,SV-BM-OFB-01:OLS:EAT
+2099331,Optical Fabrication Building,0,113,OFBMCC1'OFBOLS'RAT,OFB Optical Laboratory Store (Lab 1) Room Temperature,SV-BM-OFB-01:OLS:RAT
+2099331,Optical Fabrication Building,0,114,OFBMCC1'OFBOLS'RATSP,OFB Optical Laboratory Store (Lab 1) Setpoint Adjuster,SV-BM-OFB-01:OLS:RATSP
+2099331,Optical Fabrication Building,0,115,OFBMCC1'OFBOLS'SAT,OFB Optical Laboratory Store (Lab 1) Supply Air Temperature,SV-BM-OFB-01:OLS:SAT
+2099331,Optical Fabrication Building,0,116,OFBMCC1'OFBOM'EAT,OFB Office/Meeting Room Extract Air Temperature,SV-BM-OFB-01:OM:EAT
+2099331,Optical Fabrication Building,0,117,OFBMCC1'OFBOM'RAT,OFB Office/Meeting Room Room Temperature,SV-BM-OFB-01:OM:RAT
+2099331,Optical Fabrication Building,0,118,OFBMCC1'OFBOM'RATSP,OFB Office/Meeting Room Setpoint Adjuster,SV-BM-OFB-01:OM:RATSP
+2099331,Optical Fabrication Building,0,119,OFBMCC1'OFBOM'SAT,OFB Office/Meeting Room Supply Air Temperature,SV-BM-OFB-01:OM:SAT
+2099331,Optical Fabrication Building,0,120,OFBMCC1'ServRoom'RAT,OFB Services Room Temperature,SV-BM-OFB-01:SERVROOM:RAT
+2099331,Optical Fabrication Building,0,121,OFBMCC1'EmLtg'Lamp24'ActLev,OFB EmLtg Lamp 24 Actual Level,SV-BM-OFB-01:EMLTG:LAMP24:ACTLEV
+2099331,Optical Fabrication Building,0,122,OFBMCC1'EmLtg'Lamp25'ActLev,OFB EmLtg Lamp 25 Actual Level,SV-BM-OFB-01:EMLTG:LAMP25:ACTLEV
+2099331,Optical Fabrication Building,0,125,OFBMCC1'OFBMLDL'RAH2,OFB Multilayer Deposition Laboratory (Lab 4) Room Humidity No.2,SV-BM-OFB-01:MLDL:RAH2
+2099331,Optical Fabrication Building,0,126,OFBMCC1'OFBMLDL'RAT2,OFB Multilayer Deposition Laboratory (Lab 4) Room Temperature No.2,SV-BM-OFB-01:MLDL:RAT2
+2099331,Optical Fabrication Building,0,127,OFBMCC1'OFBMLDL'RCO2,OFB Multilayer Deposition Laboratory (Lab 4) Room CO2 Levels,SV-BM-OFB-01:MLDL:RCO2
+2099331,Optical Fabrication Building,0,128,OFBMCC1'OFBMLDL'OfDXClgH,OFB Multilayer Deposition Laboratory (Lab 4) Off DX Cooling Humidity,SV-BM-OFB-01:MLDL:OFDXCLGH
+2099331,Optical Fabrication Building,0,129,OFBMCC1'OFBMLDL'OfDXClgT,OFB Multilayer Deposition Laboratory (Lab 4) Off DX Cooling Temperature,SV-BM-OFB-01:MLDL:OFDXCLGT
+2099331,Optical Fabrication Building,0,130,OFBMCC1'OFBMLDL'OffHBHum,OFB Multilayer Deposition Laboratory (Lab 4) Off Electric Htr Battery Humidity,SV-BM-OFB-01:MLDL:OFFHBHUM
+2099331,Optical Fabrication Building,0,131,OFBMCC1'OFBMLDL'OffHBT,OFB Multilayer Deposition Laboratory (Lab 4) Off Electric Heater Battery Temp,SV-BM-OFB-01:MLDL:OFFHBT
+2099331,Optical Fabrication Building,0,132,OFBMCC1'OFBMLDL'OnDXClgH,OFB Multilayer Deposition Laboratory (Lab 4) On DX Cooling Humidity,SV-BM-OFB-01:MLDL:ONDXCLGH
+2099331,Optical Fabrication Building,0,133,OFBMCC1'OFBMLDL'OnDXClgT,OFB Multilayer Deposition Laboratory (Lab 4) On DX Cooling Temperature,SV-BM-OFB-01:MLDL:ONDXCLGT
+2099331,Optical Fabrication Building,0,134,OFBMCC1'OFBMLDL'RAH1,OFB Multilayer Deposition Laboratory (Lab 4) Room Humidity No.1,SV-BM-OFB-01:MLDL:RAH1
+2099331,Optical Fabrication Building,0,135,OFBMCC1'OFBMLDL'RAT1,OFB Multilayer Deposition Laboratory (Lab 4) Room Temperature No.1,SV-BM-OFB-01:MLDL:RAT1
+2099331,Optical Fabrication Building,1,15,OFBMCC1'AHU'Outputs'EFS1,OFB AHU Extract Fan No.1 Speed,SV-BM-OFB-01:AHU:EFS1
+2099331,Optical Fabrication Building,1,16,OFBMCC1'AHU'Outputs'EFS2,OFB AHU Extract Fan No.2 Speed,SV-BM-OFB-01:AHU:EFS2
+2099331,Optical Fabrication Building,1,17,OFBMCC1'AHU'Outputs'FBDS,OFB AHU Face & Bypass Damper Signal,SV-BM-OFB-01:AHU:FBDS
+2099331,Optical Fabrication Building,1,18,OFBMCC1'AHU'Outputs'SFS1,OFB AHU Supply Fan No.1 Speed,SV-BM-OFB-01:AHU:SFS1
+2099331,Optical Fabrication Building,1,19,OFBMCC1'AHU'Outputs'SFS2,OFB AHU Supply Fan No.2 Speed,SV-BM-OFB-01:AHU:SFS2
+2099331,Optical Fabrication Building,1,20,OFBMCC1'AHU'Outputs'ValClg,OFB AHU Cooling Valve,SV-BM-OFB-01:AHU:VALCLG
+2099331,Optical Fabrication Building,1,21,OFBMCC1'AHU'Outputs'ValFrst,OFB AHU Frost Coil Valve,SV-BM-OFB-01:AHU:VALFRST
+2099331,Optical Fabrication Building,1,22,OFBMCC1'AHU'Outputs'ValHtg,OFB AHU Heating Valve,SV-BM-OFB-01:AHU:VALHTG
+2099331,Optical Fabrication Building,1,23,OFBMCC1'Circ'DCVlv,OFB Circulation Room Door Curtain Valve,SV-BM-OFB-01:CIRC:DCVLV
+2099331,Optical Fabrication Building,1,24,OFBMCC1'OFBCFL2'ValClg,OFB Crystal Fabrication (Lab 2) Cooling Coil Valve,SV-BM-OFB-01:CFL2:VALCLG
+2099331,Optical Fabrication Building,1,25,OFBMCC1'OFBCFL2'ValHtg,OFB Crystal Fabrication (Lab 2) Reheat Battery Valve,SV-BM-OFB-01:CFL2:VALHTG
+2099331,Optical Fabrication Building,1,26,OFBMCC1'OFBCL'ValClg,OFB Characterisation Laboratory (Lab 5) Cooling Coil Valve,SV-BM-OFB-01:CL:VALCLG
+2099331,Optical Fabrication Building,1,27,OFBMCC1'OFBCL'ValHtg,OFB Characterisation Laboratory (Lab 5) Reheat Battery Valve,SV-BM-OFB-01:CL:VALHTG
+2099331,Optical Fabrication Building,1,28,OFBMCC1'OFBCL1OC'ValClg,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Cooling Coil Valve,SV-BM-OFB-01:CL1OC:VALCLG
+2099331,Optical Fabrication Building,1,29,OFBMCC1'OFBCL1OC'ValHtg,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Reheat Battery Valve,SV-BM-OFB-01:CL1OC:VALHTG
+2099331,Optical Fabrication Building,1,32,OFBMCC1'OFBOLS'ValClg,OFB Optical Laboratory Store (Lab 1) Cooling Coil Valve,SV-BM-OFB-01:OLS:VALCLG
+2099331,Optical Fabrication Building,1,33,OFBMCC1'OFBOLS'ValHtg,OFB Optical Laboratory Store (Lab 1) Reheat Battery Valve,SV-BM-OFB-01:OLS:VALHTG
+2099331,Optical Fabrication Building,1,34,OFBMCC1'OFBOM'ValClg,OFB Office/Meeting Room Cooling Coil Valve,SV-BM-OFB-01:OM:VALCLG
+2099331,Optical Fabrication Building,1,35,OFBMCC1'OFBOM'ValHtg,OFB Office/Meeting Room Reheat Battery Valve,SV-BM-OFB-01:OM:VALHTG
+2099331,Optical Fabrication Building,1,36,OFBMCC1'OFBMLDL'DXClg1Mod,OFB Multilayer Deposition Laboratory (Lab 4) DX Cooling No.1 Modulation,SV-BM-OFB-01:MLDL:DXCLG1MOD
+2099331,Optical Fabrication Building,1,37,OFBMCC1'OFBMLDL'DXClg2Mod,OFB Multilayer Deposition Laboratory (Lab 4) DX Cooling No.2 Modulation,SV-BM-OFB-01:MLDL:DXCLG2MOD
+2099331,Optical Fabrication Building,1,38,OFBMCC1'OFBMLDL'EHtgMod,OFB Multilayer Deposition Laboratory (Lab 4) Electric Heater Battery Modulation,SV-BM-OFB-01:MLDL:EHTGMOD
+2099331,Optical Fabrication Building,2,117,OFBMCC1'AHU'FanCtrl'EVSP,OFB AHU Extract Air Volume Setpoint,SV-BM-OFB-01:AHU:FANCTRL:EVSP
+2099331,Optical Fabrication Building,2,118,OFBMCC1'AHU'FanCtrl'SVSP,OFB AHU Supply Air Volume Setpoint,SV-BM-OFB-01:AHU:FANCTRL:SVSP
+2099331,Optical Fabrication Building,2,121,OFBMCC1'AHU'Setpoints'FrstCSp,OFB AHU Frost Coil Setpoint,SV-BM-OFB-01:AHU:SETPOINTS:FRSTCSP
+2099331,Optical Fabrication Building,2,122,OFBMCC1'AHU'Setpoints'OptSp,OFB Optimiser Setpoint,SV-BM-OFB-01:AHU:SETPOINTS:OPTSP
+2099331,Optical Fabrication Building,2,123,OFBMCC1'AHU'TempCtrl'SACSp,OFB AHU Supply Air Calculated Setpoint,SV-BM-OFB-01:AHU:TEMPCTRL:SACSP
+2099331,Optical Fabrication Building,2,124,OFBMCC1'AHU'TempCtrl'SpUcd,OFB AHU Setpoint for unoccupied operation,SV-BM-OFB-01:AHU:TEMPCTRL:SPUCD
+2099331,Optical Fabrication Building,2,125,OFBMCC1'Circ'CircSP,OFB Circulation Room Door Curtain Room Temp Setpoint,SV-BM-OFB-01:CIRC:SP
+2099331,Optical Fabrication Building,2,126,OFBMCC1'Circ'DCSp,OFB Door Curtain OAT Below ON Setpoint Adj,SV-BM-OFB-01:CIRC:DCSP
+2099331,Optical Fabrication Building,2,150,OFBMCC1'OFBCFL2'RCSBSP,OFB Crystal Fabrication (Lab 2) Return Setback Cooling Sepoint,SV-BM-OFB-01:CFL2:RCSBSP
+2099331,Optical Fabrication Building,2,151,OFBMCC1'OFBCFL2'RHSBSP,OFB Crystal Fabrication (Lab 2) Return Setback Heating Sepoint,SV-BM-OFB-01:CFL2:RHSBSP
+2099331,Optical Fabrication Building,2,152,OFBMCC1'OFBCFL2'RSP,OFB Crystal Fabrication (Lab 2) Return Sepoint,SV-BM-OFB-01:CFL2:RSP
+2099331,Optical Fabrication Building,2,153,OFBMCC1'OFBCFL2'RSPA,OFB Crystal Fabrication (Lab 2) Return Deadband,SV-BM-OFB-01:CFL2:RSPA
+2099331,Optical Fabrication Building,2,154,OFBMCC1'OFBCFL2'SAHL,OFB Crystal Fabrication (Lab 2) Supply Air High Limit,SV-BM-OFB-01:CFL2:SAHL
+2099331,Optical Fabrication Building,2,155,OFBMCC1'OFBCFL2'SALL,OFB Crystal Fabrication (Lab 2) Supply Air Low Limit,SV-BM-OFB-01:CFL2:SALL
+2099331,Optical Fabrication Building,2,167,OFBMCC1'OFBCL'RCSBSP,OFB Characterisation Laboratory (Lab 5) Return Setback Cooling Sepoint,SV-BM-OFB-01:CL:RCSBSP
+2099331,Optical Fabrication Building,2,168,OFBMCC1'OFBCL'RHSBSP,OFB Characterisation Laboratory (Lab 5) Return Setback Heating Sepoint,SV-BM-OFB-01:CL:RHSBSP
+2099331,Optical Fabrication Building,2,169,OFBMCC1'OFBCL'RSP,OFB Characterisation Laboratory (Lab 5) Return Sepoint,SV-BM-OFB-01:CL:RSP
+2099331,Optical Fabrication Building,2,170,OFBMCC1'OFBCL'RSPA,OFB Characterisation Laboratory (Lab 5) Return Deadband,SV-BM-OFB-01:CL:RSPA
+2099331,Optical Fabrication Building,2,171,OFBMCC1'OFBCL'SAHL,OFB Characterisation Laboratory (Lab 5) Supply Air Temp High Limit,SV-BM-OFB-01:CL:SAHL
+2099331,Optical Fabrication Building,2,172,OFBMCC1'OFBCL'SALL,OFB Characterisation Laboratory (Lab 5) Supply Air Temp Low Limit,SV-BM-OFB-01:CL:SALL
+2099331,Optical Fabrication Building,2,184,OFBMCC1'OFBCL1OC'RCSBSP,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Return Setback Cooling Sepoint,SV-BM-OFB-01:CL1OC:RCSBSP
+2099331,Optical Fabrication Building,2,185,OFBMCC1'OFBCL1OC'RHSBSP,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Return Setback Heating Sepoint,SV-BM-OFB-01:CL1OC:RHSBSP
+2099331,Optical Fabrication Building,2,186,OFBMCC1'OFBCL1OC'RSP,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Return Sepoint,SV-BM-OFB-01:CL1OC:RSP
+2099331,Optical Fabrication Building,2,187,OFBMCC1'OFBCL1OC'RSPA,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Return Deadband,SV-BM-OFB-01:CL1OC:RSPA
+2099331,Optical Fabrication Building,2,188,OFBMCC1'OFBCL1OC'SAHL,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Supply Air Temp High Limit,SV-BM-OFB-01:CL1OC:SAHL
+2099331,Optical Fabrication Building,2,189,OFBMCC1'OFBCL1OC'SALL,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Supply Air Temp Low Limit,SV-BM-OFB-01:CL1OC:SALL
+2099331,Optical Fabrication Building,2,201,OFBMCC1'OFBMLDL'RCSBSP,OFB Multilayer Deposition Laboratory (Lab 4) Return Setback Cooling Sepoint,SV-BM-OFB-01:MLDL:RCSBSP
+2099331,Optical Fabrication Building,2,202,OFBMCC1'OFBMLDL'RHSBSP,OFB Multilayer Deposition Laboratory (Lab 4) Return Setback Heating Sepoint,SV-BM-OFB-01:MLDL:RHSBSP
+2099331,Optical Fabrication Building,2,203,OFBMCC1'OFBMLDL'RSP,OFB Multilayer Deposition Laboratory (Lab 4) Return Sepoint,SV-BM-OFB-01:MLDL:RSP
+2099331,Optical Fabrication Building,2,204,OFBMCC1'OFBMLDL'RSPA,OFB Multilayer Deposition Laboratory (Lab 4) Return Deadband,SV-BM-OFB-01:MLDL:RSPA
+2099331,Optical Fabrication Building,2,205,OFBMCC1'OFBMLDL'SAHL,OFB Multilayer Deposition Laboratory (Lab 4) Supply Air Temp High Limit Adj,SV-BM-OFB-01:MLDL:SAHL
+2099331,Optical Fabrication Building,2,206,OFBMCC1'OFBMLDL'SALL,OFB Multilayer Deposition Laboratory (Lab 4) Supply Air Temp Low Limit Adj,SV-BM-OFB-01:MLDL:SALL
+2099331,Optical Fabrication Building,2,218,OFBMCC1'OFBOLS'RCSBSP,OFB Optical Laboratory Store (Lab 1) Return Setback Cooling Sepoint,SV-BM-OFB-01:OLS:RCSBSP
+2099331,Optical Fabrication Building,2,219,OFBMCC1'OFBOLS'RHSBSP,OFB Optical Laboratory Store (Lab 1) Return Setback Heating Sepoint,SV-BM-OFB-01:OLS:RHSBSP
+2099331,Optical Fabrication Building,2,220,OFBMCC1'OFBOLS'RSP,OFB Optical Laboratory Store (Lab 1) Return Sepoint,SV-BM-OFB-01:OLS:RSP
+2099331,Optical Fabrication Building,2,221,OFBMCC1'OFBOLS'RSPA,OFB Optical Laboratory Store (Lab 1) Return Deadband,SV-BM-OFB-01:OLS:RSPA
+2099331,Optical Fabrication Building,2,222,OFBMCC1'OFBOLS'SAHL,OFB Optical Laboratory Store (Lab 1) Supply Air High Limit,SV-BM-OFB-01:OLS:SAHL
+2099331,Optical Fabrication Building,2,223,OFBMCC1'OFBOLS'SALL,OFB Optical Laboratory Store (Lab 1) Supply Air Low Limit,SV-BM-OFB-01:OLS:SALL
+2099331,Optical Fabrication Building,2,235,OFBMCC1'OFBOM'RCSBSP,OFB Office/Meeting Room Return Setback Cooling Sepoint,SV-BM-OFB-01:OM:RCSBSP
+2099331,Optical Fabrication Building,2,236,OFBMCC1'OFBOM'RHSBSP,OFB Office/Meeting Room Return Setback Heating Sepoint,SV-BM-OFB-01:OM:RHSBSP
+2099331,Optical Fabrication Building,2,237,OFBMCC1'OFBOM'RSP,OFB Office/Meeting Room Return Sepoint,SV-BM-OFB-01:OM:RSP
+2099331,Optical Fabrication Building,2,238,OFBMCC1'OFBOM'RSPA,OFB Office/Meeting Room Return Deadband,SV-BM-OFB-01:OM:RSPA
+2099331,Optical Fabrication Building,2,239,OFBMCC1'OFBOM'SAHL,OFB Office/Meeting Room Supply Air High Limit,SV-BM-OFB-01:OM:SAHL
+2099331,Optical Fabrication Building,2,240,OFBMCC1'OFBOM'SALL,OFB Office/Meeting Room Supply Air Low Limit,SV-BM-OFB-01:OM:SALL
+2099331,Optical Fabrication Building,2,241,OFBMCC1'OFBCFL2'CalcRSp,OFB Crystal Fabrication (Lab 2) Return Calculated Setpoint,SV-BM-OFB-01:CFL2:CALCRSP
+2099331,Optical Fabrication Building,2,242,OFBMCC1'OFBCL'CalcRSp,OFB Characterisation Laboratory (Lab 5) Return Calculated Setpoint,SV-BM-OFB-01:CL:CALCRSP
+2099331,Optical Fabrication Building,2,243,OFBMCC1'OFBCL1OC'CalcRSp,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Return Calculated Setpoint,SV-BM-OFB-01:CL1OC:CALCRSP
+2099331,Optical Fabrication Building,2,244,OFBMCC1'OFBMLDL'CalcRSp,OFB Multilayer Deposition Laboratory (Lab 4) Return Calculated Setpoint,SV-BM-OFB-01:MLDL:CALCRSP
+2099331,Optical Fabrication Building,2,245,OFBMCC1'OFBOLS'CalcRSp,OFB Optical Laboratory Store (Lab 1) Return Calculated Setpoint,SV-BM-OFB-01:OLS:CALCRSP
+2099331,Optical Fabrication Building,2,246,OFBMCC1'OFBOM'CalcRSp,OFB Office/Meeting Room Return Calculated Setpoint,SV-BM-OFB-01:OM:CALCRSP
+2099331,Optical Fabrication Building,2,247,OFBMCC1'OFBAirDn,OFB Outside Air Density Calc,SV-BM-OFB-01:AIRDN
+2099331,Optical Fabrication Building,2,248,OFBMCC1'OFBEnth,OFB Outside Enthalpy Calc,SV-BM-OFB-01:ENTH
+2099331,Optical Fabrication Building,2,249,OFBMCC1'OFBEnthDP,OFB Outside Enthalpy Dew Point Calc,SV-BM-OFB-01:ENTHDP
+2099331,Optical Fabrication Building,2,250,OFBMCC1'OFBHuabs,OFB Outside Abs.Humidity Outside Calc.,SV-BM-OFB-01:HUABS
+2099331,Optical Fabrication Building,2,251,OFBMCC1'OFBTmpDW,OFB Outside Temp Dew Point Calc,SV-BM-OFB-01:TMPDW
+2099331,Optical Fabrication Building,2,252,OFBMCC1'OFBWetBtp,OFB Outside Wet Bulb Temp Calc,SV-BM-OFB-01:WETBTP
+2099331,Optical Fabrication Building,2,262,OFBMCC1'OFBMLDL'LAHuSabs,OFB Multilayer Deposition Laboratory (Lab 4) Supply Abs.humidity,SV-BM-OFB-01:MLDL:LAHUSABS
+2099331,Optical Fabrication Building,2,264,OFBMCC1'OFBMLDL'LAHuEabs,OFB Multilayer Deposition Laboratory (Lab 4) Extract Abs.humidity,SV-BM-OFB-01:MLDL:LAHUEABS
+2099331,Optical Fabrication Building,2,265,OFBMCC1'AHU'Setpoints'PreFstSP,OFB AHU Pre Frost Protection Setpoint,SV-BM-OFB-01:AHU:SETPOINTS:PREFSTSP
+2099331,Optical Fabrication Building,2,266,OFBMCC1'AHU'Setpoints'PreFstVP1,OFB AHU Pre Frost Protection Valve Position Setpoint,SV-BM-OFB-01:AHU:SETPOINTS:PREFSTVP1
+2099331,Optical Fabrication Building,2,267,OFBMCC1'OFBCFL2'SAClcSP,OFB Crystal Fabrication (Lab 2) Supply Air Calculated Setpoint,SV-BM-OFB-01:CFL2:SACLCSP
+2099331,Optical Fabrication Building,2,268,OFBMCC1'OFBCL'SAClcSP,OFB Characterisation Laboratory (Lab 5) Supply Air Calculated Setpoint,SV-BM-OFB-01:CL:SACLCSP
+2099331,Optical Fabrication Building,2,269,OFBMCC1'OFBCL1OC'SAClcSP,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Supply Air Calculated Setpoint,SV-BM-OFB-01:CL1OC:SACLCSP
+2099331,Optical Fabrication Building,2,270,OFBMCC1'OFBMLDL'SAClcSP,OFB Multilayer Deposition Laboratory (Lab 4) Supply Air Calculated Setpoint,SV-BM-OFB-01:MLDL:SACLCSP
+2099331,Optical Fabrication Building,2,271,OFBMCC1'OFBOLS'SAClcSP,OFB Optical Laboratory Store (Lab 1) Supply Air Calculated Setpoint,SV-BM-OFB-01:OLS:SACLCSP
+2099331,Optical Fabrication Building,2,272,OFBMCC1'OFBOM'SAClcSP,OFB Office/Meeting Room Supply Air Calculated Setpoint,SV-BM-OFB-01:OM:SACLCSP
+2099331,Optical Fabrication Building,2,350,OFBMCC1'OFBMLDL'RHSP,OFB Multilayer Deposition Laboratory (Lab 4) Room Humidity Sepoint,SV-BM-OFB-01:MLDL:RHSP
+2099331,Optical Fabrication Building,2,351,OFBMCC1'OFBMLDL'SAHHL,OFB Multilayer Deposition Laboratory (Lab 4) Supply Air Humidity High Limit Adj,SV-BM-OFB-01:MLDL:SAHHL
+2099331,Optical Fabrication Building,2,352,OFBMCC1'OFBMLDL'SAHLL,OFB Multilayer Deposition Laboratory (Lab 4) Supply Air Humidity Low Limit Adj,SV-BM-OFB-01:MLDL:SAHLL
+2099331,Optical Fabrication Building,2,353,OFBMCC1'OFBMLDL'OffDXabs,OFB Multilayer Deposition Laboratory (Lab 4) Off DX Abs.humidity,SV-BM-OFB-01:MLDL:OFFDXABS
+2099331,Optical Fabrication Building,2,354,OFBMCC1'OFBMLDL'OnDXabs,OFB Multilayer Deposition Laboratory (Lab 4) On DX Abs.humidity,SV-BM-OFB-01:MLDL:ONDXABS
+2099331,Optical Fabrication Building,2,355,OFBMCC1'AHU'Demand'RunTme,OFB AHU Plant Run On for EHB Running Time Adjust (min),SV-BM-OFB-01:AHU:DEMAND:RUNTME
+2099331,Optical Fabrication Building,2,356,OFBMCC1'AHU'Demand'TRem,OFB AHU Plant Run On for EHB Time Remaining,SV-BM-OFB-01:AHU:DEMAND:TREM
+2099331,Optical Fabrication Building,2,358,OFBMCC1'OFBMLDL'CFC1'AvalSp1,OFB Multilayer Deposition Laboratory (Lab 4) Humidity Temperature Setpoint 1,SV-BM-OFB-01:MLDL:CFC1:AVALSP1
+2099331,Optical Fabrication Building,2,360,OFBMCC1'OFBMLDL'CFC1'AvalSp3,OFB Multilayer Deposition Laboratory (Lab 4) Humidity Control Setpoint 1,SV-BM-OFB-01:MLDL:CFC1:AVALSP3
+2099331,Optical Fabrication Building,2,361,OFBMCC1'OFBMLDL'CFC1'AvalSp4,OFB Multilayer Deposition Laboratory (Lab 4) Humidity Control Setpoint 2,SV-BM-OFB-01:MLDL:CFC1:AVALSP4
+2099331,Optical Fabrication Building,2,362,OFBMCC1'OFBMLDL'CFC1'AvalSp5,OFB Multilayer Deposition Laboratory (Lab 4) Humidity Control Setpoint 3,SV-BM-OFB-01:MLDL:CFC1:AVALSP5
+2099331,Optical Fabrication Building,2,363,OFBMCC1'OFBMLDL'CFC1'AvalSp6,OFB Multilayer Deposition Laboratory (Lab 4) Humidity Control Setpoint 4,SV-BM-OFB-01:MLDL:CFC1:AVALSP6
+2099331,Optical Fabrication Building,2,364,OFBMCC1'OFBMLDL'CFC1'AvalSp7,OFB Multilayer Deposition Laboratory (Lab 4) Humidity Control Setpoint 5,SV-BM-OFB-01:MLDL:CFC1:AVALSP7
+2099331,Optical Fabrication Building,2,365,OFBMCC1'OFBMLDL'CFC1'AvalSp10,OFB Multilayer Deposition Laboratory (Lab 4) Humidity Temperature Setpoint 3,SV-BM-OFB-01:MLDL:CFC1:AVALSP10
+2099331,Optical Fabrication Building,2,366,OFBMCC1'OFBMLDL'CFC1'AvalSp11,OFB Multilayer Deposition Laboratory (Lab 4) Humidity Temperature Setpoint 5,SV-BM-OFB-01:MLDL:CFC1:AVALSP11
+2099331,Optical Fabrication Building,2,367,OFBMCC1'OFBMLDL'CFC1'AvalSp8,OFB Multilayer Deposition Laboratory (Lab 4) Humidity Temperature Setpoint 2,SV-BM-OFB-01:MLDL:CFC1:AVALSP8
+2099331,Optical Fabrication Building,2,368,OFBMCC1'OFBMLDL'CFC1'AvalSp9,OFB Multilayer Deposition Laboratory (Lab 4) Humidity Temperature Setpoint 4,SV-BM-OFB-01:MLDL:CFC1:AVALSP9
+2099331,Optical Fabrication Building,2,369,OFBMCC1'AHU'Setpoints'ClgDB,OFB AHU Cooling Deadband,SV-BM-OFB-01:AHU:SETPOINTS:CLGDB
+2099331,Optical Fabrication Building,3,55,OFBMCC1'AHU'Inputs'EFIFlt1,OFB AHU Extract Fan No.1 Fault,SV-BM-OFB-01:AHU:EFIFLT1
+2099331,Optical Fabrication Building,3,56,OFBMCC1'AHU'Inputs'EFIFlt2,OFB AHU Extract Fan No.2 Fault,SV-BM-OFB-01:AHU:EFIFLT2
+2099331,Optical Fabrication Building,3,57,OFBMCC1'AHU'Inputs'EmgSwi,OFB Plantroom Emergency stop switch,SV-BM-OFB-01:AHU:EMGSWI
+2099331,Optical Fabrication Building,3,58,OFBMCC1'AHU'Inputs'FSA,OFB AHU Firemans Switch Auto,SV-BM-OFB-01:AHU:FSA
+2099331,Optical Fabrication Building,3,59,OFBMCC1'AHU'Inputs'FSE,OFB AHU Firemans Switch Extract Only,SV-BM-OFB-01:AHU:FSE
+2099331,Optical Fabrication Building,3,60,OFBMCC1'AHU'Inputs'FSO,OFB AHU Firemans Switch Off,SV-BM-OFB-01:AHU:FSO
+2099331,Optical Fabrication Building,3,61,OFBMCC1'AHU'Inputs'FireA,OFB AHU Fire Alarm Status,SV-BM-OFB-01:AHU:FIREA
+2099331,Optical Fabrication Building,3,62,OFBMCC1'AHU'Inputs'FrstDev,OFB AHU Frost Device Status,SV-BM-OFB-01:AHU:FRSTDEV
+2099331,Optical Fabrication Building,3,63,OFBMCC1'AHU'Inputs'SFIFlt1,OFB AHU Supply Fan No.1 Fault,SV-BM-OFB-01:AHU:SFIFLT1
+2099331,Optical Fabrication Building,3,64,OFBMCC1'AHU'Inputs'SFIFlt2,OFB AHU Supply Fan No.2 Fault,SV-BM-OFB-01:AHU:SFIFLT2
+2099331,Optical Fabrication Building,3,65,OFBMCC1'EmLtg'Lamp0'BallLF,OFB EmLtg Lamp 0 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP0:BALLLF
+2099331,Optical Fabrication Building,3,66,OFBMCC1'EmLtg'Lamp1'BallLF,OFB EmLtg Lamp 1 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP1:BALLLF
+2099331,Optical Fabrication Building,3,67,OFBMCC1'EmLtg'Lamp10'BallLF,OFB EmLtg Lamp 10 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP10:BALLLF
+2099331,Optical Fabrication Building,3,68,OFBMCC1'EmLtg'Lamp11'BallLF,OFB EmLtg Lamp 11 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP11:BALLLF
+2099331,Optical Fabrication Building,3,69,OFBMCC1'EmLtg'Lamp12'BallLF,OFB EmLtg Lamp 12 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP12:BALLLF
+2099331,Optical Fabrication Building,3,70,OFBMCC1'EmLtg'Lamp13'BallLF,OFB EmLtg Lamp 13 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP13:BALLLF
+2099331,Optical Fabrication Building,3,71,OFBMCC1'EmLtg'Lamp14'BallLF,OFB EmLtg Lamp 14 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP14:BALLLF
+2099331,Optical Fabrication Building,3,72,OFBMCC1'EmLtg'Lamp15'BallLF,OFB EmLtg Lamp 15 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP15:BALLLF
+2099331,Optical Fabrication Building,3,73,OFBMCC1'EmLtg'Lamp16'BallLF,OFB EmLtg Lamp 16 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP16:BALLLF
+2099331,Optical Fabrication Building,3,74,OFBMCC1'EmLtg'Lamp17'BallLF,OFB EmLtg Lamp 17 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP17:BALLLF
+2099331,Optical Fabrication Building,3,75,OFBMCC1'EmLtg'Lamp18'BallLF,OFB EmLtg Lamp 18 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP18:BALLLF
+2099331,Optical Fabrication Building,3,76,OFBMCC1'EmLtg'Lamp19'BallLF,OFB EmLtg Lamp 19 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP19:BALLLF
+2099331,Optical Fabrication Building,3,77,OFBMCC1'EmLtg'Lamp2'BallLF,OFB EmLtg Lamp 2 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP2:BALLLF
+2099331,Optical Fabrication Building,3,78,OFBMCC1'EmLtg'Lamp20'BallLF,OFB EmLtg Lamp 20 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP20:BALLLF
+2099331,Optical Fabrication Building,3,79,OFBMCC1'EmLtg'Lamp21'BallLF,OFB EmLtg Lamp 21 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP21:BALLLF
+2099331,Optical Fabrication Building,3,80,OFBMCC1'EmLtg'Lamp22'BallLF,OFB EmLtg Lamp 22 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP22:BALLLF
+2099331,Optical Fabrication Building,3,81,OFBMCC1'EmLtg'Lamp23'BallLF,OFB EmLtg Lamp 23 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP23:BALLLF
+2099331,Optical Fabrication Building,3,82,OFBMCC1'EmLtg'Lamp3'BallLF,OFB EmLtg Lamp 3 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP3:BALLLF
+2099331,Optical Fabrication Building,3,83,OFBMCC1'EmLtg'Lamp4'BallLF,OFB EmLtg Lamp 4 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP4:BALLLF
+2099331,Optical Fabrication Building,3,84,OFBMCC1'EmLtg'Lamp5'BallLF,OFB EmLtg Lamp 5 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP5:BALLLF
+2099331,Optical Fabrication Building,3,85,OFBMCC1'EmLtg'Lamp6'BallLF,OFB EmLtg Lamp 6 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP6:BALLLF
+2099331,Optical Fabrication Building,3,86,OFBMCC1'EmLtg'Lamp7'BallLF,OFB EmLtg Lamp 7 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP7:BALLLF
+2099331,Optical Fabrication Building,3,87,OFBMCC1'EmLtg'Lamp8'BallLF,OFB EmLtg Lamp 8 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP8:BALLLF
+2099331,Optical Fabrication Building,3,88,OFBMCC1'EmLtg'Lamp9'BallLF,OFB EmLtg Lamp 9 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP9:BALLLF
+2099331,Optical Fabrication Building,3,89,OFBMCC1'Inputs'CHWTHF,OFB CHW Trace Heating Panel 2 Operational,SV-BM-OFB-01:CHWTHF
+2099331,Optical Fabrication Building,3,90,OFBMCC1'Inputs'LPHWTHF,OFB LPHW Trace Heating Panel 1 Operational,SV-BM-OFB-01:LPHWTHF
+2099331,Optical Fabrication Building,3,92,OFBMCC1'Inputs'SSF,OFB MCC Surge Suppression,SV-BM-OFB-01:SSF
+2099331,Optical Fabrication Building,3,94,OFBMCC1'OFBCL'PIR,OFB Characterisation Laboratory (Lab 5) PIR,SV-BM-OFB-01:CL:PIR
+2099331,Optical Fabrication Building,3,95,OFBMCC1'OFBCL1OC'FCF,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) Fume Cupboard Flow Failure,SV-BM-OFB-01:CL1OC:FCF
+2099331,Optical Fabrication Building,3,96,OFBMCC1'OFBCL1OC'PIR,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) PIR,SV-BM-OFB-01:CL1OC:PIR
+2099331,Optical Fabrication Building,3,97,OFBMCC1'OFBMLDL'DHF,OFB Multilayer Deposition Laboratory (Lab 4) De-Humidifier Fault,SV-BM-OFB-01:MLDL:DHF
+2099331,Optical Fabrication Building,3,98,OFBMCC1'OFBMLDL'PIR,OFB Multilayer Deposition Laboratory (Lab 4) PIR,SV-BM-OFB-01:MLDL:PIR
+2099331,Optical Fabrication Building,3,99,OFBMCC1'OFBOLS'PIR,OFB Optical Laboratory Store (Lab 1) PIR,SV-BM-OFB-01:OLS:PIR
+2099331,Optical Fabrication Building,3,100,OFBMCC1'OFBOM'PIR,OFB Office/Meeting Room PIR,SV-BM-OFB-01:OM:PIR
+2099331,Optical Fabrication Building,3,101,OFBMCC1'ServRoom'ACF,OFB Services Room A/C Fault,SV-BM-OFB-01:SERVROOM:ACF
+2099331,Optical Fabrication Building,3,102,OFBMCC1'Inputs'BCWSTHF,OFB BCWS Trace Heating Panel 5 Operational,SV-BM-OFB-01:BCWSTHF
+2099331,Optical Fabrication Building,3,103,OFBMCC1'Inputs'CHWTHF1,OFB CHW Trace Heating Panel 4 Operational,SV-BM-OFB-01:CHWTHF1
+2099331,Optical Fabrication Building,3,104,OFBMCC1'Inputs'LPHWTHF1,OFB LPHW Trace Heating Panel 3 Operational,SV-BM-OFB-01:LPHWTHF1
+2099331,Optical Fabrication Building,3,105,OFBMCC1'Inputs'PCRTHF,OFB PCR CW Trace Heating Panel 6 Operational,SV-BM-OFB-01:PCRTHF
+2099331,Optical Fabrication Building,3,106,OFBMCC1'Circ'DCFlt,OFB Circulation Room Door Curtain Fault,SV-BM-OFB-01:CIRC:DCFLT
+2099331,Optical Fabrication Building,3,107,OFBMCC1'EmLtg'Lamp24'BallLF,OFB EmLtg Lamp 24 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP24:BALLLF
+2099331,Optical Fabrication Building,3,108,OFBMCC1'EmLtg'Lamp25'BallLF,OFB EmLtg Lamp 25 Ballast Lamp Failure,SV-BM-OFB-01:EMLTG:LAMP25:BALLLF
+2099331,Optical Fabrication Building,3,109,OFBMCC1'AHU'Inputs'EFAuto,OFB AHU Extract Fan HOA Switch Auto Position,SV-BM-OFB-01:AHU:EFAUTO
+2099331,Optical Fabrication Building,3,110,OFBMCC1'AHU'Inputs'SFAuto,OFB AHU Supply Fan HOA Switch Auto Position,SV-BM-OFB-01:AHU:SFAUTO
+2099331,Optical Fabrication Building,3,111,OFBMCC1'OFBMLDL'DXClg1Flt,OFB Multilayer Deposition Laboratory (Lab 4) DX Cooling No.1 Fault,SV-BM-OFB-01:MLDL:DXCLG1FLT
+2099331,Optical Fabrication Building,3,112,OFBMCC1'OFBMLDL'DXClg2Flt,OFB Multilayer Deposition Laboratory (Lab 4) DX Cooling No.2 Fault,SV-BM-OFB-01:MLDL:DXCLG2FLT
+2099331,Optical Fabrication Building,3,113,OFBMCC1'OFBMLDL'EHtgBFlt,OFB Multilayer Deposition Laboratory (Lab 4) Electric Heater Battery Fault,SV-BM-OFB-01:MLDL:EHTGBFLT
+2099331,Optical Fabrication Building,3,114,OFBMCC1'OFBMLDL'HBHL,OFB Multilayer Deposition Laboratory (Lab 4) Heater Battery High Limit,SV-BM-OFB-01:MLDL:HBHL
+2099331,Optical Fabrication Building,3,115,OFBMCC1'OFBMLDL'SFDPS,OFB Multilayer Deposition Laboratory (Lab 4) Supply Flow DPS,SV-BM-OFB-01:MLDL:SFDPS
+2099331,Optical Fabrication Building,4,73,OFBMCC1'AHU'Outputs'EADS,OFB AHU Exhaust Air Damper Signal,SV-BM-OFB-01:AHU:EADS
+2099331,Optical Fabrication Building,4,74,OFBMCC1'AHU'Outputs'EFE,OFB AHU Extract Fans 1 & 2 Enable,SV-BM-OFB-01:AHU:EFE
+2099331,Optical Fabrication Building,4,75,OFBMCC1'AHU'Outputs'IADS,OFB AHU Inlet Air Damper Signal,SV-BM-OFB-01:AHU:IADS
+2099331,Optical Fabrication Building,4,76,OFBMCC1'AHU'Outputs'SFE,OFB AHU Supply Fans 1 & 2 Enable,SV-BM-OFB-01:AHU:SFE
+2099331,Optical Fabrication Building,4,77,OFBMCC1'Circ'DCE,OFB Circulation Room Door Curtain Enable,SV-BM-OFB-01:CIRC:DCE
+2099331,Optical Fabrication Building,4,78,OFBMCC1'EmLtg'Lamp0'InitDur,OFB EmLtg Lamp 0 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP0:INITDUR
+2099331,Optical Fabrication Building,4,79,OFBMCC1'EmLtg'Lamp0'InitFunc,OFB EmLtg Lamp 0 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP0:INITFUNC
+2099331,Optical Fabrication Building,4,80,OFBMCC1'EmLtg'Lamp0'StopTest,OFB EmLtg Lamp 0 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP0:STOPTEST
+2099331,Optical Fabrication Building,4,81,OFBMCC1'EmLtg'Lamp1'InitDur,OFB EmLtg Lamp 1 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP1:INITDUR
+2099331,Optical Fabrication Building,4,82,OFBMCC1'EmLtg'Lamp1'InitFunc,OFB EmLtg Lamp 1 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP1:INITFUNC
+2099331,Optical Fabrication Building,4,83,OFBMCC1'EmLtg'Lamp1'StopTest,OFB EmLtg Lamp 1 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP1:STOPTEST
+2099331,Optical Fabrication Building,4,84,OFBMCC1'EmLtg'Lamp10'InitDur,OFB EmLtg Lamp 10 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP10:INITDUR
+2099331,Optical Fabrication Building,4,85,OFBMCC1'EmLtg'Lamp10'InitFunc,OFB EmLtg Lamp 10 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP10:INITFUNC
+2099331,Optical Fabrication Building,4,86,OFBMCC1'EmLtg'Lamp10'StopTest,OFB EmLtg Lamp 10 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP10:STOPTEST
+2099331,Optical Fabrication Building,4,87,OFBMCC1'EmLtg'Lamp11'InitDur,OFB EmLtg Lamp 11 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP11:INITDUR
+2099331,Optical Fabrication Building,4,88,OFBMCC1'EmLtg'Lamp11'InitFunc,OFB EmLtg Lamp 11 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP11:INITFUNC
+2099331,Optical Fabrication Building,4,89,OFBMCC1'EmLtg'Lamp11'StopTest,OFB EmLtg Lamp 11 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP11:STOPTEST
+2099331,Optical Fabrication Building,4,90,OFBMCC1'EmLtg'Lamp12'InitDur,OFB EmLtg Lamp 12 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP12:INITDUR
+2099331,Optical Fabrication Building,4,91,OFBMCC1'EmLtg'Lamp12'InitFunc,OFB EmLtg Lamp 12 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP12:INITFUNC
+2099331,Optical Fabrication Building,4,92,OFBMCC1'EmLtg'Lamp12'StopTest,OFB EmLtg Lamp 12 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP12:STOPTEST
+2099331,Optical Fabrication Building,4,93,OFBMCC1'EmLtg'Lamp13'InitDur,OFB EmLtg Lamp 13 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP13:INITDUR
+2099331,Optical Fabrication Building,4,94,OFBMCC1'EmLtg'Lamp13'InitFunc,OFB EmLtg Lamp 13 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP13:INITFUNC
+2099331,Optical Fabrication Building,4,95,OFBMCC1'EmLtg'Lamp13'StopTest,OFB EmLtg Lamp 13 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP13:STOPTEST
+2099331,Optical Fabrication Building,4,96,OFBMCC1'EmLtg'Lamp14'InitDur,OFB EmLtg Lamp 14 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP14:INITDUR
+2099331,Optical Fabrication Building,4,97,OFBMCC1'EmLtg'Lamp14'InitFunc,OFB EmLtg Lamp 14 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP14:INITFUNC
+2099331,Optical Fabrication Building,4,98,OFBMCC1'EmLtg'Lamp14'StopTest,OFB EmLtg Lamp 14 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP14:STOPTEST
+2099331,Optical Fabrication Building,4,99,OFBMCC1'EmLtg'Lamp15'InitDur,OFB EmLtg Lamp 15 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP15:INITDUR
+2099331,Optical Fabrication Building,4,100,OFBMCC1'EmLtg'Lamp15'InitFunc,OFB EmLtg Lamp 15 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP15:INITFUNC
+2099331,Optical Fabrication Building,4,101,OFBMCC1'EmLtg'Lamp15'StopTest,OFB EmLtg Lamp 15 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP15:STOPTEST
+2099331,Optical Fabrication Building,4,102,OFBMCC1'EmLtg'Lamp16'InitDur,OFB EmLtg Lamp 16 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP16:INITDUR
+2099331,Optical Fabrication Building,4,103,OFBMCC1'EmLtg'Lamp16'InitFunc,OFB EmLtg Lamp 16 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP16:INITFUNC
+2099331,Optical Fabrication Building,4,104,OFBMCC1'EmLtg'Lamp16'StopTest,OFB EmLtg Lamp 16 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP16:STOPTEST
+2099331,Optical Fabrication Building,4,105,OFBMCC1'EmLtg'Lamp17'InitDur,OFB EmLtg Lamp 17 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP17:INITDUR
+2099331,Optical Fabrication Building,4,106,OFBMCC1'EmLtg'Lamp17'InitFunc,OFB EmLtg Lamp 17 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP17:INITFUNC
+2099331,Optical Fabrication Building,4,107,OFBMCC1'EmLtg'Lamp17'StopTest,OFB EmLtg Lamp 17 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP17:STOPTEST
+2099331,Optical Fabrication Building,4,108,OFBMCC1'EmLtg'Lamp18'InitDur,OFB EmLtg Lamp 18 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP18:INITDUR
+2099331,Optical Fabrication Building,4,109,OFBMCC1'EmLtg'Lamp18'InitFunc,OFB EmLtg Lamp 18 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP18:INITFUNC
+2099331,Optical Fabrication Building,4,110,OFBMCC1'EmLtg'Lamp18'StopTest,OFB EmLtg Lamp 18 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP18:STOPTEST
+2099331,Optical Fabrication Building,4,111,OFBMCC1'EmLtg'Lamp19'InitDur,OFB EmLtg Lamp 19 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP19:INITDUR
+2099331,Optical Fabrication Building,4,112,OFBMCC1'EmLtg'Lamp19'InitFunc,OFB EmLtg Lamp 19 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP19:INITFUNC
+2099331,Optical Fabrication Building,4,113,OFBMCC1'EmLtg'Lamp19'StopTest,OFB EmLtg Lamp 19 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP19:STOPTEST
+2099331,Optical Fabrication Building,4,114,OFBMCC1'EmLtg'Lamp2'InitDur,OFB EmLtg Lamp 2 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP2:INITDUR
+2099331,Optical Fabrication Building,4,115,OFBMCC1'EmLtg'Lamp2'InitFunc,OFB EmLtg Lamp 2 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP2:INITFUNC
+2099331,Optical Fabrication Building,4,116,OFBMCC1'EmLtg'Lamp2'StopTest,OFB EmLtg Lamp 2 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP2:STOPTEST
+2099331,Optical Fabrication Building,4,117,OFBMCC1'EmLtg'Lamp20'InitDur,OFB EmLtg Lamp 20 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP20:INITDUR
+2099331,Optical Fabrication Building,4,118,OFBMCC1'EmLtg'Lamp20'InitFunc,OFB EmLtg Lamp 20 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP20:INITFUNC
+2099331,Optical Fabrication Building,4,119,OFBMCC1'EmLtg'Lamp20'StopTest,OFB EmLtg Lamp 20 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP20:STOPTEST
+2099331,Optical Fabrication Building,4,120,OFBMCC1'EmLtg'Lamp21'InitDur,OFB EmLtg Lamp 21 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP21:INITDUR
+2099331,Optical Fabrication Building,4,121,OFBMCC1'EmLtg'Lamp21'InitFunc,OFB EmLtg Lamp 21 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP21:INITFUNC
+2099331,Optical Fabrication Building,4,122,OFBMCC1'EmLtg'Lamp21'StopTest,OFB EmLtg Lamp 21 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP21:STOPTEST
+2099331,Optical Fabrication Building,4,123,OFBMCC1'EmLtg'Lamp22'InitDur,OFB EmLtg Lamp 22 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP22:INITDUR
+2099331,Optical Fabrication Building,4,124,OFBMCC1'EmLtg'Lamp22'InitFunc,OFB EmLtg Lamp 22 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP22:INITFUNC
+2099331,Optical Fabrication Building,4,125,OFBMCC1'EmLtg'Lamp22'StopTest,OFB EmLtg Lamp 22 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP22:STOPTEST
+2099331,Optical Fabrication Building,4,126,OFBMCC1'EmLtg'Lamp23'InitDur,OFB EmLtg Lamp 23 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP23:INITDUR
+2099331,Optical Fabrication Building,4,127,OFBMCC1'EmLtg'Lamp23'InitFunc,OFB EmLtg Lamp 23 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP23:INITFUNC
+2099331,Optical Fabrication Building,4,128,OFBMCC1'EmLtg'Lamp23'StopTest,OFB EmLtg Lamp 23 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP23:STOPTEST
+2099331,Optical Fabrication Building,4,129,OFBMCC1'EmLtg'Lamp3'InitDur,OFB EmLtg Lamp 3 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP3:INITDUR
+2099331,Optical Fabrication Building,4,130,OFBMCC1'EmLtg'Lamp3'InitFunc,OFB EmLtg Lamp 3 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP3:INITFUNC
+2099331,Optical Fabrication Building,4,131,OFBMCC1'EmLtg'Lamp3'StopTest,OFB EmLtg Lamp 3 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP3:STOPTEST
+2099331,Optical Fabrication Building,4,132,OFBMCC1'EmLtg'Lamp4'InitDur,OFB EmLtg Lamp 4 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP4:INITDUR
+2099331,Optical Fabrication Building,4,133,OFBMCC1'EmLtg'Lamp4'InitFunc,OFB EmLtg Lamp 4 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP4:INITFUNC
+2099331,Optical Fabrication Building,4,134,OFBMCC1'EmLtg'Lamp4'StopTest,OFB EmLtg Lamp 4 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP4:STOPTEST
+2099331,Optical Fabrication Building,4,135,OFBMCC1'EmLtg'Lamp5'InitDur,OFB EmLtg Lamp 5 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP5:INITDUR
+2099331,Optical Fabrication Building,4,136,OFBMCC1'EmLtg'Lamp5'InitFunc,OFB EmLtg Lamp 5 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP5:INITFUNC
+2099331,Optical Fabrication Building,4,137,OFBMCC1'EmLtg'Lamp5'StopTest,OFB EmLtg Lamp 5 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP5:STOPTEST
+2099331,Optical Fabrication Building,4,138,OFBMCC1'EmLtg'Lamp6'InitDur,OFB EmLtg Lamp 6 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP6:INITDUR
+2099331,Optical Fabrication Building,4,139,OFBMCC1'EmLtg'Lamp6'InitFunc,OFB EmLtg Lamp 6 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP6:INITFUNC
+2099331,Optical Fabrication Building,4,140,OFBMCC1'EmLtg'Lamp6'StopTest,OFB EmLtg Lamp 6 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP6:STOPTEST
+2099331,Optical Fabrication Building,4,141,OFBMCC1'EmLtg'Lamp7'InitDur,OFB EmLtg Lamp 7 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP7:INITDUR
+2099331,Optical Fabrication Building,4,142,OFBMCC1'EmLtg'Lamp7'InitFunc,OFB EmLtg Lamp 7 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP7:INITFUNC
+2099331,Optical Fabrication Building,4,143,OFBMCC1'EmLtg'Lamp7'StopTest,OFB EmLtg Lamp 7 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP7:STOPTEST
+2099331,Optical Fabrication Building,4,144,OFBMCC1'EmLtg'Lamp8'InitDur,OFB EmLtg Lamp 8 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP8:INITDUR
+2099331,Optical Fabrication Building,4,145,OFBMCC1'EmLtg'Lamp8'InitFunc,OFB EmLtg Lamp 8 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP8:INITFUNC
+2099331,Optical Fabrication Building,4,146,OFBMCC1'EmLtg'Lamp8'StopTest,OFB EmLtg Lamp 8 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP8:STOPTEST
+2099331,Optical Fabrication Building,4,147,OFBMCC1'EmLtg'Lamp9'InitDur,OFB EmLtg Lamp 9 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP9:INITDUR
+2099331,Optical Fabrication Building,4,148,OFBMCC1'EmLtg'Lamp9'InitFunc,OFB EmLtg Lamp 9 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP9:INITFUNC
+2099331,Optical Fabrication Building,4,149,OFBMCC1'EmLtg'Lamp9'StopTest,OFB EmLtg Lamp 9 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP9:STOPTEST
+2099331,Optical Fabrication Building,4,151,OFBMCC1'EmLtg'Lamp24'InitDur,OFB EmLtg Lamp 24 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP24:INITDUR
+2099331,Optical Fabrication Building,4,152,OFBMCC1'EmLtg'Lamp24'InitFunc,OFB EmLtg Lamp 24 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP24:INITFUNC
+2099331,Optical Fabrication Building,4,153,OFBMCC1'EmLtg'Lamp24'StopTest,OFB EmLtg Lamp 24 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP24:STOPTEST
+2099331,Optical Fabrication Building,4,154,OFBMCC1'EmLtg'Lamp25'InitDur,OFB EmLtg Lamp 25 Duration Test Start,SV-BM-OFB-01:EMLTG:LAMP25:INITDUR
+2099331,Optical Fabrication Building,4,155,OFBMCC1'EmLtg'Lamp25'InitFunc,OFB EmLtg Lamp 25 Function Test Start,SV-BM-OFB-01:EMLTG:LAMP25:INITFUNC
+2099331,Optical Fabrication Building,4,156,OFBMCC1'EmLtg'Lamp25'StopTest,OFB EmLtg Lamp 25 Stop Duration Test,SV-BM-OFB-01:EMLTG:LAMP25:STOPTEST
+2099331,Optical Fabrication Building,4,157,OFBMCC1'OFBMLDL'DXClg1E,OFB Multilayer Deposition Laboratory (Lab 4) DX Cooling No.1 Enable,SV-BM-OFB-01:MLDL:DXCLG1E
+2099331,Optical Fabrication Building,4,158,OFBMCC1'OFBMLDL'DXClg2E,OFB Multilayer Deposition Laboratory (Lab 4) DX Cooling No.2 Enable,SV-BM-OFB-01:MLDL:DXCLG2E
+2099331,Optical Fabrication Building,4,159,OFBMCC1'OFBMLDL'EHtgBE,OFB Multilayer Deposition Laboratory (Lab 4) Electric Heater Battery Enable,SV-BM-OFB-01:MLDL:EHTGBE
+2099331,Optical Fabrication Building,5,49,OFBMCC1'AHU'Demand'MainMod,OFB Maintenance Mode,SV-BM-OFB-01:AHU:DEMAND:MAINMOD
+2099331,Optical Fabrication Building,5,53,OFBMCC1'AHU'Demand'ValveOR,OFB Valve Override Routine,SV-BM-OFB-01:AHU:DEMAND:VALVEOR
+2099331,Optical Fabrication Building,5,62,OFBMCC1'CTLWDG,OFB Main Plant Controller Watchdog,SV-BM-OFB-01:CTLWDG
+2099331,Optical Fabrication Building,5,76,OFBMCC1'HD,OFB LPHW Heat Demand,SV-BM-OFB-01:HD
+2099331,Optical Fabrication Building,5,84,OFBMCC1'OFBCL'PIRD,OFB Characterisation Laboratory (Lab 5) PIR Delayed,SV-BM-OFB-01:CL:PIRD
+2099331,Optical Fabrication Building,5,88,OFBMCC1'OFBCL1OC'PIRD,OFB Crystal Lab 1 + Optics Cleaning (Lab 3) PIR Delayed,SV-BM-OFB-01:CL1OC:PIRD
+2099331,Optical Fabrication Building,5,92,OFBMCC1'OFBMLDL'PIRD,OFB Multilayer Deposition Laboratory (Lab 4) PIR Delayed,SV-BM-OFB-01:MLDL:PIRD
+2099331,Optical Fabrication Building,5,96,OFBMCC1'OFBOLS'PIRD,OFB Optical Laboratory Store (Lab 1) PIR Delayed,SV-BM-OFB-01:OLS:PIRD
+2099331,Optical Fabrication Building,5,100,OFBMCC1'OFBOM'PIRD,OFB Office/Meeting Room PIR Delayed,SV-BM-OFB-01:OM:PIRD
+2099331,Optical Fabrication Building,5,105,OFBMCC1'AHU'Outputs'EADSMA,OFB AHU Exhaust Air Damper Signal Mismatch Alarm,SV-BM-OFB-01:AHU:EADSMA
+2099331,Optical Fabrication Building,5,106,OFBMCC1'AHU'Outputs'IADSMA,OFB AHU Inlet Air Damper Signal Mismatch Alarm,SV-BM-OFB-01:AHU:IADSMA
+2099331,Optical Fabrication Building,5,107,OFBMCC1'AHU'Demand'OsscH'FabricP,OFB Fabric Protection Status,SV-BM-OFB-01:AHU:DEMAND:OSSCH:FABRICP
+2099331,Optical Fabrication Building,5,123,OFBMCC1'AHU'TempCtrl'PreFstAct,OFB AHU Pre Frost Protection Active,SV-BM-OFB-01:AHU:TEMPCTRL:PREFSTACT
+2099331,Optical Fabrication Building,5,145,OFBMCC1'OFBMLDL'Push,OFB Multilayer Deposition Laboratory (Lab 4) DX Manual Changeover,SV-BM-OFB-01:MLDL:PUSH
+2099331,Optical Fabrication Building,5,148,OFBMCC1'OFBMLDL'DeHumReq,OFB Multilayer Deposition Laboratory (Lab 4) De-Humidification Required,SV-BM-OFB-01:MLDL:DEHUMREQ
+2099331,Optical Fabrication Building,5,156,OFBMCC1'AHU'Demand'PlantRnOn,OFB AHU Plant Run On for EHB Delay Active,SV-BM-OFB-01:AHU:DEMAND:PLANTRNON
+2099331,Optical Fabrication Building,5,157,OFBMCC1'OFBMLDL'CFC1'1,OFB Multilayer Deposition Laboratory (Lab 4) Dehumidification Mode,SV-BM-OFB-01:MLDL:CFC1:1
+2099331,Optical Fabrication Building,5,158,OFBMCC1'OFBMLDL'CFC1'2,OFB Multilayer Deposition Laboratory (Lab 4) Heating Mode,SV-BM-OFB-01:MLDL:CFC1:2
+2099331,Optical Fabrication Building,5,160,OFBMCC1'OFBMLDL'15,OFB Multilayer Deposition Laboratory (Lab 4) Room Cooling Mode,SV-BM-OFB-01:MLDL:15
+2099331,Optical Fabrication Building,5,161,OFBMCC1'OFBMLDL'16,OFB Multilayer Deposition Laboratory (Lab 4) Room Heating Mode,SV-BM-OFB-01:MLDL:16
+2099331,Optical Fabrication Building,5,162,OFBMCC1'OFBMLDL'17,OFB Multilayer Deposition Laboratory (Lab 4) Supply Heating Mode,SV-BM-OFB-01:MLDL:17
+2099331,Optical Fabrication Building,5,163,OFBMCC1'AHU'FanCtrl'EFFld1,OFB AHU Extract Fan No.1 Failed,SV-BM-OFB-01:AHU:FANCTRL:EFFLD1
+2099331,Optical Fabrication Building,5,164,OFBMCC1'AHU'FanCtrl'EFFld2,OFB AHU Extract Fan No.2 Failed,SV-BM-OFB-01:AHU:FANCTRL:EFFLD2
+2099331,Optical Fabrication Building,5,165,OFBMCC1'AHU'FanCtrl'SFFld1,OFB AHU Supply Fan No.1 Failed,SV-BM-OFB-01:AHU:FANCTRL:SFFLD1
+2099331,Optical Fabrication Building,5,166,OFBMCC1'AHU'FanCtrl'SFFld2,OFB AHU Supply Fan No.2 Failed,SV-BM-OFB-01:AHU:FANCTRL:SFFLD2
 2100225,Roof Plantroom,0,1,RoofPltrm'AHU1'AHU1FCT,AHU 1 Frost Coil Temperature,SV-BM-DHAHU-01:FROST:COIL:TEMP
 2100225,Roof Plantroom,0,3,RoofPltrm'AHU1'AHU1SAT,AHU 1 Supply Air Temperature,SV-BM-DHAHU-01:SAT
 2100225,Roof Plantroom,0,4,RoofPltrm'AHU2'AHU2FCT,AHU 2 Frost Coil Temperature,SV-BM-DHAHU-02:FROST:COIL:TEMP
@@ -6767,14 +7127,6 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2101267,I13 Internal,0,25,I13IP1C1'ElectMon'PDU'UpsEM'L2Volts,Line 2 Voltage,SV13I-BM-IP1C-01:ELECTMON:PDU:UPSEM:L2VOLTS
 2101267,I13 Internal,0,26,I13IP1C1'ElectMon'PDU'UpsEM'L3Amps,Line 3 Current,SV13I-BM-IP1C-01:ELECTMON:PDU:UPSEM:L3AMPS
 2101267,I13 Internal,0,27,I13IP1C1'ElectMon'PDU'UpsEM'L3Volts,Line 3 Voltage,SV13I-BM-IP1C-01:ELECTMON:PDU:UPSEM:L3VOLTS
-2101268,I15 Internal,0,17,I15IP1C1'AI'I15CC1RT,I15 Control Cabin 1 Room Temp,SV15I-BM-CC-01:TEMP
-2101268,I15 Internal,0,18,I15IP1C1'AI'I15CC2RT,I15 Control Cabin 2 Room Temp,SV15I-BM-CC-02:TEMP
-2101268,I15 Internal,0,19,I15IP1C1'AI'I15CC3RT,I15 Control Cabin 3 Room Temp,SV15I-BM-CC-03:TEMP
-2101268,I15 Internal,0,20,I15IP1C1'AI'I15CC4RT,I15 Control Cabin 4 Room Temp,SV15I-BM-CC-04:TEMP
-2101268,I15 Internal,0,21,I15IP1C1'AI'I15CIART,I15 CIA Room Temp,SV15I-BM-CIA-01:TEMP
-2101268,I15 Internal,0,22,I15IP1C1'AI'I15EH1RT,I15 Experimental Hutch 1Temp,SV15I-BM-EH-01:TEMP
-2101268,I15 Internal,0,23,I15IP1C1'AI'I15OH1RT,I15 Optics Hutch 1 Room Temp,SV15I-BM-OH-01:TEMP
-2101268,I15 Internal,0,24,I15IP1C1'AI'I15OH2RT,I15 Optics Hutch 2 Room Temp,SV15I-BM-OH-02:TEMP
 2101268,I15 Internal,0,45,I15IP1C1'ElectMon'PDU1'MainsEM'KW,I15 Mains PDU 1 Instaneous Power KW,SV15I-BM-IP1C-01:ELECTMON:PDU1:MAINSEM:KW
 2101268,I15 Internal,0,46,I15IP1C1'ElectMon'PDU1'MainsEM'KWh,I15 Mains PDU 1 Cummulative Energy KWh,SV15I-BM-IP1C-01:ELECTMON:PDU1:MAINSEM:KWH
 2101268,I15 Internal,0,47,I15IP1C1'ElectMon'PDU1'MainsEM'L1Amps,I15 Mains PDU 1 Line 1 Current,SV15I-BM-IP1C-01:ELECTMON:PDU1:MAINSEM:L1AMPS
@@ -6812,12 +7164,6 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2101269,I16 Internal,0,14,I16IP1C1'AI'I16CIA1RT,I16 CIA 1 Room Temp,SV16I-BM-CIA-01:TEMP
 2101269,I16 Internal,0,15,I16IP1C1'AI'I16EH1RT,I16 Experimental Hutch 1 Temp,SV16I-BM-EH-01:TEMP
 2101269,I16 Internal,0,16,I16IP1C1'AI'I16OH1RT,I16 Optics Hutch 1 Room Temp,SV16I-BM-OH-01:TEMP
-2101270,B16 Internal,0,6,B16IP1C1'AI'B16CC1RT,B16 Control Cabin 1 Room Temp,SV16B-BM-CC-01:TEMP
-2101270,B16 Internal,0,7,B16IP1C1'AI'B16CIART,B16 CIA Room Temp,SV16B-BM-CIA-01:TEMP
-2101270,B16 Internal,0,8,B16IP1C1'AI'B16EHRT,B16 Experimental Hutch Temp,SV16B-BM-EH-01:TEMP
-2101270,B16 Internal,0,9,B16IP1C1'AI'B16OHRT,B16 Optics Hutch Room Temp,SV16B-BM-OH-01:TEMP
-2101270,B16 Internal,0,10,B16IP1C1'AI'B16ORT,B16 Optic Room Temp,SV16B-BM-OPTIC-01:TEMP
-2101270,B16 Internal,0,11,B16IP1C1'AI'B16CC2RT,B16 Control Cabin 2 Room Temp,SV16B-BM-CC-02:TEMP
 2101271,I18 Internal,0,13,I18IP1C1'AI'I18CC1RT,I18 Control Cabin 1 Room Temp,SV18I-BM-CC-01:TEMP
 2101271,I18 Internal,0,14,I18IP1C1'AI'I18CC2RT,I18 Control Cabin 2 Room Temp,SV18I-BM-CC-02:TEMP
 2101271,I18 Internal,0,15,I18IP1C1'AI'I18CIA1RT,I18 CIA 1 Room Temp,SV18I-BM-CIA-01:TEMP
@@ -9008,39 +9354,54 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2103397,Lab 45 AHU,5,63,L45P1C1'AHU'FanCtrl'EF,Lab 45 AHU Extract Fan Failed,SV-BM-LAB-45:EXT:FAN:FAIL
 2103397,Lab 45 AHU,5,64,L45P1C1'AHU'FanCtrl'SF,Lab 45 AHU Supply Fan Failed,SV-BM-LAB-45:SUP:FAN:FAIL
 2103397,Lab 45 AHU,5,71,L45P1C1'CTLWDG,Controller Watchdog,SV-BM-LAB-45:CTRL:WDG
-2103401,Lab 50 AHU,0,21,L50P1C1'AHU'Inputs'EAT,Lab 50 AHU Extract Air Temperature,SV-BM-LAB-50:EXT:AIR:TEMP
-2103401,Lab 50 AHU,0,22,L50P1C1'AHU'Inputs'OAT,Lab 50 AHU Outside Air Temperature,SV-BM-LAB-50:OUT:AIR:TEMP
-2103401,Lab 50 AHU,0,23,L50P1C1'AHU'Inputs'QAX3111'AHUOvTC,Lab 50 AHU Overide Temperature Control,SV-BM-LAB-50:OVERRIDE:TEMP:CTRL
-2103401,Lab 50 AHU,0,24,L50P1C1'AHU'Inputs'QAX3111'RAT,Lab 50 AHU Room Air Temperature,SV-BM-LAB-50:TEMP
-2103401,Lab 50 AHU,0,25,L50P1C1'AHU'Inputs'SAT,Lab 50 AHU Supply Air Temperature,SV-BM-LAB-50:SAT
-2103401,Lab 50 AHU,1,17,L50P1C1'AHU'Inputs'QAX3111'SpReset,Lab 50 AHU Setpoint Reset,SV-BM-LAB-50:SETP:RESET
-2103401,Lab 50 AHU,1,18,L50P1C1'AHU'Outputs'FBDS,Lab 50 AHU Face & Bypass Damper Signal,SV-BM-LAB-50:FB:DAMPER:SIG
-2103401,Lab 50 AHU,1,19,L50P1C1'AHU'Outputs'ValClg,Lab 50 AHU Cooling Valve,SV-BM-LAB-50:COOL:VALVE
-2103401,Lab 50 AHU,1,20,L50P1C1'AHU'Outputs'ValHtg,Lab 50 AHU Heating Valve,SV-BM-LAB-50:HEAT:VALVE
-2103401,Lab 50 AHU,2,71,L50P1C1'AHU'PlantCtrl'PltMode,Lab 50 AHU Plant Mode,SV-BM-LAB-50:PLANT:MODE
-2103401,Lab 50 AHU,2,72,L50P1C1'AHU'Setpoints'EATSp,Lab 50 AHU Extract Air Temperature Setpoint,SV-BM-LAB-50:EXT:TEMP:SETP
-2103401,Lab 50 AHU,2,73,L50P1C1'AHU'Setpoints'FrstCSp,Lab 50 AHU Frost Protection Setpoint,SV-BM-LAB-50:FROST:SETP
-2103401,Lab 50 AHU,2,74,L50P1C1'AHU'Setpoints'SALLSp,Lab 50 AHU Supply Air Low Limit Setpoint,SV-BM-LAB-50:SUP:LOW:SETP
-2103401,Lab 50 AHU,2,86,L50P1C1'AHU'TempCtrl'SACSp,Lab 50 AHU Supply Air Calculated Setpoint,SV-BM-LAB-50:SUP:CALC:SETP
-2103401,Lab 50 AHU,3,59,L50P1C1'AHU'Inputs'EADES,Lab 50 AHU Exhaust Air Damper End Switch,SV-BM-LAB-50:EXT:DAMPER:END:SW
-2103401,Lab 50 AHU,3,60,L50P1C1'AHU'Inputs'EFAF,Lab 50 AHU Extract Fan Air Flow,SV-BM-LAB-50:EXT:FAN:FLOW
-2103401,Lab 50 AHU,3,61,L50P1C1'AHU'Inputs'EFIFlt,Lab 50 AHU Extract Fan Trip,SV-BM-LAB-50:EXT:FAN:TRIP
-2103401,Lab 50 AHU,3,62,L50P1C1'AHU'Inputs'FPanE,Lab 50 AHU Panel Filter Extract,SV-BM-LAB-50:PANEL:FILTER:EXT
-2103401,Lab 50 AHU,3,63,L50P1C1'AHU'Inputs'FPanS,Lab 50 AHU Panel Filter Supply,SV-BM-LAB-50:PANEL:FILTER:SUP
-2103401,Lab 50 AHU,3,64,L50P1C1'AHU'Inputs'FireA,Lab 50 AHU Fire Alarm Status,SV-BM-LAB-50:FIRE:ALARM:STAT
-2103401,Lab 50 AHU,3,65,L50P1C1'AHU'Inputs'FrstDev,Lab 50 AHU Frost Device Status,SV-BM-LAB-50:FROST:DEVICE:STAT
-2103401,Lab 50 AHU,3,66,L50P1C1'AHU'Inputs'IADES,Lab 50 AHU Inlet Air Damper End Switch,SV-BM-LAB-50:IN:DAMPER:END:SW
-2103401,Lab 50 AHU,3,67,L50P1C1'AHU'Inputs'KlaxAlm,Zone 2 Klaxon Alarm,SV-BM-LAB-50:ZONE2:KLAXON:ALARM
-2103401,Lab 50 AHU,3,68,L50P1C1'AHU'Inputs'SFAF,Lab 50 AHU Supply Fan Air Flow,SV-BM-LAB-50:SUP:FAN:FLOW
-2103401,Lab 50 AHU,3,69,L50P1C1'AHU'Inputs'SFIFlt,Lab 50 AHU Supply Fan Trip,SV-BM-LAB-50:SUP:FAN:TRIP
-2103401,Lab 50 AHU,4,16,L50P1C1'AHU'Outputs'EADS,Lab 50 AHU Exhaust Air Damper Signal,SV-BM-LAB-50:EXT:DAMPER:SIG
-2103401,Lab 50 AHU,4,17,L50P1C1'AHU'Outputs'EFE,Lab 50 AHU Extract Fan Enable,SV-BM-LAB-50:EXT:FAN:ENABLE
-2103401,Lab 50 AHU,4,18,L50P1C1'AHU'Outputs'IADS,Lab 50 AHU Inlet Air Damper Signal,SV-BM-LAB-50:IN:DAMPER:SIG
-2103401,Lab 50 AHU,4,19,L50P1C1'AHU'Outputs'SFE,Lab 50 AHU Supply Fan Enable,SV-BM-LAB-50:SUP:FAN:ENABLE
-2103401,Lab 50 AHU,5,72,L50P1C1'AHU'Demand'MainMod,Lab 50 AHU 01 Maintenance Mode,SV-BM-LAB-50:MAINT:MODE
-2103401,Lab 50 AHU,5,79,L50P1C1'AHU'FanCtrl'EF,Lab 50 AHU Extract Fan Failed,SV-BM-LAB-50:EXT:FAN:FAIL
-2103401,Lab 50 AHU,5,80,L50P1C1'AHU'FanCtrl'SF,Lab 50 AHU Supply Fan Failed,SV-BM-LAB-50:SUP:FAN:FAIL
-2103401,Lab 50 AHU,5,87,L50P1C1'CTLWDG,Controller Watchdog,SV-BM-LAB-50:CTRL:WDG
+2103401,Lab 50 AHU,0,26,L50P1C1'AHU'Inputs'EAT,Lab 50 AHU Extract Air Temperature,SV-BM-LAB-50:EXT:AIR:TEMP
+2103401,Lab 50 AHU,0,27,L50P1C1'AHU'Inputs'OAT,Lab 50 AHU Outside Air Temperature,SV-BM-LAB-50:OUT:AIR:TEMP
+2103401,Lab 50 AHU,0,28,L50P1C1'AHU'Inputs'QAX3111'AHUOvTC,Lab 50 AHU Overide Temperature Control,SV-BM-LAB-50:OVERRIDE:TEMP:CTRL
+2103401,Lab 50 AHU,0,29,L50P1C1'AHU'Inputs'QAX3111'RAT,Lab 50 AHU Room Air Temperature,SV-BM-LAB-50:TEMP
+2103401,Lab 50 AHU,0,30,L50P1C1'AHU'Inputs'SAT,Lab 50 AHU Supply Air Temperature,SV-BM-LAB-50:SAT
+2103401,Lab 50 AHU,0,31,L50P1C1'L50ClnRm'L50CrTmp,Lab 50 Clean Room SpaceTemperature,SV-BM-LAB-50:L50CLNRM:L50CRTMP
+2103401,Lab 50 AHU,1,21,L50P1C1'AHU'Inputs'QAX3111'SpReset,Lab 50 AHU Setpoint Reset,SV-BM-LAB-50:SETP:RESET
+2103401,Lab 50 AHU,1,22,L50P1C1'AHU'Outputs'FBDS,Lab 50 AHU Face & Bypass Damper Signal,SV-BM-LAB-50:FB:DAMPER:SIG
+2103401,Lab 50 AHU,1,23,L50P1C1'AHU'Outputs'ValClg,Lab 50 AHU Cooling Valve,SV-BM-LAB-50:COOL:VALVE
+2103401,Lab 50 AHU,1,24,L50P1C1'AHU'Outputs'ValHtg,Lab 50 AHU Heating Valve,SV-BM-LAB-50:HEAT:VALVE
+2103401,Lab 50 AHU,2,93,L50P1C1'AHU'PlantCtrl'PltMode,Lab 50 AHU Plant Mode,SV-BM-LAB-50:PLANT:MODE
+2103401,Lab 50 AHU,2,94,L50P1C1'AHU'Setpoints'EATSp,Lab 50 AHU Extract Air Temperature Setpoint,SV-BM-LAB-50:EXT:TEMP:SETP
+2103401,Lab 50 AHU,2,95,L50P1C1'AHU'Setpoints'FrstCSp,Lab 50 AHU Frost Protection Setpoint,SV-BM-LAB-50:FROST:SETP
+2103401,Lab 50 AHU,2,96,L50P1C1'AHU'Setpoints'SALLSp,Lab 50 AHU Supply Air Low Limit Setpoint,SV-BM-LAB-50:SUP:LOW:SETP
+2103401,Lab 50 AHU,2,108,L50P1C1'AHU'TempCtrl'SACSp,Lab 50 AHU Supply Air Calculated Setpoint,SV-BM-LAB-50:SUP:CALC:SETP
+2103401,Lab 50 AHU,2,115,L50P1C1'L50ClnRm'L50CrOcCS,Lab 50 Clean Room Occ Cooling Setpoint,SV-BM-LAB-50:L50CLNRM:L50CROCCS
+2103401,Lab 50 AHU,2,116,L50P1C1'L50ClnRm'L50CrOcDB,Lab 50 Clean Room Occupancy Dead Band,SV-BM-LAB-50:L50CLNRM:L50CROCDB
+2103401,Lab 50 AHU,2,117,L50P1C1'L50ClnRm'L50CrOcHS,Lab 50 Clean Room Occ Heating Setpoint,SV-BM-LAB-50:L50CLNRM:L50CROCHS
+2103401,Lab 50 AHU,2,206,L50P1C1'L50ClnRm'L50CrSCS,Lab 50 Clean Room Setback Cooling Setpoint,SV-BM-LAB-50:L50CLNRM:L50CRSCS
+2103401,Lab 50 AHU,2,207,L50P1C1'L50ClnRm'L50CrSbHS,Lab 50 Clean Room Setback Heating Setpoint,SV-BM-LAB-50:L50CLNRM:L50CRSBHS
+2103401,Lab 50 AHU,2,208,L50P1C1'L50ClnRm'L50SDBSp,Lab 50 Clean Room Setback Deadband Setpoint,SV-BM-LAB-50:L50CLNRM:L50SDBSP
+2103401,Lab 50 AHU,3,71,L50P1C1'AHU'Inputs'EADES,Lab 50 AHU Exhaust Air Damper End Switch,SV-BM-LAB-50:EXT:DAMPER:END:SW
+2103401,Lab 50 AHU,3,72,L50P1C1'AHU'Inputs'EFAF,Lab 50 AHU Extract Fan Air Flow,SV-BM-LAB-50:EXT:FAN:FLOW
+2103401,Lab 50 AHU,3,73,L50P1C1'AHU'Inputs'EFIFlt,Lab 50 AHU Extract Fan Trip,SV-BM-LAB-50:EXT:FAN:TRIP
+2103401,Lab 50 AHU,3,74,L50P1C1'AHU'Inputs'FPanE,Lab 50 AHU Panel Filter Extract,SV-BM-LAB-50:PANEL:FILTER:EXT
+2103401,Lab 50 AHU,3,75,L50P1C1'AHU'Inputs'FPanS,Lab 50 AHU Panel Filter Supply,SV-BM-LAB-50:PANEL:FILTER:SUP
+2103401,Lab 50 AHU,3,76,L50P1C1'AHU'Inputs'FireA,Lab 50 AHU Fire Alarm Status,SV-BM-LAB-50:FIRE:ALARM:STAT
+2103401,Lab 50 AHU,3,77,L50P1C1'AHU'Inputs'FrstDev,Lab 50 AHU Frost Device Status,SV-BM-LAB-50:FROST:DEVICE:STAT
+2103401,Lab 50 AHU,3,78,L50P1C1'AHU'Inputs'IADES,Lab 50 AHU Inlet Air Damper End Switch,SV-BM-LAB-50:IN:DAMPER:END:SW
+2103401,Lab 50 AHU,3,79,L50P1C1'AHU'Inputs'KlaxAlm,Zone 2 Klaxon Alarm,SV-BM-LAB-50:ZONE2:KLAXON:ALARM
+2103401,Lab 50 AHU,3,80,L50P1C1'AHU'Inputs'SFAF,Lab 50 AHU Supply Fan Air Flow,SV-BM-LAB-50:SUP:FAN:FLOW
+2103401,Lab 50 AHU,3,81,L50P1C1'AHU'Inputs'SFIFlt,Lab 50 AHU Supply Fan Trip,SV-BM-LAB-50:SUP:FAN:TRIP
+2103401,Lab 50 AHU,3,82,L50P1C1'L50ClnRm'L50C1AFlw,Lab 50 Clean Room Air flow DPS,SV-BM-LAB-50:L50CLNRM:L50C1AFLW
+2103401,Lab 50 AHU,3,83,L50P1C1'L50ClnRm'L50CrFltr,Lab 50 Clean Room Filter DPS,SV-BM-LAB-50:L50CLNRM:L50CRFLTR
+2103401,Lab 50 AHU,3,84,L50P1C1'PetIncptr'PetIncpFl,Petrol Interceptor Fault Monitoring,SV-BM-LAB-50:PETINCPTR:PETINCPFL
+2103401,Lab 50 AHU,4,20,L50P1C1'AHU'Outputs'EADS,Lab 50 AHU Exhaust Air Damper Signal,SV-BM-LAB-50:EXT:DAMPER:SIG
+2103401,Lab 50 AHU,4,21,L50P1C1'AHU'Outputs'EFE,Lab 50 AHU Extract Fan Enable,SV-BM-LAB-50:EXT:FAN:ENABLE
+2103401,Lab 50 AHU,4,22,L50P1C1'AHU'Outputs'IADS,Lab 50 AHU Inlet Air Damper Signal,SV-BM-LAB-50:IN:DAMPER:SIG
+2103401,Lab 50 AHU,4,23,L50P1C1'AHU'Outputs'SFE,Lab 50 AHU Supply Fan Enable,SV-BM-LAB-50:SUP:FAN:ENABLE
+2103401,Lab 50 AHU,4,24,L50P1C1'L50ClnRm'L50CrClgL,Lab 50 Clean Room Cooling Valve Closing,SV-BM-LAB-50:L50CLNRM:L50CRCLGL
+2103401,Lab 50 AHU,4,25,L50P1C1'L50ClnRm'L50CrClgR,Lab 50 Clean Room Cooling Valve Opening,SV-BM-LAB-50:L50CLNRM:L50CRCLGR
+2103401,Lab 50 AHU,4,26,L50P1C1'L50ClnRm'L50CrFan,Lab50 Clean Room Fan Enable,SV-BM-LAB-50:L50CLNRM:L50CRFAN
+2103401,Lab 50 AHU,4,27,L50P1C1'L50ClnRm'L50CrHtgL,Lab 50 Clean Room Heating Valve Closing,SV-BM-LAB-50:L50CLNRM:L50CRHTGL
+2103401,Lab 50 AHU,4,28,L50P1C1'L50ClnRm'L50CrHtgR,Lab 50 Clean Room Heating Valve Opening,SV-BM-LAB-50:L50CLNRM:L50CRHTGR
+2103401,Lab 50 AHU,5,88,L50P1C1'AHU'Demand'MainMod,Lab 50 AHU 01 Maintenance Mode,SV-BM-LAB-50:MAINT:MODE
+2103401,Lab 50 AHU,5,95,L50P1C1'AHU'FanCtrl'EF,Lab 50 AHU Extract Fan Failed,SV-BM-LAB-50:EXT:FAN:FAIL
+2103401,Lab 50 AHU,5,96,L50P1C1'AHU'FanCtrl'SF,Lab 50 AHU Supply Fan Failed,SV-BM-LAB-50:SUP:FAN:FAIL
+2103401,Lab 50 AHU,5,103,L50P1C1'CTLWDG,Controller Watchdog,SV-BM-LAB-50:CTRL:WDG
 2103402,Lab 51 AHU,0,21,L51P1C1'AHU'Inputs'EAT,Lab 51 AHU Extract Air Temperature,SV-BM-LAB-51:EXT:AIR:TEMP
 2103402,Lab 51 AHU,0,22,L51P1C1'AHU'Inputs'OAT,Lab 51 AHU Outside Air Temperature,SV-BM-LAB-51:OUT:AIR:TEMP
 2103402,Lab 51 AHU,0,23,L51P1C1'AHU'Inputs'QAX3111'AHUOvTC,Lab 51 AHU Overide Temperature Control,SV-BM-LAB-51:OVERRIDE:TEMP:CTRL
@@ -11569,15 +11930,7 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2106493,VLAN5 BBMD and UPS BACnet Points,2,41,UPSBacnet'PVs'SwRmPV'TXOAPVkW,TXOA PV kW,SV-BM-UPS-01:PVS:SWRMPV:TXOAPVKW
 2106493,VLAN5 BBMD and UPS BACnet Points,2,42,UPSBacnet'PVs'SyncRoof'SynPVMWh,Synchrotron Roof PV Total MWh,SV-BM-UPS-01:PVS:SYNCROOF:SYNPVMWH
 2106493,VLAN5 BBMD and UPS BACnet Points,2,43,UPSBacnet'PVs'SyncRoof'SynPVkW,Synchrotron Roof PV Total kW,SV-BM-UPS-01:PVS:SYNCROOF:SYNPVKW
-2106493,VLAN5 BBMD and UPS BACnet Points,2,58,UPSBacnet'PVs'SyncRoof'Daily'CurrentP,Current Period,SV-BM-UPS-01:PVS:SYNCROOF:DAILY:CURRENTP
-2106493,VLAN5 BBMD and UPS BACnet Points,2,59,UPSBacnet'PVs'SyncRoof'Daily'LastP,Last Period,SV-BM-UPS-01:PVS:SYNCROOF:DAILY:LASTP
-2106493,VLAN5 BBMD and UPS BACnet Points,2,60,UPSBacnet'PVs'SyncRoof'Monthly'CurrentP,Current Period,SV-BM-UPS-01:PVS:SYNCROOF:MONTHLY:CURRENTP
-2106493,VLAN5 BBMD and UPS BACnet Points,2,61,UPSBacnet'PVs'SyncRoof'Monthly'LastP,Last Period,SV-BM-UPS-01:PVS:SYNCROOF:MONTHLY:LASTP
 2106493,VLAN5 BBMD and UPS BACnet Points,2,70,UPSBacnet'PVs'AmbRoof'AmbPVMWh,AMB Roof PV Total MWh,SV-BM-UPS-01:PVS:AMBROOF:AMBPVMWH
-2106493,VLAN5 BBMD and UPS BACnet Points,2,74,UPSBacnet'PVs'TotalPV'Monthly'CurrentP,Current Period,SV-BM-UPS-01:PVS:TOTALPV:MONTHLY:CURRENTP
-2106493,VLAN5 BBMD and UPS BACnet Points,2,75,UPSBacnet'PVs'TotalPV'Monthly'LastP,Last Period,SV-BM-UPS-01:PVS:TOTALPV:MONTHLY:LASTP
-2106493,VLAN5 BBMD and UPS BACnet Points,2,76,UPSBacnet'PVs'TotalPV'Daily'CurrentP,Current Period,SV-BM-UPS-01:PVS:TOTALPV:DAILY:CURRENTP
-2106493,VLAN5 BBMD and UPS BACnet Points,2,77,UPSBacnet'PVs'TotalPV'Daily'LastP,Last Period,SV-BM-UPS-01:PVS:TOTALPV:DAILY:LASTP
 2106493,VLAN5 BBMD and UPS BACnet Points,2,80,UPSBacnet'PVs'BstrRoof'BstPVMWh,Booster Roof PV Total MWh Switchroom J,SV-BM-UPS-01:PVS:BSTRROOF:BSTPVMWH
 2106493,VLAN5 BBMD and UPS BACnet Points,2,81,UPSBacnet'PVs'TotalPV'DlsPVMWh,Diamond Light Source Total Energy,SV-BM-UPS-01:PVS:TOTALPV:DLSPVMWH
 2106493,VLAN5 BBMD and UPS BACnet Points,2,82,UPSBacnet'PVs'TotalPV'DlsPVkW,Diamond Light Source Solar PV Power,SV-BM-UPS-01:PVS:TOTALPV:DLSPVKW
@@ -11599,12 +11952,16 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2106493,VLAN5 BBMD and UPS BACnet Points,2,100,UPSBacnet'PVs'TotalPV'DlsPVYmtr,Diamond PV Daily Meter Yesterday,SV-BM-UPS-01:PVS:TOTALPV:DLSPVYMTR
 2106493,VLAN5 BBMD and UPS BACnet Points,2,101,UPSBacnet'PVs'AmbRoof'AmbPVMwhM'CurrentP,Current Period,SV-BM-UPS-01:PVS:AMBROOF:AMBPVMWHM:CURRENTP
 2106493,VLAN5 BBMD and UPS BACnet Points,2,102,UPSBacnet'PVs'AmbRoof'AmbPVMwhM'LastP,Last Period,SV-BM-UPS-01:PVS:AMBROOF:AMBPVMWHM:LASTP
-2106493,VLAN5 BBMD and UPS BACnet Points,2,103,UPSBacnet'PVs'AmbRoof'AmbPVMwhW'CurrentP,Current Period,SV-BM-UPS-01:PVS:AMBROOF:AMBPVMWHW:CURRENTP
-2106493,VLAN5 BBMD and UPS BACnet Points,2,104,UPSBacnet'PVs'AmbRoof'AmbPVMwhW'LastP,Last Period,SV-BM-UPS-01:PVS:AMBROOF:AMBPVMWHW:LASTP
 2106493,VLAN5 BBMD and UPS BACnet Points,2,105,UPSBacnet'PVs'BstrRoof'BstPVMWhM'CurrentP,Current Period,SV-BM-UPS-01:PVS:BSTRROOF:BSTPVMWHM:CURRENTP
 2106493,VLAN5 BBMD and UPS BACnet Points,2,106,UPSBacnet'PVs'BstrRoof'BstPVMWhM'LastP,Last Period,SV-BM-UPS-01:PVS:BSTRROOF:BSTPVMWHM:LASTP
-2106493,VLAN5 BBMD and UPS BACnet Points,2,107,UPSBacnet'PVs'BstrRoof'BstPVMWhW'CurrentP,Current Period,SV-BM-UPS-01:PVS:BSTRROOF:BSTPVMWHW:CURRENTP
-2106493,VLAN5 BBMD and UPS BACnet Points,2,108,UPSBacnet'PVs'BstrRoof'BstPVMWhW'LastP,Last Period,SV-BM-UPS-01:PVS:BSTRROOF:BSTPVMWHW:LASTP
+2106493,VLAN5 BBMD and UPS BACnet Points,2,113,UPSBacnet'PVs'TotalPV'Daily'CurrentP,Current Period,SV-BM-UPS-01:PVS:TOTALPV:DAILY:CURRENTP
+2106493,VLAN5 BBMD and UPS BACnet Points,2,114,UPSBacnet'PVs'TotalPV'Daily'LastP,Last Period,SV-BM-UPS-01:PVS:TOTALPV:DAILY:LASTP
+2106493,VLAN5 BBMD and UPS BACnet Points,2,117,UPSBacnet'PVs'TotalPV'Monthly'CurrentP,Current Period,SV-BM-UPS-01:PVS:TOTALPV:MONTHLY:CURRENTP
+2106493,VLAN5 BBMD and UPS BACnet Points,2,118,UPSBacnet'PVs'TotalPV'Monthly'LastP,Last Period,SV-BM-UPS-01:PVS:TOTALPV:MONTHLY:LASTP
+2106493,VLAN5 BBMD and UPS BACnet Points,2,145,UPSBacnet'PVs'SyncRoof'Daily'CurrentP,Current Period,SV-BM-UPS-01:PVS:SYNCROOF:DAILY:CURRENTP
+2106493,VLAN5 BBMD and UPS BACnet Points,2,146,UPSBacnet'PVs'SyncRoof'Daily'LastP,Last Period,SV-BM-UPS-01:PVS:SYNCROOF:DAILY:LASTP
+2106493,VLAN5 BBMD and UPS BACnet Points,2,147,UPSBacnet'PVs'SyncRoof'Monthly'CurrentP,Current Period,SV-BM-UPS-01:PVS:SYNCROOF:MONTHLY:CURRENTP
+2106493,VLAN5 BBMD and UPS BACnet Points,2,148,UPSBacnet'PVs'SyncRoof'Monthly'LastP,Last Period,SV-BM-UPS-01:PVS:SYNCROOF:MONTHLY:LASTP
 2106493,VLAN5 BBMD and UPS BACnet Points,5,1,UPSBacnet'CTLWDG,Controller Watchdog,SV-BM-UPS-01:CTLWDG
 2106493,VLAN5 BBMD and UPS BACnet Points,5,2,UPSBacnet'PVs'AmbRoof'DAY.EnFnct,Enable function,SV-BM-UPS-01:PVS:AMBROOF:DAY-ENFNCT
 2106493,VLAN5 BBMD and UPS BACnet Points,5,3,UPSBacnet'PVs'AmbRoof'DAY.Out,Output,SV-BM-UPS-01:PVS:AMBROOF:DAY-OUT
@@ -11612,13 +11969,13 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2106493,VLAN5 BBMD and UPS BACnet Points,5,7,UPSBacnet'PVs'BstrRoof'DAY.Out,Output,SV-BM-UPS-01:PVS:BSTRROOF:DAY-OUT
 2106493,VLAN5 BBMD and UPS BACnet Points,5,10,UPSBacnet'PVs'SyncRoof'DAY.EnFnct,Enable function,SV-BM-UPS-01:PVS:SYNCROOF:DAY-ENFNCT
 2106493,VLAN5 BBMD and UPS BACnet Points,5,11,UPSBacnet'PVs'SyncRoof'DAY.Out,Output,SV-BM-UPS-01:PVS:SYNCROOF:DAY-OUT
-2106493,VLAN5 BBMD and UPS BACnet Points,5,14,UPSBacnet'PVs'TotalPV'DAY.EnFnct,Enable function,SV-BM-UPS-01:PVS:TOTALPV:DAY-ENFNCT
-2106493,VLAN5 BBMD and UPS BACnet Points,5,15,UPSBacnet'PVs'TotalPV'DAY.Out,Output,SV-BM-UPS-01:PVS:TOTALPV:DAY-OUT
 2106493,VLAN5 BBMD and UPS BACnet Points,5,18,UPSBacnet'PVs'AmbRoof'MONTH.EnFnct,Enable function,SV-BM-UPS-01:PVS:AMBROOF:MONTH-ENFNCT
 2106493,VLAN5 BBMD and UPS BACnet Points,5,19,UPSBacnet'PVs'AmbRoof'MONTH.Out,Output,SV-BM-UPS-01:PVS:AMBROOF:MONTH-OUT
 2106493,VLAN5 BBMD and UPS BACnet Points,5,20,UPSBacnet'PVs'BstrRoof'MONTH.EnFnct,Enable function,SV-BM-UPS-01:PVS:BSTRROOF:MONTH-ENFNCT
 2106493,VLAN5 BBMD and UPS BACnet Points,5,21,UPSBacnet'PVs'BstrRoof'MONTH.Out,Output,SV-BM-UPS-01:PVS:BSTRROOF:MONTH-OUT
 2106493,VLAN5 BBMD and UPS BACnet Points,5,22,UPSBacnet'PVs'SyncRoof'MONTH.EnFnct,Enable function,SV-BM-UPS-01:PVS:SYNCROOF:MONTH-ENFNCT
 2106493,VLAN5 BBMD and UPS BACnet Points,5,23,UPSBacnet'PVs'SyncRoof'MONTH.Out,Output,SV-BM-UPS-01:PVS:SYNCROOF:MONTH-OUT
-2106493,VLAN5 BBMD and UPS BACnet Points,5,24,UPSBacnet'PVs'TotalPV'MONTH.EnFnct,Enable function,SV-BM-UPS-01:PVS:TOTALPV:MONTH-ENFNCT
-2106493,VLAN5 BBMD and UPS BACnet Points,5,25,UPSBacnet'PVs'TotalPV'MONTH.Out,Output,SV-BM-UPS-01:PVS:TOTALPV:MONTH-OUT
+2106493,VLAN5 BBMD and UPS BACnet Points,5,26,UPSBacnet'PVs'TotalPV'DAY.EnFnct,Enable function,SV-BM-UPS-01:PVS:TOTALPV:DAY-ENFNCT
+2106493,VLAN5 BBMD and UPS BACnet Points,5,27,UPSBacnet'PVs'TotalPV'DAY.Out,Output,SV-BM-UPS-01:PVS:TOTALPV:DAY-OUT
+2106493,VLAN5 BBMD and UPS BACnet Points,5,28,UPSBacnet'PVs'TotalPV'MONTH.EnFnct,Enable function,SV-BM-UPS-01:PVS:TOTALPV:MONTH-ENFNCT
+2106493,VLAN5 BBMD and UPS BACnet Points,5,29,UPSBacnet'PVs'TotalPV'MONTH.Out,Output,SV-BM-UPS-01:PVS:TOTALPV:MONTH-OUT
