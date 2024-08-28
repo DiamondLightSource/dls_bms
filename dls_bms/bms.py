@@ -504,6 +504,7 @@ def appendToRoot(root, name, config, objectId, fieldCount):
     pvName = pvName.replace(")", "")
     pvName = pvName.rstrip(":")       # Remove the trailing colon
     pvName = pvName.replace(".", "-") # Replace any dots
+    pvName = pvName.replace("_", "")  # Remove any underscores
     pvName = pvName.upper()           # Make all upper case
     if not set(pvName) <= permittedChars:
         printError("Generated PV name, " + pvName + " contains invalid characters")
@@ -1071,8 +1072,8 @@ def readPvConversion(conversionFile):
     existing = []
     new = []
     for row in reader:
-        existing.append(row[3])
-        new.append(row[2])
+        existing.append(row[0])
+        new.append(row[1])
 
 
 def replacePvNames(file, tag):
