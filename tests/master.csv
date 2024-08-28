@@ -1,4 +1,3 @@
-Device,Device description , type , inst ,Object BACnet name ,Object description,EPICS name
 193,Chiller #1,0,2538,IO_DspTCdsOut,Dsp.TCdsOut,SV-BM-CH1-01:BAC:DSP:TEMP:COND:FLOW
 193,Chiller #1,0,3079,IO_Trb4ReqPwr,Trb4.ReqPwr,SV-BM-CH1-01:BAC:TRB:COMP4:REQ:PWR
 193,Chiller #1,0,7311,IO_Trb1SuctTmp,Trb1.SuctTmp,SV-BM-CH1-01:BAC:TRB:COMP1:SUCT:TEMP
@@ -343,104 +342,106 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 196,Chiller #4,4,65276,SrcVlvCmd,Pdc1.SrcVlvCmd,SV-BM-CH4-01:BAC:SRC:VLV:CMD
 196,Chiller #4,5,1,AutoStn,Mapped is member 'AcknowledgeAll' of object 'AutoStn',SV-BM-CH4-01:BAC:AUTO:STN
 196,Chiller #4,5,2,Diagnostic,Mapped is member 'Reset' of object 'Diagnostic',SV-BM-CH4-01:BAC:DIAG
-85101,Solar Panel Interface 01,0,18,Synchrotron'Roof'PVsQ(1)'Inv(2)'OpStateRaw,Operating State Raw,SV-BM-SRPV-01:INV2:OPSTATERAW
-85101,Solar Panel Interface 01,0,37,Synchrotron'Roof'PVsQ(1)'Inv(7)'OpStateRaw,Operating state Raw,SV-BM-SRPV-01:INV7:OPSTATERAW
-85101,Solar Panel Interface 01,0,56,Synchrotron'Roof'PVsQ(1)'Inv(8)'OpStateRaw,Operating state Raw,SV-BM-SRPV-01:INV8:OPSTATERAW
-85101,Solar Panel Interface 01,0,75,Synchrotron'Roof'PVsQ(1)'Inv(6)'OpStateRaw,Operating state Raw,SV-BM-SRPV-01:INV6:OPSTATERAW
-85101,Solar Panel Interface 01,0,99,Synchrotron'Roof'PVsQ(1)'Inv(1)'OpStateRaw,Operating State Raw,SV-BM-SRPV-01:INV1:OPSTATERAW
-85101,Solar Panel Interface 01,0,119,Synchrotron'Roof'PVsQ(1)'Inv(3)'OpStateRaw,Operating state Raw,SV-BM-SRPV-01:INV3:OPSTATERAW
-85101,Solar Panel Interface 01,0,139,Synchrotron'Roof'PVsQ(1)'Inv(5)'OpStateRaw,Operating state Raw,SV-BM-SRPV-01:INV5:OPSTATERAW
-85101,Solar Panel Interface 01,0,159,Synchrotron'Roof'PVsQ(1)'Inv(4)'OpStateRaw,Operating state Raw,SV-BM-SRPV-01:INV4:OPSTATERAW
-85101,Solar Panel Interface 01,2,149,Synchrotron'Roof'PVsQ(1)'Inv(1)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-01:INV1:L3AMPS
-85101,Solar Panel Interface 01,2,150,Synchrotron'Roof'PVsQ(1)'Inv(1)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-01:INV1:L1AMPS
-85101,Solar Panel Interface 01,2,151,Synchrotron'Roof'PVsQ(1)'Inv(1)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-01:INV1:L2AMPS
-85101,Solar Panel Interface 01,2,152,Synchrotron'Roof'PVsQ(1)'Inv(1)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV1:LINE1V
-85101,Solar Panel Interface 01,2,153,Synchrotron'Roof'PVsQ(1)'Inv(1)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV1:LINE3V
-85101,Solar Panel Interface 01,2,154,Synchrotron'Roof'PVsQ(1)'Inv(1)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV1:LINE2V
-85101,Solar Panel Interface 01,2,226,Synchrotron'Roof'PVsQ(1)'Inv(1)'TotalKWh,Total Energy (Scaled),SV-BM-SRPV-01:INV1:TOTALKWH
-85101,Solar Panel Interface 01,2,227,Synchrotron'Roof'PVsQ(1)'Inv(1)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV1:INSTPOWER
-85101,Solar Panel Interface 01,2,228,Synchrotron'Roof'PVsQ(1)'Inv(1)'VA,Apparent Power (Scaled),SV-BM-SRPV-01:INV1:VA
-85101,Solar Panel Interface 01,2,229,Synchrotron'Roof'PVsQ(1)'Inv(1)'VAR,Reactive Power (Scaled),SV-BM-SRPV-01:INV1:VAR
-85101,Solar Panel Interface 01,2,230,Synchrotron'Roof'PVsQ(1)'Inv(1)'Hz,Frequency (Scaled),SV-BM-SRPV-01:INV1:HZ
-85101,Solar Panel Interface 01,2,259,Synchrotron'Roof'PVsQ(1)'Inv(2)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-01:INV2:L3AMPS
-85101,Solar Panel Interface 01,2,260,Synchrotron'Roof'PVsQ(1)'Inv(2)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-01:INV2:L1AMPS
-85101,Solar Panel Interface 01,2,261,Synchrotron'Roof'PVsQ(1)'Inv(2)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-01:INV2:L2AMPS
-85101,Solar Panel Interface 01,2,262,Synchrotron'Roof'PVsQ(1)'Inv(2)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV2:LINE1V
-85101,Solar Panel Interface 01,2,263,Synchrotron'Roof'PVsQ(1)'Inv(2)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV2:LINE3V
-85101,Solar Panel Interface 01,2,264,Synchrotron'Roof'PVsQ(1)'Inv(2)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV2:LINE2V
-85101,Solar Panel Interface 01,2,265,Synchrotron'Roof'PVsQ(1)'Inv(2)'TotalWh,Total Energy (Scaled),SV-BM-SRPV-01:INV2:TOTALWH
-85101,Solar Panel Interface 01,2,266,Synchrotron'Roof'PVsQ(1)'Inv(2)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV2:INSTPOWER
-85101,Solar Panel Interface 01,2,267,Synchrotron'Roof'PVsQ(1)'Inv(2)'VA,Apparent Power (Scaled),SV-BM-SRPV-01:INV2:VA
-85101,Solar Panel Interface 01,2,268,Synchrotron'Roof'PVsQ(1)'Inv(2)'VAR,Reactive Power (Scaled),SV-BM-SRPV-01:INV2:VAR
-85101,Solar Panel Interface 01,2,269,Synchrotron'Roof'PVsQ(1)'Inv(2)'Hz,Frequency (Scaled),SV-BM-SRPV-01:INV2:HZ
-85101,Solar Panel Interface 01,2,270,Synchrotron'Roof'PVsQ(1)'Inv(3)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-01:INV3:L3AMPS
-85101,Solar Panel Interface 01,2,271,Synchrotron'Roof'PVsQ(1)'Inv(3)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-01:INV3:L1AMPS
-85101,Solar Panel Interface 01,2,272,Synchrotron'Roof'PVsQ(1)'Inv(3)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-01:INV3:L2AMPS
-85101,Solar Panel Interface 01,2,273,Synchrotron'Roof'PVsQ(1)'Inv(3)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV3:LINE1V
-85101,Solar Panel Interface 01,2,274,Synchrotron'Roof'PVsQ(1)'Inv(3)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV3:LINE3V
-85101,Solar Panel Interface 01,2,275,Synchrotron'Roof'PVsQ(1)'Inv(3)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV3:LINE2V
-85101,Solar Panel Interface 01,2,276,Synchrotron'Roof'PVsQ(1)'Inv(3)'TotalKWh,Total Energy (Scaled),SV-BM-SRPV-01:INV3:TOTALKWH
-85101,Solar Panel Interface 01,2,277,Synchrotron'Roof'PVsQ(1)'Inv(3)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV3:INSTPOWER
-85101,Solar Panel Interface 01,2,278,Synchrotron'Roof'PVsQ(1)'Inv(3)'VA,Apparent Power (Scaled),SV-BM-SRPV-01:INV3:VA
-85101,Solar Panel Interface 01,2,279,Synchrotron'Roof'PVsQ(1)'Inv(3)'VAR,Reactive Power (Scaled),SV-BM-SRPV-01:INV3:VAR
-85101,Solar Panel Interface 01,2,280,Synchrotron'Roof'PVsQ(1)'Inv(3)'Hz,Frequency (Scaled),SV-BM-SRPV-01:INV3:HZ
-85101,Solar Panel Interface 01,2,281,Synchrotron'Roof'PVsQ(1)'Inv(4)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-01:INV4:L3AMPS
-85101,Solar Panel Interface 01,2,282,Synchrotron'Roof'PVsQ(1)'Inv(4)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-01:INV4:L1AMPS
-85101,Solar Panel Interface 01,2,283,Synchrotron'Roof'PVsQ(1)'Inv(4)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-01:INV4:L2AMPS
-85101,Solar Panel Interface 01,2,284,Synchrotron'Roof'PVsQ(1)'Inv(4)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV4:LINE1V
-85101,Solar Panel Interface 01,2,285,Synchrotron'Roof'PVsQ(1)'Inv(4)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV4:LINE3V
-85101,Solar Panel Interface 01,2,286,Synchrotron'Roof'PVsQ(1)'Inv(4)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV4:LINE2V
-85101,Solar Panel Interface 01,2,287,Synchrotron'Roof'PVsQ(1)'Inv(4)'TotalKWh,Total Energy (Scaled),SV-BM-SRPV-01:INV4:TOTALKWH
-85101,Solar Panel Interface 01,2,288,Synchrotron'Roof'PVsQ(1)'Inv(4)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV4:INSTPOWER
-85101,Solar Panel Interface 01,2,289,Synchrotron'Roof'PVsQ(1)'Inv(4)'VA,Apparent Power (Scaled),SV-BM-SRPV-01:INV4:VA
-85101,Solar Panel Interface 01,2,290,Synchrotron'Roof'PVsQ(1)'Inv(4)'VAR,Reactive Power (Scaled),SV-BM-SRPV-01:INV4:VAR
-85101,Solar Panel Interface 01,2,291,Synchrotron'Roof'PVsQ(1)'Inv(4)'Hz,Frequency (Scaled),SV-BM-SRPV-01:INV4:HZ
-85101,Solar Panel Interface 01,2,292,Synchrotron'Roof'PVsQ(1)'Inv(5)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-01:INV5:L3AMPS
-85101,Solar Panel Interface 01,2,293,Synchrotron'Roof'PVsQ(1)'Inv(5)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-01:INV5:L1AMPS
-85101,Solar Panel Interface 01,2,294,Synchrotron'Roof'PVsQ(1)'Inv(5)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-01:INV5:L2AMPS
-85101,Solar Panel Interface 01,2,295,Synchrotron'Roof'PVsQ(1)'Inv(5)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV5:LINE1V
-85101,Solar Panel Interface 01,2,296,Synchrotron'Roof'PVsQ(1)'Inv(5)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV5:LINE3V
-85101,Solar Panel Interface 01,2,297,Synchrotron'Roof'PVsQ(1)'Inv(5)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV5:LINE2V
-85101,Solar Panel Interface 01,2,298,Synchrotron'Roof'PVsQ(1)'Inv(5)'TotalKWh,Total Energy (Scaled),SV-BM-SRPV-01:INV5:TOTALKWH
-85101,Solar Panel Interface 01,2,299,Synchrotron'Roof'PVsQ(1)'Inv(5)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV5:INSTPOWER
-85101,Solar Panel Interface 01,2,300,Synchrotron'Roof'PVsQ(1)'Inv(5)'VA,Apparent Power (Scaled),SV-BM-SRPV-01:INV5:VA
-85101,Solar Panel Interface 01,2,301,Synchrotron'Roof'PVsQ(1)'Inv(5)'VAR,Reactive Power (Scaled),SV-BM-SRPV-01:INV5:VAR
-85101,Solar Panel Interface 01,2,302,Synchrotron'Roof'PVsQ(1)'Inv(5)'Hz,Frequency (Scaled),SV-BM-SRPV-01:INV5:HZ
-85101,Solar Panel Interface 01,2,325,Synchrotron'Roof'PVsQ(1)'Inv(6)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-01:INV6:L3AMPS
-85101,Solar Panel Interface 01,2,326,Synchrotron'Roof'PVsQ(1)'Inv(6)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-01:INV6:L1AMPS
-85101,Solar Panel Interface 01,2,327,Synchrotron'Roof'PVsQ(1)'Inv(6)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-01:INV6:L2AMPS
-85101,Solar Panel Interface 01,2,328,Synchrotron'Roof'PVsQ(1)'Inv(6)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV6:LINE1V
-85101,Solar Panel Interface 01,2,329,Synchrotron'Roof'PVsQ(1)'Inv(6)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV6:LINE3V
-85101,Solar Panel Interface 01,2,330,Synchrotron'Roof'PVsQ(1)'Inv(6)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV6:LINE2V
-85101,Solar Panel Interface 01,2,331,Synchrotron'Roof'PVsQ(1)'Inv(6)'TotalKWh,Total Energy (Scaled),SV-BM-SRPV-01:INV6:TOTALKWH
-85101,Solar Panel Interface 01,2,332,Synchrotron'Roof'PVsQ(1)'Inv(6)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV6:INSTPOWER
-85101,Solar Panel Interface 01,2,333,Synchrotron'Roof'PVsQ(1)'Inv(6)'VA,Apparent Power (Scaled),SV-BM-SRPV-01:INV6:VA
-85101,Solar Panel Interface 01,2,334,Synchrotron'Roof'PVsQ(1)'Inv(6)'VAR,Reactive Power (Scaled),SV-BM-SRPV-01:INV6:VAR
-85101,Solar Panel Interface 01,2,335,Synchrotron'Roof'PVsQ(1)'Inv(6)'Hz,Frequency (Scaled),SV-BM-SRPV-01:INV6:HZ
-85101,Solar Panel Interface 01,2,336,Synchrotron'Roof'PVsQ(1)'Inv(7)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-01:INV7:L3AMPS
-85101,Solar Panel Interface 01,2,337,Synchrotron'Roof'PVsQ(1)'Inv(7)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-01:INV7:L1AMPS
-85101,Solar Panel Interface 01,2,338,Synchrotron'Roof'PVsQ(1)'Inv(7)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-01:INV7:L2AMPS
-85101,Solar Panel Interface 01,2,339,Synchrotron'Roof'PVsQ(1)'Inv(7)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV7:LINE1V
-85101,Solar Panel Interface 01,2,340,Synchrotron'Roof'PVsQ(1)'Inv(7)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV7:LINE3V
-85101,Solar Panel Interface 01,2,341,Synchrotron'Roof'PVsQ(1)'Inv(7)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV7:LINE2V
-85101,Solar Panel Interface 01,2,342,Synchrotron'Roof'PVsQ(1)'Inv(7)'TotalKWh,Total Energy (Scaled),SV-BM-SRPV-01:INV7:TOTALKWH
-85101,Solar Panel Interface 01,2,343,Synchrotron'Roof'PVsQ(1)'Inv(7)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV7:INSTPOWER
-85101,Solar Panel Interface 01,2,344,Synchrotron'Roof'PVsQ(1)'Inv(7)'VA,Apparent Power (Scaled),SV-BM-SRPV-01:INV7:VA
-85101,Solar Panel Interface 01,2,345,Synchrotron'Roof'PVsQ(1)'Inv(7)'VAR,Reactive Power (Scaled),SV-BM-SRPV-01:INV7:VAR
-85101,Solar Panel Interface 01,2,346,Synchrotron'Roof'PVsQ(1)'Inv(7)'Hz,Frequency (Scaled),SV-BM-SRPV-01:INV7:HZ
-85101,Solar Panel Interface 01,2,347,Synchrotron'Roof'PVsQ(1)'Inv(8)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-01:INV8:L3AMPS
-85101,Solar Panel Interface 01,2,348,Synchrotron'Roof'PVsQ(1)'Inv(8)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-01:INV8:L1AMPS
-85101,Solar Panel Interface 01,2,349,Synchrotron'Roof'PVsQ(1)'Inv(8)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-01:INV8:L2AMPS
-85101,Solar Panel Interface 01,2,350,Synchrotron'Roof'PVsQ(1)'Inv(8)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV8:LINE1V
-85101,Solar Panel Interface 01,2,351,Synchrotron'Roof'PVsQ(1)'Inv(8)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV8:LINE3V
-85101,Solar Panel Interface 01,2,352,Synchrotron'Roof'PVsQ(1)'Inv(8)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV8:LINE2V
-85101,Solar Panel Interface 01,2,353,Synchrotron'Roof'PVsQ(1)'Inv(8)'TotalKWh,Total Energy (Scaled),SV-BM-SRPV-01:INV8:TOTALKWH
-85101,Solar Panel Interface 01,2,354,Synchrotron'Roof'PVsQ(1)'Inv(8)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV8:INSTPOWER
-85101,Solar Panel Interface 01,2,355,Synchrotron'Roof'PVsQ(1)'Inv(8)'VA,Apparent Power (Scaled),SV-BM-SRPV-01:INV8:VA
-85101,Solar Panel Interface 01,2,356,Synchrotron'Roof'PVsQ(1)'Inv(8)'VAR,Reactive Power (Scaled),SV-BM-SRPV-01:INV8:VAR
-85101,Solar Panel Interface 01,2,357,Synchrotron'Roof'PVsQ(1)'Inv(8)'Hz,Frequency (Scaled),SV-BM-SRPV-01:INV8:HZ
-85101,Solar Panel Interface 01,2,358,Synchrotron'Roof'PVsQ(1)'TotKW,Total Instantaneous Power,SV-BM-SRPV-01:TOTKW
-85101,Solar Panel Interface 01,2,360,Synchrotron'Roof'PVsQ(1)'TotMWh,Total Cumulative Energy,SV-BM-SRPV-01:TOTMWH
+85101,Solar Panel Interface 01,0,18,Synchrotron'Roof'PVsQ(1)'Inv(2)'Op_State,Operating State Raw,SV-BM-SRPV-01:INV2:OPSTATE
+85101,Solar Panel Interface 01,0,37,Synchrotron'Roof'PVsQ(1)'Inv(7)'Op_State,Operating State Raw,SV-BM-SRPV-01:INV7:OPSTATE
+85101,Solar Panel Interface 01,0,56,Synchrotron'Roof'PVsQ(1)'Inv(8)'Op_State,Operating State Raw,SV-BM-SRPV-01:INV8:OPSTATE
+85101,Solar Panel Interface 01,0,75,Synchrotron'Roof'PVsQ(1)'Inv(6)'Op_State,Operating State Raw,SV-BM-SRPV-01:INV6:OPSTATE
+85101,Solar Panel Interface 01,0,99,Synchrotron'Roof'PVsQ(1)'Inv(1)'Op_State,Operating State Raw,SV-BM-SRPV-01:INV1:OPSTATE
+85101,Solar Panel Interface 01,0,119,Synchrotron'Roof'PVsQ(1)'Inv(3)'Op_State,Operating State Raw,SV-BM-SRPV-01:INV3:OPSTATE
+85101,Solar Panel Interface 01,0,139,Synchrotron'Roof'PVsQ(1)'Inv(5)'Op_State,Operating State Raw,SV-BM-SRPV-01:INV5:OPSTATE
+85101,Solar Panel Interface 01,0,159,Synchrotron'Roof'PVsQ(1)'Inv(4)'Op_State,Operating State Raw,SV-BM-SRPV-01:INV4:OPSTATE
+85101,Solar Panel Interface 01,0,184,Synchrotron'Roof'PVsQ(1)'Meters'Inv1'kW,Instantaneous Power,SV-BM-SRPV-01:METERS:INV1:KW
+85101,Solar Panel Interface 01,0,192,Synchrotron'Roof'PVsQ(1)'Meters'Inv7'kW,Instantaneous Power,SV-BM-SRPV-01:METERS:INV7:KW
+85101,Solar Panel Interface 01,2,149,Synchrotron'Roof'PVsQ(1)'Inv(1)'L3Amps,Line 3 Current (Scaled),SV-BM-SRPV-01:INV1:L3AMPS
+85101,Solar Panel Interface 01,2,150,Synchrotron'Roof'PVsQ(1)'Inv(1)'L1Amps,Line 1 Current (Scaled),SV-BM-SRPV-01:INV1:L1AMPS
+85101,Solar Panel Interface 01,2,151,Synchrotron'Roof'PVsQ(1)'Inv(1)'L2Amps,Line 2 Current (Scaled),SV-BM-SRPV-01:INV1:L2AMPS
+85101,Solar Panel Interface 01,2,152,Synchrotron'Roof'PVsQ(1)'Inv(1)'L1Volts,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV1:L1VOLTS
+85101,Solar Panel Interface 01,2,153,Synchrotron'Roof'PVsQ(1)'Inv(1)'L3Volts,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV1:L3VOLTS
+85101,Solar Panel Interface 01,2,154,Synchrotron'Roof'PVsQ(1)'Inv(1)'L2Volts,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV1:L2VOLTS
+85101,Solar Panel Interface 01,2,226,Synchrotron'Roof'PVsQ(1)'Inv(1)'TotEnergy,Total Energy (Scaled),SV-BM-SRPV-01:INV1:TOTENERGY
+85101,Solar Panel Interface 01,2,227,Synchrotron'Roof'PVsQ(1)'Inv(1)'InstPwr,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV1:INSTPWR
+85101,Solar Panel Interface 01,2,228,Synchrotron'Roof'PVsQ(1)'Inv(1)'AppPwr,Apparent Power (Scaled),SV-BM-SRPV-01:INV1:APPPWR
+85101,Solar Panel Interface 01,2,229,Synchrotron'Roof'PVsQ(1)'Inv(1)'ReactPwr,Reactive Power (Scaled),SV-BM-SRPV-01:INV1:REACTPWR
+85101,Solar Panel Interface 01,2,230,Synchrotron'Roof'PVsQ(1)'Inv(1)'Frequency,Frequency (Scaled),SV-BM-SRPV-01:INV1:FREQUENCY
+85101,Solar Panel Interface 01,2,259,Synchrotron'Roof'PVsQ(1)'PcntPower'L3Amps,Line 3 Current (Scaled),SV-BM-SRPV-01:PCNTPOWER:L3AMPS
+85101,Solar Panel Interface 01,2,260,Synchrotron'Roof'PVsQ(1)'PcntPower'L1Amps,Line 1 Current (Scaled),SV-BM-SRPV-01:PCNTPOWER:L1AMPS
+85101,Solar Panel Interface 01,2,261,Synchrotron'Roof'PVsQ(1)'PcntPower'L2Amps,Line 2 Current (Scaled),SV-BM-SRPV-01:PCNTPOWER:L2AMPS
+85101,Solar Panel Interface 01,2,262,Synchrotron'Roof'PVsQ(1)'Inv(2)'L1Volts,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV2:L1VOLTS
+85101,Solar Panel Interface 01,2,263,Synchrotron'Roof'PVsQ(1)'Inv(2)'L3Volts,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV2:L3VOLTS
+85101,Solar Panel Interface 01,2,264,Synchrotron'Roof'PVsQ(1)'Inv(2)'L2Volts,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV2:L2VOLTS
+85101,Solar Panel Interface 01,2,265,Synchrotron'Roof'PVsQ(1)'Inv(2)'TotEnergy,Total Energy (Scaled),SV-BM-SRPV-01:INV2:TOTENERGY
+85101,Solar Panel Interface 01,2,266,Synchrotron'Roof'PVsQ(1)'Inv(2)'InstPwr,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV2:INSTPWR
+85101,Solar Panel Interface 01,2,267,Synchrotron'Roof'PVsQ(1)'Inv(2)'AppPwr,Apparent Power (Scaled),SV-BM-SRPV-01:INV2:APPPWR
+85101,Solar Panel Interface 01,2,268,Synchrotron'Roof'PVsQ(1)'Inv(2)'ReactPwr,Reactive Power (Scaled),SV-BM-SRPV-01:INV2:REACTPWR
+85101,Solar Panel Interface 01,2,269,Synchrotron'Roof'PVsQ(1)'Inv(2)'Frequency,Frequency (Scaled),SV-BM-SRPV-01:INV2:FREQUENCY
+85101,Solar Panel Interface 01,2,270,Synchrotron'Roof'PVsQ(1)'Inv(3)'L3Amps,Line 3 Current (Scaled),SV-BM-SRPV-01:INV3:L3AMPS
+85101,Solar Panel Interface 01,2,271,Synchrotron'Roof'PVsQ(1)'Inv(3)'L1Amps,Line 1 Current (Scaled),SV-BM-SRPV-01:INV3:L1AMPS
+85101,Solar Panel Interface 01,2,272,Synchrotron'Roof'PVsQ(1)'Inv(3)'L2Amps,Line 2 Current (Scaled),SV-BM-SRPV-01:INV3:L2AMPS
+85101,Solar Panel Interface 01,2,273,Synchrotron'Roof'PVsQ(1)'Inv(3)'L1Volts,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV3:L1VOLTS
+85101,Solar Panel Interface 01,2,274,Synchrotron'Roof'PVsQ(1)'Inv(3)'L3Volts,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV3:L3VOLTS
+85101,Solar Panel Interface 01,2,275,Synchrotron'Roof'PVsQ(1)'Inv(3)'L2Volts,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV3:L2VOLTS
+85101,Solar Panel Interface 01,2,276,Synchrotron'Roof'PVsQ(1)'Inv(3)'TotEnergy,Total Energy (Scaled),SV-BM-SRPV-01:INV3:TOTENERGY
+85101,Solar Panel Interface 01,2,277,Synchrotron'Roof'PVsQ(1)'Inv(3)'InstPwr,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV3:INSTPWR
+85101,Solar Panel Interface 01,2,278,Synchrotron'Roof'PVsQ(1)'Inv(3)'AppPwr,Apparent Power (Scaled),SV-BM-SRPV-01:INV3:APPPWR
+85101,Solar Panel Interface 01,2,279,Synchrotron'Roof'PVsQ(1)'Inv(3)'ReactPwr,Reactive Power (Scaled),SV-BM-SRPV-01:INV3:REACTPWR
+85101,Solar Panel Interface 01,2,280,Synchrotron'Roof'PVsQ(1)'Inv(3)'Frequency,Frequency (Scaled),SV-BM-SRPV-01:INV3:FREQUENCY
+85101,Solar Panel Interface 01,2,281,Synchrotron'Roof'PVsQ(1)'Inv(4)'L3Amps,Line 3 Current (Scaled),SV-BM-SRPV-01:INV4:L3AMPS
+85101,Solar Panel Interface 01,2,282,Synchrotron'Roof'PVsQ(1)'Inv(4)'L1Amps,Line 1 Current (Scaled),SV-BM-SRPV-01:INV4:L1AMPS
+85101,Solar Panel Interface 01,2,283,Synchrotron'Roof'PVsQ(1)'Inv(4)'L2Amps,Line 2 Current (Scaled),SV-BM-SRPV-01:INV4:L2AMPS
+85101,Solar Panel Interface 01,2,284,Synchrotron'Roof'PVsQ(1)'Inv(4)'L1Volts,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV4:L1VOLTS
+85101,Solar Panel Interface 01,2,285,Synchrotron'Roof'PVsQ(1)'Inv(4)'L3Volts,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV4:L3VOLTS
+85101,Solar Panel Interface 01,2,286,Synchrotron'Roof'PVsQ(1)'Inv(4)'L2Volts,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV4:L2VOLTS
+85101,Solar Panel Interface 01,2,287,Synchrotron'Roof'PVsQ(1)'Inv(4)'TotEnergy,Total Energy (Scaled),SV-BM-SRPV-01:INV4:TOTENERGY
+85101,Solar Panel Interface 01,2,288,Synchrotron'Roof'PVsQ(1)'Inv(4)'InstPwr,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV4:INSTPWR
+85101,Solar Panel Interface 01,2,289,Synchrotron'Roof'PVsQ(1)'Inv(4)'AppPwr,Apparent Power (Scaled),SV-BM-SRPV-01:INV4:APPPWR
+85101,Solar Panel Interface 01,2,290,Synchrotron'Roof'PVsQ(1)'Inv(4)'ReactPwr,Reactive Power (Scaled),SV-BM-SRPV-01:INV4:REACTPWR
+85101,Solar Panel Interface 01,2,291,Synchrotron'Roof'PVsQ(1)'Inv(4)'Frequency,Frequency (Scaled),SV-BM-SRPV-01:INV4:FREQUENCY
+85101,Solar Panel Interface 01,2,292,Synchrotron'Roof'PVsQ(1)'Inv(5)'L3Amps,Line 3 Current (Scaled),SV-BM-SRPV-01:INV5:L3AMPS
+85101,Solar Panel Interface 01,2,293,Synchrotron'Roof'PVsQ(1)'Inv(5)'L1Amps,Line 1 Current (Scaled),SV-BM-SRPV-01:INV5:L1AMPS
+85101,Solar Panel Interface 01,2,294,Synchrotron'Roof'PVsQ(1)'Inv(5)'L2Amps,Line 2 Current (Scaled),SV-BM-SRPV-01:INV5:L2AMPS
+85101,Solar Panel Interface 01,2,295,Synchrotron'Roof'PVsQ(1)'Inv(5)'L1Volts,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV5:L1VOLTS
+85101,Solar Panel Interface 01,2,296,Synchrotron'Roof'PVsQ(1)'Inv(5)'L3Volts,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV5:L3VOLTS
+85101,Solar Panel Interface 01,2,297,Synchrotron'Roof'PVsQ(1)'Inv(5)'L2Volts,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV5:L2VOLTS
+85101,Solar Panel Interface 01,2,298,Synchrotron'Roof'PVsQ(1)'Inv(5)'TotEnergy,Total Energy (Scaled),SV-BM-SRPV-01:INV5:TOTENERGY
+85101,Solar Panel Interface 01,2,299,Synchrotron'Roof'PVsQ(1)'Inv(5)'InstPwr,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV5:INSTPWR
+85101,Solar Panel Interface 01,2,300,Synchrotron'Roof'PVsQ(1)'Inv(5)'AppPwr,Apparent Power (Scaled),SV-BM-SRPV-01:INV5:APPPWR
+85101,Solar Panel Interface 01,2,301,Synchrotron'Roof'PVsQ(1)'Inv(5)'ReactPwr,Reactive Power (Scaled),SV-BM-SRPV-01:INV5:REACTPWR
+85101,Solar Panel Interface 01,2,302,Synchrotron'Roof'PVsQ(1)'Inv(5)'Frequency,Frequency (Scaled),SV-BM-SRPV-01:INV5:FREQUENCY
+85101,Solar Panel Interface 01,2,325,Synchrotron'Roof'PVsQ(1)'Inv(6)'L3Amps,Line 3 Current (Scaled),SV-BM-SRPV-01:INV6:L3AMPS
+85101,Solar Panel Interface 01,2,326,Synchrotron'Roof'PVsQ(1)'Inv(6)'L1Amps,Line 1 Current (Scaled),SV-BM-SRPV-01:INV6:L1AMPS
+85101,Solar Panel Interface 01,2,327,Synchrotron'Roof'PVsQ(1)'Inv(6)'L2Amps,Line 2 Current (Scaled),SV-BM-SRPV-01:INV6:L2AMPS
+85101,Solar Panel Interface 01,2,328,Synchrotron'Roof'PVsQ(1)'Inv(6)'L1Volts,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV6:L1VOLTS
+85101,Solar Panel Interface 01,2,329,Synchrotron'Roof'PVsQ(1)'Inv(6)'L3Volts,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV6:L3VOLTS
+85101,Solar Panel Interface 01,2,330,Synchrotron'Roof'PVsQ(1)'Inv(6)'L2Volts,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV6:L2VOLTS
+85101,Solar Panel Interface 01,2,331,Synchrotron'Roof'PVsQ(1)'Inv(6)'TotEnergy,Total Energy (Scaled),SV-BM-SRPV-01:INV6:TOTENERGY
+85101,Solar Panel Interface 01,2,332,Synchrotron'Roof'PVsQ(1)'Inv(6)'InstPwr,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV6:INSTPWR
+85101,Solar Panel Interface 01,2,333,Synchrotron'Roof'PVsQ(1)'Inv(6)'AppPwr,Apparent Power (Scaled),SV-BM-SRPV-01:INV6:APPPWR
+85101,Solar Panel Interface 01,2,334,Synchrotron'Roof'PVsQ(1)'Inv(6)'ReactPwr,Reactive Power (Scaled),SV-BM-SRPV-01:INV6:REACTPWR
+85101,Solar Panel Interface 01,2,335,Synchrotron'Roof'PVsQ(1)'Inv(6)'Frequency,Frequency (Scaled),SV-BM-SRPV-01:INV6:FREQUENCY
+85101,Solar Panel Interface 01,2,336,Synchrotron'Roof'PVsQ(1)'Inv(7)'L3Amps,Line 3 Current (Scaled),SV-BM-SRPV-01:INV7:L3AMPS
+85101,Solar Panel Interface 01,2,337,Synchrotron'Roof'PVsQ(1)'Inv(7)'L1Amps,Line 1 Current (Scaled),SV-BM-SRPV-01:INV7:L1AMPS
+85101,Solar Panel Interface 01,2,338,Synchrotron'Roof'PVsQ(1)'Inv(7)'L2Amps,Line 2 Current (Scaled),SV-BM-SRPV-01:INV7:L2AMPS
+85101,Solar Panel Interface 01,2,339,Synchrotron'Roof'PVsQ(1)'Inv(7)'L1Volts,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV7:L1VOLTS
+85101,Solar Panel Interface 01,2,340,Synchrotron'Roof'PVsQ(1)'Inv(7)'L3Volts,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV7:L3VOLTS
+85101,Solar Panel Interface 01,2,341,Synchrotron'Roof'PVsQ(1)'Inv(7)'L2Volts,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV7:L2VOLTS
+85101,Solar Panel Interface 01,2,342,Synchrotron'Roof'PVsQ(1)'Inv(7)'TotEnergy,Total Energy (Scaled),SV-BM-SRPV-01:INV7:TOTENERGY
+85101,Solar Panel Interface 01,2,343,Synchrotron'Roof'PVsQ(1)'Inv(7)'InstPwr,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV7:INSTPWR
+85101,Solar Panel Interface 01,2,344,Synchrotron'Roof'PVsQ(1)'Inv(7)'AppPwr,Apparent Power (Scaled),SV-BM-SRPV-01:INV7:APPPWR
+85101,Solar Panel Interface 01,2,345,Synchrotron'Roof'PVsQ(1)'Inv(7)'ReactPwr,Reactive Power (Scaled),SV-BM-SRPV-01:INV7:REACTPWR
+85101,Solar Panel Interface 01,2,346,Synchrotron'Roof'PVsQ(1)'Inv(7)'Frequency,Frequency (Scaled),SV-BM-SRPV-01:INV7:FREQUENCY
+85101,Solar Panel Interface 01,2,347,Synchrotron'Roof'PVsQ(1)'Inv(8)'L3Amps,Line 3 Current (Scaled),SV-BM-SRPV-01:INV8:L3AMPS
+85101,Solar Panel Interface 01,2,348,Synchrotron'Roof'PVsQ(1)'Inv(8)'L1Amps,Line 1 Current (Scaled),SV-BM-SRPV-01:INV8:L1AMPS
+85101,Solar Panel Interface 01,2,349,Synchrotron'Roof'PVsQ(1)'Inv(8)'L2Amps,Line 2 Current (Scaled),SV-BM-SRPV-01:INV8:L2AMPS
+85101,Solar Panel Interface 01,2,350,Synchrotron'Roof'PVsQ(1)'Inv(8)'L1Volts,Line 1 Voltage (Scaled),SV-BM-SRPV-01:INV8:L1VOLTS
+85101,Solar Panel Interface 01,2,351,Synchrotron'Roof'PVsQ(1)'Inv(8)'L3Volts,Line 3 Voltage (Scaled),SV-BM-SRPV-01:INV8:L3VOLTS
+85101,Solar Panel Interface 01,2,352,Synchrotron'Roof'PVsQ(1)'Inv(8)'L2Volts,Line 2 Voltage (Scaled),SV-BM-SRPV-01:INV8:L2VOLTS
+85101,Solar Panel Interface 01,2,353,Synchrotron'Roof'PVsQ(1)'Inv(8)'TotEnergy,Total Energy (Scaled),SV-BM-SRPV-01:INV8:TOTENERGY
+85101,Solar Panel Interface 01,2,354,Synchrotron'Roof'PVsQ(1)'Inv(8)'InstPwr,Instantaneous Power (Scaled),SV-BM-SRPV-01:INV8:INSTPWR
+85101,Solar Panel Interface 01,2,355,Synchrotron'Roof'PVsQ(1)'Inv(8)'AppPwr,Apparent Power (Scaled),SV-BM-SRPV-01:INV8:APPPWR
+85101,Solar Panel Interface 01,2,356,Synchrotron'Roof'PVsQ(1)'Inv(8)'ReactPwr,Reactive Power (Scaled),SV-BM-SRPV-01:INV8:REACTPWR
+85101,Solar Panel Interface 01,2,357,Synchrotron'Roof'PVsQ(1)'Inv(8)'Frequency,Frequency (Scaled),SV-BM-SRPV-01:INV8:FREQUENCY
+85101,Solar Panel Interface 01,2,358,Synchrotron'Roof'PVsQ(1)'TotPwrQ1,Total Power for Quadrant 1 (Calc),SV-BM-SRPV-01:TOTPWRQ1
+85101,Solar Panel Interface 01,2,360,Synchrotron'Roof'PVsQ(1)'TotEnergyQ1,Total Energy for Quadrant 1 (Calc),SV-BM-SRPV-01:TOTENERGYQ1
 85102,Solar Panel Interface 02,0,18,Synchrotron'Roof'PVsQ(2)'Inv(10)'OpState,Operating State Raw,SV-BM-SRPV-02:INV10:OPSTATE
 85102,Solar Panel Interface 02,0,75,Synchrotron'Roof'PVsQ(2)'Inv(14)'OpState,Operating State Raw,SV-BM-SRPV-02:INV14:OPSTATE
 85102,Solar Panel Interface 02,0,99,Synchrotron'Roof'PVsQ(2)'Inv(9)'Op_State,Operating State Raw,SV-BM-SRPV-02:INV9:OPSTATE
@@ -1319,7 +1320,6 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2098197,Mechanical Room 10,4,48,Mech10'LTHW'M10FFP2,Mech 10 FF Pump P41B,SV-BM-MECH-10:P41B:ENABLE
 2098197,Mechanical Room 10,4,49,Mech10'LTHW'M10I12P1E,Mech 10 I12 Ext Htg P41E Enable,SV-BM-MECH-10:P41E:ENABLE
 2098197,Mechanical Room 10,4,50,Mech10'LTHW'M10I12P2E,Mech 10 I12 Ext Htg P41F Enable,SV-BM-MECH-10:P41F:ENABLE
-2098198,Mechanical Room 12,0,32,Mech12'LN2'BOCLvlPr,LN2 BOC Tank LN2 Level Pressure,SV-BM-MECH-12:LN2:ZN12:TANK:LEVEL
 2098198,Mechanical Room 12,0,34,Mech12'LN2'Ln2Press,LN2 GL83-84 Pressure,SV-BM-MECH-12:LN2:GL83:P
 2098198,Mechanical Room 12,0,35,Mech12'LN2'Ln2Z12P1,LN2 Zone 12 Ring Pressure #1,SV-BM-MECH-12:LN2:ZN12:P1
 2098198,Mechanical Room 12,0,36,Mech12'LN2'Ln2Z12P2,LN2 Zone 12 Ring Pressure #2,SV-BM-MECH-12:LN2:ZN12:P2
@@ -1349,6 +1349,7 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2098198,Mechanical Room 12,2,68,Mech12'LTHW'M12FFECO,M12 FF Pumps 42 A/B ECO Off Temp,SV-BM-MECH-12:P42AB:ECO:SETP
 2098198,Mechanical Room 12,2,69,Mech12'LTHW'M12CTSP,Mech 12 Constant Temp. Setpoint,SV-BM-MECH-12:P41CCD:SETP
 2098198,Mechanical Room 12,2,70,Mech12'LVRmT'LVSwRmTSP,LV Switch Room T Temp. Set Point,SV-BM-MECH-12:LV:SW:RM:T:TEMP:SETP
+2098198,Mechanical Room 12,2,78,Mech12'LN2'BOCLevel,LN2 BOC Zone 12 Level (%),SV-BM-MECH-12:LN2:ZN12:TANK:LEVEL
 2098198,Mechanical Room 12,3,56,Mech12'LN2'RngMV1Cl,LN2 RingMV1 Zone 12 Ring LN2 Valve Closed,SV-BM-MECH-12:LN2:RING:VALVE:CLOSED
 2098198,Mechanical Room 12,3,57,Mech12'LN2'RngMV1Op,LN2 RingMV1 Zone 12 Ring LN2 Valve Open,SV-BM-MECH-12:LN2:RING:VALVE:OPEN
 2098198,Mechanical Room 12,3,58,Mech12'LN2'RFMV1Cl,LN2 RFMV1 Zone 12 BOC RF Hall LN2 Valve Closed,SV-BM-MECH-12:LN2:BOC:RFHALL:VALVE:CLOSED
@@ -1515,23 +1516,6 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2098199,Chiller Sequencer,5,133,Chillers'C3Ena,Chiller No.3 Enable,SV-BM-CHILL-03:ENABLE
 2098199,Chiller Sequencer,5,134,Chillers'C4ContVal,Chiller No.4 Control Value,SV-BM-CHILL-04:CONT:VAL
 2098199,Chiller Sequencer,5,135,Chillers'C4Ena,Chiller No.4 Enable,SV-BM-CHILL-04:ENABLE
-2098200,ID 12 & 15 Process Cooling,0,4,PHE01'ConFT,ID 12 & 15 Secondary Flow Temp,SV-BM-ID-01:SEC:FLOW:TEMP
-2098200,ID 12 & 15 Process Cooling,0,6,PHE01'ID15CTP'ID15Pres,ID 15 Pressure,SV-BM-ID-15:ID15PRES
-2098200,ID 12 & 15 Process Cooling,0,8,PHE01'ID12CTP'ID12Pres,ID 12 Pressure,SV-BM-ID-12:ID12PRES
-2098200,ID 12 & 15 Process Cooling,1,2,PHE01'PHEVlv,ID 12 & 15 PHE Valve,SV-BM-ID-01:PHE:VALVE
-2098200,ID 12 & 15 Process Cooling,3,9,PHE01'HTankLWA,ID 12 & 15 Head Tank Low Wat Alm,SV-BM-ID-01:LOW:WATER
-2098200,ID 12 & 15 Process Cooling,3,12,PHE01'ID15CTP'CTP3Flow,ID 15 CT Pump No.3 Flow,SV-BM-ID-15:CT:P3:FLOW
-2098200,ID 12 & 15 Process Cooling,3,13,PHE01'ID15CTP'CTP4Flow,ID 15 CT Pump No.4 Flow,SV-BM-ID-15:CT:P4:FLOW
-2098200,ID 12 & 15 Process Cooling,3,19,PHE01'ID12CTP'CTP1Flow,ID 12 CT Pump No.1 Flow,SV-BM-ID-12:CT:P1:FLOW
-2098200,ID 12 & 15 Process Cooling,3,20,PHE01'ID12CTP'CTP2Flow,ID 12 CT Pump No.2 Flow,SV-BM-ID-12:CT:P2:FLOW
-2098200,ID 12 & 15 Process Cooling,4,10,PHE01'ID15CTP'CTP3E,ID 15 CT Pump No.3 Enable,SV-BM-ID-12:CT:P3:ENABLE
-2098200,ID 12 & 15 Process Cooling,4,11,PHE01'ID15CTP'CTP4E,ID 15 CT Pump No.4 Enable,SV-BM-ID-12:CT:P4:ENABLE
-2098200,ID 12 & 15 Process Cooling,4,17,PHE01'ID12CTP'CTP1E,ID 12 CT Pump No.1 Enable,SV-BM-ID-12:CT:P1:ENABLE
-2098200,ID 12 & 15 Process Cooling,4,18,PHE01'ID12CTP'CTP2E,ID 12 CT Pump No.2 Enable,SV-BM-ID-12:CT:P2:ENABLE
-2098200,ID 12 & 15 Process Cooling,5,20,PHE01'ID15CTP'CTP4FFA,ID 15 CT P4 Flow Fail Alarm,SV-BM-ID-12:CT:P4:FLOW:ALARM
-2098200,ID 12 & 15 Process Cooling,5,32,PHE01'ID12CTP'CTP1FFA,ID 12 CT P1 Flow Fail Alarm,SV-BM-ID-12:CT:P1:FLOW:ALARM
-2098200,ID 12 & 15 Process Cooling,5,33,PHE01'ID12CTP'CTP2FFA,ID 12 CT P2 Flow Fail Alarm,SV-BM-ID-12:CT:P2:FLOW:ALARM
-2098200,ID 12 & 15 Process Cooling,5,40,PHE01'ID15CTP'CTP3FFA,ID 15 CT P3 Flow Fail Alarm,SV-BM-ID-12:CT:P3:FLOW:ALARM
 2098203,Chiller Plantroom MCC5,0,9,CHMCC5'DPt'Inputs'DPtDITWL,Semi- Treated Water Tank Level,SV-BM-CHPLT-05:DEMINS:LEVEL
 2098203,Chiller Plantroom MCC5,0,10,CHMCC5'DPt'Inputs'DPtDRTWL,Treated Water Tank Level,SV-BM-CHPLT-05:DEMIN:LEVEL
 2098203,Chiller Plantroom MCC5,0,15,CHMCC5'DPt'Inputs'DPtDAICo,Demin A HP Incoming Conductivity,SV-BM-CHPLT-05:DEMINA:HP:INP:R
@@ -2891,51 +2875,6 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2098241,Chiller Plantroom MCC1,5,283,CHMCC1'C1'Ch1PU3A,Chiller 1 Condenser PU3 Alarm,SV-BM-CHILL-01:COND:PU3:ALARM
 2098241,Chiller Plantroom MCC1,5,284,CHMCC1'C2'Ch2PU2A,Chiller 2 Condenser PU2 Alarm,SV-BM-CHILL-02:COND:PU2:ALARM
 2098241,Chiller Plantroom MCC1,5,285,CHMCC1'C34'Ch34PU1A,Chiller 3&4 Condenser PU1 Alarm,SV-BM-CHPLT-03:C34:COND:PU1:ALARM
-2098245,Controller Watchdog DLS Site,5,1,CWDG'12MODWDA,AHU12MOD Automation Stn,SV-BM-CWDG-01:AHU12MOD:WDA
-2098245,Controller Watchdog DLS Site,5,2,CWDG'1MODWDA,AHU1MOD Automation Stn,SV-BM-CWDG-01:AHU1MOD:WDA
-2098245,Controller Watchdog DLS Site,5,3,CWDG'4MODWDA,4MOD Automation Stn,SV-BM-CWDG-01:AHU4MOD:WDA
-2098245,Controller Watchdog DLS Site,5,4,CWDG'9MODWDA,9MOD Automation Stn,SV-BM-CWDG-01:AHU9MOD:WDA
-2098245,Controller Watchdog DLS Site,5,5,CWDG'AHU10WDA,AHU10 Automation Stn,SV-BM-CWDG-01:AHU10:WDA
-2098245,Controller Watchdog DLS Site,5,6,CWDG'AHU11WDA,AHU11 Automation Stn,SV-BM-CWDG-01:AHU11:WDA
-2098245,Controller Watchdog DLS Site,5,7,CWDG'AHU12WDA,AHU12 Automation Stn,SV-BM-CWDG-01:AHU12:WDA
-2098245,Controller Watchdog DLS Site,5,8,CWDG'AHU1WDA,AHU1 Automation Stn,SV-BM-CWDG-01:AHU1:WDA
-2098245,Controller Watchdog DLS Site,5,9,CWDG'AHU2WDA,AHU2 Automation Stn,SV-BM-CWDG-01:AHU2:WDA
-2098245,Controller Watchdog DLS Site,5,10,CWDG'AHU3WDA,AHU3 Automation Stn,SV-BM-CWDG-01:AHU3:WDA
-2098245,Controller Watchdog DLS Site,5,11,CWDG'AHU4WDA,AHU4 Automation Stn,SV-BM-CWDG-01:AHU4:WDA
-2098245,Controller Watchdog DLS Site,5,12,CWDG'AHU5WDA,AHU5 Automation Stn,SV-BM-CWDG-01:AHU5:WDA
-2098245,Controller Watchdog DLS Site,5,13,CWDG'AHU6WDA,AHU6 Automation Stn,SV-BM-CWDG-01:AHU6:WDA
-2098245,Controller Watchdog DLS Site,5,14,CWDG'AHU7WDA,AHU7 Automation Stn,SV-BM-CWDG-01:AHU7:WDA
-2098245,Controller Watchdog DLS Site,5,15,CWDG'AHU8WDA,AHU8 Automation Stn,SV-BM-CWDG-01:AHU8:WDA
-2098245,Controller Watchdog DLS Site,5,16,CWDG'AHU9WDA,AHU9 Automation Stn,SV-BM-CWDG-01:AHU9:WDA
-2098245,Controller Watchdog DLS Site,5,17,CWDG'BAHU23WDA,BAHU23 Automation Stn,SV-BM-CWDG-01:AHU23:WDA
-2098245,Controller Watchdog DLS Site,5,18,CWDG'BAHU26WDA,BAHU26 Automation Stn,SV-BM-CWDG-01:AHU26:WDA
-2098245,Controller Watchdog DLS Site,5,19,CWDG'CH1WDA,Chiller MCC1 Automation Stn,SV-BM-CWDG-01:CH1:WDA
-2098245,Controller Watchdog DLS Site,5,20,CWDG'CH2WDA,Chiller MCC2 Automation Stn,SV-BM-CWDG-01:CH2:WDA
-2098245,Controller Watchdog DLS Site,5,21,CWDG'CH3WDA,Chiller MCC3 Automation Stn,SV-BM-CWDG-01:CH3:WDA
-2098245,Controller Watchdog DLS Site,5,22,CWDG'CH5WDA,Chiller MCC5 Automation Stn,SV-BM-CWDG-01:CH5:WDA
-2098245,Controller Watchdog DLS Site,5,23,CWDG'CHMC61WDA,Chiller MCC6 Auto Stn,SV-BM-CWDG-01:CH61:WDA
-2098245,Controller Watchdog DLS Site,5,24,CWDG'CHMC62WDA,MCC6 Pump Modbus Auto Stn,SV-BM-CWDG-01:CH62:WDA
-2098245,Controller Watchdog DLS Site,5,25,CWDG'CHMODWDA,Chiller Modbus Automation Stn,SV-BM-CWDG-01:CHMOD:WDA
-2098245,Controller Watchdog DLS Site,5,26,CWDG'CHTLWDA,Chiller Trendlog Automation Stn,SV-BM-CWDG-01:CHTL:WDA
-2098245,Controller Watchdog DLS Site,5,27,CWDG'COMPWDA,Compressors Automation Stn,SV-BM-CWDG-01:COMP:WDA
-2098245,Controller Watchdog DLS Site,5,28,CWDG'CON12WDA,Condensers 1 2 Automation Stn,SV-BM-CWDG-01:COND12:WDA
-2098245,Controller Watchdog DLS Site,5,29,CWDG'CON34WDA,Condensers 3 4 Automation Stn,SV-BM-CWDG-01:COND34:WDA
-2098245,Controller Watchdog DLS Site,5,30,CWDG'CONTLWDA,Condenser Trendlog Auto Stn,SV-BM-CWDG-01:CONDTL:WDA
-2098245,Controller Watchdog DLS Site,5,32,CWDG'DLSWDOrd,DLS Site Watchdog Override,SV-BM-CWDG-01:DLS:WDO
-2098245,Controller Watchdog DLS Site,5,33,CWDG'ID12WDA,ID 12 15 Automation Stn,SV-BM-CWDG-01:ID12:WDA
-2098245,Controller Watchdog DLS Site,5,34,CWDG'IOTWDA,IOT Automation Stn,SV-BM-CWDG-01:IOT:WDA
-2098245,Controller Watchdog DLS Site,5,35,CWDG'M10WDA,Mech 10 Automation Stn,SV-BM-CWDG-01:MECH10:WDA
-2098245,Controller Watchdog DLS Site,5,36,CWDG'M12WDA,Mech 12 Automation Stn,SV-BM-CWDG-01:MECH12:WDA
-2098245,Controller Watchdog DLS Site,5,37,CWDG'M2WDA,Mech 2 Automation Stn,SV-BM-CWDG-01:MECH2:WDA
-2098245,Controller Watchdog DLS Site,5,38,CWDG'M4WDA,Mech 4 Automation Stn,SV-BM-CWDG-01:MECH4:WDA
-2098245,Controller Watchdog DLS Site,5,39,CWDG'M6WDA,Mech 6 Automation Stn,SV-BM-CWDG-01:MECH6:WDA
-2098245,Controller Watchdog DLS Site,5,40,CWDG'M8WDA,Mech 8 Automation Stn,SV-BM-CWDG-01:MECH8:WDA
-2098245,Controller Watchdog DLS Site,5,41,CWDG'MPHWWDA,MPHW Automation Stn,SV-BM-CWDG-01:MPHW:WDA
-2098245,Controller Watchdog DLS Site,5,42,CWDG'RAWFWDA,RawF Automation Stn,SV-BM-CWDG-01:RAWF:WDA
-2098245,Controller Watchdog DLS Site,5,43,CWDG'RFDAWDA,RF Drive Amp Automation Stn,SV-BM-CWDG-01:RFDA:WDA
-2098245,Controller Watchdog DLS Site,5,44,CWDG'Z1SRWDA,Zone1 Sw Room Automation Stn,SV-BM-CWDG-01:Z1SWR:WDA
-2098245,Controller Watchdog DLS Site,5,45,CWDG'Z2COSHWDA,Zone2 COSHH Automation Stn,SV-BM-CWDG-01:Z2:WDA
-2098245,Controller Watchdog DLS Site,5,47,CWDG'LvSwC4WA,LV Switch Room Modbus Auto Stn,SV-BM-CWDG-01:LVSWR:WDA
 2098285,Chiller Plantroom MCC1 LV Meter Modbus,0,1,CHMCC1C2'C1ElectM'CurrPh1,Current phase 1,SV-BM-CH1LV-01:CURR:PH1
 2098285,Chiller Plantroom MCC1 LV Meter Modbus,0,2,CHMCC1C2'C1ElectM'CurrPh2,Current phase 2,SV-BM-CH1LV-01:CURR:PH2
 2098285,Chiller Plantroom MCC1 LV Meter Modbus,0,3,CHMCC1C2'C1ElectM'CurrPh3,Current phase 3,SV-BM-CH1LV-01:CURR:PH3
@@ -5174,26 +5113,6 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2099220,Lobby ACU & FCU (Konnex),5,24,LobbyACU'ACU42'ACU42Con,ACU 42 Control,CS02R-BM-ACU-42:CTRL
 2099220,Lobby ACU & FCU (Konnex),5,33,LobbyACU'LCFCU'LobFCUCon,Lobby Fan Coil Unit Control,CS03R-BM-FCU-01:CTRL
 2099220,Lobby ACU & FCU (Konnex),5,34,LobbyACU'CTLWDG,Controller Watchdog,CS03R-BM-ACU-01:WDG
-2099295,Controller Watchdog DLS Phase 2 Site,5,65,CWDGP2'DP2DOrd,Diamond P2 Watchdog Override,SV-BM-CWDG-02:DLSP2:WDO
-2099295,Controller Watchdog DLS Phase 2 Site,5,66,CWDGP2'DP2WDA,DLSP2 Watchdog Automation Stn,SV-BM-CWDG-02:DLSP2:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,68,CWDGP2'LOBWDA,Lobby ACU Automation Stn,SV-BM-CWDG-02:LOB:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,69,CWDGP2'Met1WDA,Modbus Meter 1 Automation Stn,SV-BM-CWDG-02:MET1:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,70,CWDGP2'Met2WDA,Modbus Meter 2 Automation Stn,SV-BM-CWDG-02:MET2:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,71,CWDGP2'Met3WDA,Modbus Meter 3 Automation Stn,SV-BM-CWDG-02:MET3:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,72,CWDGP2'SBCWDA,CSCR2 Standby Ch Automation Stn,SV-BM-CWDG-02:SBCH:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,73,CWDGP2'Z10WDA,Zone 10 Coshh Automation Stn,SV-BM-CWDG-02:Z10:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,74,CWDGP2'Z11WDA,Zone 11 Extract Automation Stn,SV-BM-CWDG-02:Z11:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,75,CWDGP2'Z12WDA,Zone 12 Coshh Automation Stn,SV-BM-CWDG-02:Z12:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,76,CWDGP2'Z3WDA,Zone 3 Extract Automation Stn,SV-BM-CWDG-02:Z3:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,77,CWDGP2'Z4WDA,Zone 4 Coshh Automation Stn,SV-BM-CWDG-02:Z4:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,78,CWDGP2'Z5WDA,Zone 5 Extract Automation Stn,SV-BM-CWDG-02:Z5:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,79,CWDGP2'Z6WDA,Zone 6 Coshh Automation Stn,SV-BM-CWDG-02:Z6:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,80,CWDGP2'Z7WDA,Zone 7 Extract Automation Stn,SV-BM-CWDG-02:Z7:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,81,CWDGP2'Z8WDA,Zone 8 Coshh Automation Stn,SV-BM-CWDG-02:Z8:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,82,CWDGP2'Z9WDA,Zone 9 Extract Automation Stn,SV-BM-CWDG-02:Z9:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,84,CWDGP2'CR3MWDA,CSCR3 Modbus Automation Stn,SV-BM-CWDG-02:CSCR3:MOD:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,85,CWDGP2'CR3WDA,CSCR3 Automation Stn,SV-BM-CWDG-02:CSCR3:WDA
-2099295,Controller Watchdog DLS Phase 2 Site,5,87,CWDGP2'AMBWDA,AMB Automation Stn,SV-BM-CWDG-02:AMB:WDA
 2099314,CSCR3,0,8,CSCR3C1c'CHWFT,CSCR3 Chilled Water Flow Temperature,SV-BM-CSCR-03:CHW:FLOW:TEMP
 2099314,CSCR3,0,9,CSCR3C1c'CHWPT,CSCR3 Chilled Water Pressure Sensor,SV-BM-CSCR-03:CHW:P
 2099314,CSCR3,0,10,CSCR3C1c'CHWRT,CSCR3 Chilled Water Return Temperature,SV-BM-CSCR-03:CHW:RET:TEMP
@@ -6629,12 +6548,6 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2100228,DH Modbus,4,3,DHConRm'G53'G53ACE,G53 Air Con. Enable,SV-BM-DHCR-01:G53:AC:ENABLE
 2100228,DH Modbus,4,4,DHConRm'G54'G54ACE,G54 Air Con. Enable,SV-BM-DHCR-01:G54:AC:ENABLE
 2100228,DH Modbus,4,5,DHConRm'G59'G59ACE,G59 Air Con. Enable,SV-BM-DHCR-01:G59:AC:ENABLE
-2100320,Controller Watchdog Diamond House Site,5,47,CWDGH'DHWDOrd,Diamond House Watchdog Override,SV-BM-CWDG-03:DH:WDO
-2100320,Controller Watchdog Diamond House Site,5,49,CWDGH'FlrWDA,DH Floor Automation Stn,SV-BM-CWDG-03:FLR:WDA
-2100320,Controller Watchdog Diamond House Site,5,50,CWDGH'LECUWDA,DH LECU Automation Stn,SV-BM-CWDG-03:LECU:WDA
-2100320,Controller Watchdog Diamond House Site,5,51,CWDGH'MODWDA,DH Modbus Automation Stn,SV-BM-CWDG-03:MOD:WDA
-2100320,Controller Watchdog Diamond House Site,5,52,CWDGH'RoofWDA,DH Roof Automation Stn,SV-BM-CWDG-03:ROOF:WDA
-2100320,Controller Watchdog Diamond House Site,5,55,CWDGH'DHWDA,DH Watchdog Automation Stn,SV-BM-CWDG-03:DH:WDA
 2101249,I03 Internal CL3,0,47,I03IP2C1'Inputs'ACPres,Ante Chamber Pressure,SV03I-BM-CL3-01:AC:P
 2101249,I03 Internal CL3,0,48,I03IP2C1'Inputs'AirDTemp,AHU Supply Temperature,SV03I-BM-IP2C-01:AHU:SUP:TEMP
 2101249,I03 Internal CL3,0,49,I03IP2C1'Inputs'EAVel,Extract Air Velocity,SV03I-BM-IP2C-01:EXT:AIR:VEL
@@ -8444,56 +8357,6 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2101341,J02 Internal,5,131,J02IP1C1'FC05'Demand'MainMod,J02 Fan Coil Unit 05 Maintenance Mode,SV02J-BM-FCU-05:MAINT:MODE
 2101341,J02 Internal,5,147,J02IP1C1'FC06'Demand'MainMod,J02 Fan Coil Unit 06 Maintenance Mode,SV02J-BM-FCU-06:MAINT:MODE
 2101341,J02 Internal,5,163,J02IP1C1'CTLWDG,Controller Watchdog,SV02J-BM-CTRL-01:WDG
-2101342,Controller Watchdog Beamline Site,5,93,CWDGB'B071IWDA,B07 Automation Stn P1 C1,SV-BM-CWDG-04:B07:P1C1:WDA
-2101342,Controller Watchdog Beamline Site,5,94,CWDGB'B072IWDA,B07 Automation Stn P1 C2,SV-BM-CWDG-04:B07:P2C1:WDA
-2101342,Controller Watchdog Beamline Site,5,95,CWDGB'B16IWDA,B16 Internal Automation Stn,SV-BM-CWDG-04:B16:WDA
-2101342,Controller Watchdog Beamline Site,5,96,CWDGB'B16PWDA,B16 PML Automation Stn,SV-BM-CWDG-04:B16:PML:WDA
-2101342,Controller Watchdog Beamline Site,5,97,CWDGB'B18IWDA,B18 Internal Automation Stn,SV-BM-CWDG-04:B18:WDA
-2101342,Controller Watchdog Beamline Site,5,98,CWDGB'B22BWDA,B22 Internal BDR Automation Stn,SV-BM-CWDG-04:B22:BDR:WDA
-2101342,Controller Watchdog Beamline Site,5,99,CWDGB'B22IWDA,B22 Internal Automation Stn,SV-BM-CWDG-04:B22:WDA
-2101342,Controller Watchdog Beamline Site,5,100,CWDGB'B23IWDA,B23 Internal Automation Stn,SV-BM-CWDG-04:B23:WDA
-2101342,Controller Watchdog Beamline Site,5,101,CWDGB'B241BWDA,B24 Automation Stn P1 C1,SV-BM-CWDG-04:B24:P1C1:WDA
-2101342,Controller Watchdog Beamline Site,5,102,CWDGB'B242BWDA,B24 Automation Stn P2 C1,SV-BM-CWDG-04:B24:P2C1:WDA
-2101342,Controller Watchdog Beamline Site,5,105,CWDGB'BLWDOrd,Beamline Watchdog Override,SV-BM-CWDG-04:BL:WDO
-2101342,Controller Watchdog Beamline Site,5,106,CWDGB'I022IWDA,I02 Automation Stn P2 C1,SV-BM-CWDG-04:I02:P2C1:WDA
-2101342,Controller Watchdog Beamline Site,5,107,CWDGB'I02IWDA,I02 Internal Automation Stn,SV-BM-CWDG-04:I02:WDA
-2101342,Controller Watchdog Beamline Site,5,108,CWDGB'I03IBWDA,I03 Internal CL3 Automation Stn,SV-BM-CWDG-04:I03:CL3:WDA
-2101342,Controller Watchdog Beamline Site,5,109,CWDGB'I03IWDA,I03 Internal Automation Stn,SV-BM-CWDG-04:I03:WDA
-2101342,Controller Watchdog Beamline Site,5,110,CWDGB'I04IWDA,I04 Internal Automation Stn,SV-BM-CWDG-04:I04:WDA
-2101342,Controller Watchdog Beamline Site,5,111,CWDGB'I04SWDA,I04.1 Internal Automation Stn,SV-BM-CWDG-04:J04:WDA
-2101342,Controller Watchdog Beamline Site,5,112,CWDGB'I05IWDA,I05 Internal Automation Stn,SV-BM-CWDG-04:I05:WDA
-2101342,Controller Watchdog Beamline Site,5,113,CWDGB'I06IWDA,I06 Internal Automation Stn,SV-BM-CWDG-04:I06:WDA
-2101342,Controller Watchdog Beamline Site,5,114,CWDGB'I06SWDA,I06 Laser Lab Automation Stn,SV-BM-CWDG-04:I06:LL:WDA
-2101342,Controller Watchdog Beamline Site,5,115,CWDGB'I07IWDA,I07 Internal Automation Stn,SV-BM-CWDG-04:I07:WDA
-2101342,Controller Watchdog Beamline Site,5,116,CWDGB'I08IWDA,I08 Internal Automation Stn,SV-BM-CWDG-04:I08:WDA
-2101342,Controller Watchdog Beamline Site,5,117,CWDGB'I08SWDA,I08 EC AHU4 Automation Stn,SV-BM-CWDG-04:I08:AHU4:WDA
-2101342,Controller Watchdog Beamline Site,5,118,CWDGB'I09IWDA,I09 Internal Automation Stn,SV-BM-CWDG-04:I09:WDA
-2101342,Controller Watchdog Beamline Site,5,119,CWDGB'I10IWDA,I10 Internal Automation Stn,SV-BM-CWDG-04:I10:WDA
-2101342,Controller Watchdog Beamline Site,5,120,CWDGB'I11IWDA,I11 Internal Automation Stn,SV-BM-CWDG-04:I11:WDA
-2101342,Controller Watchdog Beamline Site,5,121,CWDGB'I12EWDA,I12 External Automation Stn,SV-BM-CWDG-04:I22:EX:WDA
-2101342,Controller Watchdog Beamline Site,5,122,CWDGB'I12IWDA,I12 Internal Automation Stn,SV-BM-CWDG-04:I12:WDA
-2101342,Controller Watchdog Beamline Site,5,123,CWDGB'I12VWDA,I12 Vent AHU Automation Stn,SV-BM-CWDG-04:I12:VENT:WDA
-2101342,Controller Watchdog Beamline Site,5,124,CWDGB'I13ECWDA,I13 External CS FCU Auto Stn,SV-BM-CWDG-04:I13:EX:CS:WDA
-2101342,Controller Watchdog Beamline Site,5,125,CWDGB'I13EFWDA,I13 External FCU Automation Stn,SV-BM-CWDG-04:I13:EX:FCU:WDA
-2101342,Controller Watchdog Beamline Site,5,126,CWDGB'I13EWDA,I13 External GL74 75 Auto Stn,SV-BM-CWDG-04:I13:EX:WDA
-2101342,Controller Watchdog Beamline Site,5,127,CWDGB'I13FBWDA,I13 Ext. Fume Automation Stn,SV-BM-CWDG-04:I13:EX:FUME:WDA
-2101342,Controller Watchdog Beamline Site,5,128,CWDGB'I13IWDA,I13 Internal Automation Stn,SV-BM-CWDG-04:I13:WDA
-2101342,Controller Watchdog Beamline Site,5,130,CWDGB'I14IBWDA,I14 Internal Automation Stn,SV-BM-CWDG-04:I14:WDA
-2101342,Controller Watchdog Beamline Site,5,131,CWDGB'I15IWDA,I15 Internal Automation Stn,SV-BM-CWDG-04:I15:WDA
-2101342,Controller Watchdog Beamline Site,5,132,CWDGB'I16IWDA,I16 Internal Automation Stn,SV-BM-CWDG-04:I16:WDA
-2101342,Controller Watchdog Beamline Site,5,133,CWDGB'I18IWDA,I18 Internal Automation Stn,SV-BM-CWDG-04:I18:WDA
-2101342,Controller Watchdog Beamline Site,5,134,CWDGB'I19IWDA,I19 Internal Automation Stn,SV-BM-CWDG-04:I19:WDA
-2101342,Controller Watchdog Beamline Site,5,135,CWDGB'I20IWDA,I20 Internal Automation Stn,SV-BM-CWDG-04:I20:WDA
-2101342,Controller Watchdog Beamline Site,5,136,CWDGB'I21IWDA,I21 Internal Automation Stn,SV-BM-CWDG-04:I21:WDA
-2101342,Controller Watchdog Beamline Site,5,137,CWDGB'I22IWDA,I22 Internal Automation Stn,SV-BM-CWDG-04:I22:WDA
-2101342,Controller Watchdog Beamline Site,5,138,CWDGB'I23IWDA,I23 Internal Automation Stn,SV-BM-CWDG-04:I23:WDA
-2101342,Controller Watchdog Beamline Site,5,139,CWDGB'I24IWDA,I24 Internal Automation Stn,SV-BM-CWDG-04:I24:WDA
-2101342,Controller Watchdog Beamline Site,5,140,CWDGB'BLWDA,Beamline Automation Stn P1 C2,SV-BM-CWDG-04:BL:WDA
-2101342,Controller Watchdog Beamline Site,5,141,CWDGB'J02IWDA,J02I Automation Stn,SV-BM-CWDG-04:J02:WDA
-2101342,Controller Watchdog Beamline Site,5,142,CWDGB'B22WDA,B22 AHU 03 Automation Stn,SV-BM-CWDG-04:B22:AHU3:WDA
-2101342,Controller Watchdog Beamline Site,5,143,CWDGB'I211EWDA,I21E Automation Stn P1 C1,SV-BM-CWDG-04:I22:P1C1:WDA
-2101342,Controller Watchdog Beamline Site,5,144,CWDGB'I212EWDA,I21E Automation Stn P1 C2,SV-BM-CWDG-04:I22:P1C2:WDA
-2101342,Controller Watchdog Beamline Site,5,145,CWDGB'K11WDA,K11 Automation Stn,SV-BM-CWDG-04:K11:WDA
 2101350,B22 AHU 03,0,18,B22IP3C1'AHU03'Inputs'RAT1,B22 EC AHU 03 Room Air Temperature 1,SV22B-BM-AHU-03:EC:TEMP1
 2101350,B22 AHU 03,0,19,B22IP3C1'AHU03'Inputs'RAT2,B22 EC AHU 03 Room Air Temperature 2,SV22B-BM-AHU-03:EC:TEMP2
 2101350,B22 AHU 03,0,20,B22IP3C1'AHU03'Inputs'SAP,B22 AHU 03 Supply Air Pressure,SV22B-BM-AHU-03:SUP:P
@@ -8963,16 +8826,6 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2102339,Zone 1&2 Offices,5,96,Zn0102'Zone1'10801'Enable,Enable,SV-BM-ZONE-01:108:ENABLE
 2102339,Zone 1&2 Offices,5,127,Zn0102'Zone2'12901'Enable,Enable,SV-BM-ZONE-02:129:ENABLE
 2102339,Zone 1&2 Offices,5,136,Zn0102'Zone2'13301'Enable,Enable,SV-BM-ZONE-02:133:ENABLE
-2102370,Controller Watchdog SB Offices Site,5,57,CWDGSBO'AHUWDA,AHU 1199 Automation Stn,SV-BM-CWDG-05:AHU:WDA
-2102370,Controller Watchdog SB Offices Site,5,59,CWDGSBO'ChWDA,CWS Pumps Automation Stn,SV-BM-CWDG-05:CWS:WDA
-2102370,Controller Watchdog SB Offices Site,5,60,CWDGSBO'SBODOrd,SB Offices Watchdog Override,SV-BM-CWDG-05:SBO:WDO
-2102370,Controller Watchdog SB Offices Site,5,62,CWDGSBO'Z1112WDA,Zone 11-12 Automation Stn,SV-BM-CWDG-05:Z11:Z12:WDA
-2102370,Controller Watchdog SB Offices Site,5,63,CWDGSBO'Z12WDA,Zone 1-2 Automation Stn,SV-BM-CWDG-05:Z1:Z2:WDA
-2102370,Controller Watchdog SB Offices Site,5,64,CWDGSBO'Z45WDA,Zone 4-5 Automation Stn,SV-BM-CWDG-05:Z4:Z5:WDA
-2102370,Controller Watchdog SB Offices Site,5,65,CWDGSBO'Z67WDA,Zone 6-7 Automation Stn,SV-BM-CWDG-05:Z6:Z7:WDA
-2102370,Controller Watchdog SB Offices Site,5,66,CWDGSBO'Z78WDA,Zone 7-8 Automation Stn,SV-BM-CWDG-05:Z7:Z8:WDA
-2102370,Controller Watchdog SB Offices Site,5,67,CWDGSBO'Z910WDA,Zone 9-10 Automation Stn,SV-BM-CWDG-05:Z9:Z10:WDA
-2102370,Controller Watchdog SB Offices Site,5,68,CWDGSBO'SBOWDA,CWDGSBO Automation Station,SV-BM-CWDG-05:SBO:WDA
 2103327,Lab 07 AHU,0,16,L07P1C1'AHU'Inputs'EAT,Lab 07 AHU Extract Air Temperature,SV-BM-LAB-07:EXT:AIR:TEMP
 2103327,Lab 07 AHU,0,17,L07P1C1'AHU'Inputs'OAT,Lab 07 AHU Outside Air Temperature,SV-BM-LAB-07:OUT:AIR:TEMP
 2103327,Lab 07 AHU,0,18,L07P1C1'AHU'Inputs'QAX3111'AHUOvTC,Lab 07 AHU Overide Temperature Control,SV-BM-LAB-07:OVERRIDE:TEMP:CTRL
@@ -9261,28 +9114,6 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2103384,Lab 12 AHU,4,17,L12P1C1'AHU'Outputs'SFE,Lab 12 AHU Supply Fan Enable,SV-BM-LAB-12:SUP:FAN:ENABLE
 2103384,Lab 12 AHU,5,62,L12P1C1'AHU'FanCtrl'SF,Lab 12 AHU Supply Fan Failed,SV-BM-LAB-12:SUP:FAN:FAIL
 2103384,Lab 12 AHU,5,66,L12P1C1'CTLWDG,Controller Watchdog,SV-BM-LAB-12:CTRL:WDG
-2103393,Controller Watchdog Ground Floor Labs Site,5,47,CWDGL'GFLDOrd,Gnd Flr Labs Watchdog Override,SV-BM-CWDG-06:GFLAB:WDO
-2103393,Controller Watchdog Ground Floor Labs Site,5,49,CWDGL'L11WDA,Lab 11 Automation Stn,SV-BM-CWDG-06:LAB11:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,50,CWDGL'L12WDA,Lab 12 Automation Stn,SV-BM-CWDG-06:LAB12:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,51,CWDGL'L14WDA,Lab 14 Automation Stn,SV-BM-CWDG-06:LAB14:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,52,CWDGL'L30WDA,Lab 30 Automation Stn,SV-BM-CWDG-06:LAB30:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,53,CWDGL'L35WDA,Lab 35 Automation Stn,SV-BM-CWDG-06:LAB35:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,54,CWDGL'L36WDA,Lab 36 Automation Stn,SV-BM-CWDG-06:LAB36:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,55,CWDGL'L44WDA,Lab 44 Automation Stn,SV-BM-CWDG-06:LAB44:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,56,CWDGL'L60WDA,Lab 60 Automation Stn,SV-BM-CWDG-06:LAB60:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,57,CWDGL'L79WDA,Lab 79 Automation Stn,SV-BM-CWDG-06:LAB79:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,58,CWDGL'GFLWDA,GFL Automation Stn,SV-BM-CWDG-06:GFLAB:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,64,CWDGL'L51WDA,Lab 51 Automation Stn,SV-BM-CWDG-06:LAB51:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,65,CWDGL'L45WDA1,Lab 45 Automation Stn,SV-BM-CWDG-06:LAB45:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,66,CWDGL'L50WDA1,Lab 50 Automation Stn,SV-BM-CWDG-06:LAB50:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,67,CWDGL'L22WDA,Lab 22 Automation Stn,SV-BM-CWDG-06:LAB22:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,68,CWDGL'L07WDA,Lab 07 Automation Stn,SV-BM-CWDG-06:LAB07:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,69,CWDGL'L18WDA,Lab 18 Automation Stn,SV-BM-CWDG-06:LAB18:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,70,CWDGL'L19WDA,Lab 19 Automation Stn,SV-BM-CWDG-06:LAB19:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,71,CWDGL'L20WDA,Lab 20 Automation Stn,SV-BM-CWDG-06:LAB20:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,72,CWDGL'L21WDA,Lab 21 Automation Stn,SV-BM-CWDG-06:LAB21:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,74,CWDGL'L37WDA,Lab 37 Automation Stn,SV-BM-CWDG-06:LAB37:WDA
-2103393,Controller Watchdog Ground Floor Labs Site,5,75,CWDGL'L2829WDA,Lab 28 & 29 Automation Stn,SV-BM-CWDG-06:LAB28:29:WDA
 2103395,Lab 18 AHU,0,16,L18P1C1'AHU'Inputs'EAT,Lab 18 AHU Extract Air Temperature,SV-BM-LAB-18:EXT:AIR:TEMP
 2103395,Lab 18 AHU,0,17,L18P1C1'AHU'Inputs'IAT,Lab 18 AHU Intake Air Temperature,SV-BM-LAB-18:IN:AIR:TEMP
 2103395,Lab 18 AHU,0,18,L18P1C1'AHU'Inputs'QAX3111'AHUOvTC,Lab 18 AHU Overide Temperature Control,SV-BM-LAB-18:OVERRIDE:TEMP:CTRL
@@ -11593,23 +11424,6 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2104411,I14 External EMF MCP 11,4,23,I14EPBC2'LTHWP0304'Outputs'P4E,I14E LTHW Stabilised CT Pump 04 Inverter Enable,SV14I-BM-EPBC-02:LTHW:P04:INV:ENABLE
 2104411,I14 External EMF MCP 11,4,24,I14EPBC2'UH03'Outputs'HtrE,I14E Wet Plant Room Unit Heater 03 Enable,SV14I-BM-EPBC-02:WET:HEAT3:ENABLE
 2104411,I14 External EMF MCP 11,4,25,I14EPBC2'UH04'Outputs'HtrE,I14E Wet Plant Room Unit Heater 04 Enable,SV14I-BM-EPBC-02:WET:HEAT4:ENABLE
-2104411,I14 External EMF MCP 11,5,17,CWDGB'I14E10WDA,I14 External MCP10 Automation Stn,SV14I-BM-CWDG-01:EX:MCP10:WDA
-2104411,I14 External EMF MCP 11,5,18,CWDGB'I14E12WDA,I14 External MCP12 Automation Stn,SV14I-BM-CWDG-01:EX:MCP12:WDA
-2104411,I14 External EMF MCP 11,5,19,CWDGB'I14E1WDA,I14 External MCP1 Automation Stn,SV14I-BM-CWDG-01:EX:MCP1:WDA
-2104411,I14 External EMF MCP 11,5,20,CWDGB'I14E2WDA,I14 External MCP2 Automation Stn,SV14I-BM-CWDG-01:EX:MCP2:WDA
-2104411,I14 External EMF MCP 11,5,21,CWDGB'I14E3WDA,I14 External MCP3 Automation Stn,SV14I-BM-CWDG-01:EX:MCP3:WDA
-2104411,I14 External EMF MCP 11,5,22,CWDGB'I14E4WDA,I14 External MCP4 Automation Stn,SV14I-BM-CWDG-01:EX:MCP4:WDA
-2104411,I14 External EMF MCP 11,5,23,CWDGB'I14E5WDA,I14 External MCP5 Automation Stn,SV14I-BM-CWDG-01:EX:MCP5:WDA
-2104411,I14 External EMF MCP 11,5,24,CWDGB'I14E6WDA,I14 External MCP6 Automation Stn,SV14I-BM-CWDG-01:EX:MCP6:WDA
-2104411,I14 External EMF MCP 11,5,25,CWDGB'I14E7WDA,I14 External MCP7 Automation Stn,SV14I-BM-CWDG-01:EX:MCP7:WDA
-2104411,I14 External EMF MCP 11,5,26,CWDGB'I14E81WDA,I14 External MCP8 C1 Automation Stn,SV14I-BM-CWDG-01:EX:MCP8C1:WDA
-2104411,I14 External EMF MCP 11,5,27,CWDGB'I14E82WDA,I14 External MCP8 C2 Automation Stn,SV14I-BM-CWDG-01:EX:MCP8C2:WDA
-2104411,I14 External EMF MCP 11,5,28,CWDGB'I14E9WDA,I14 External MCP9 Automation Stn,SV14I-BM-CWDG-01:EX:MCP9:WDA
-2104411,I14 External EMF MCP 11,5,29,CWDGB'I14EB1WDA,I14 External MCP11 C1 Automation Stn,SV14I-BM-CWDG-01:EX:MCP11C1:WDA
-2104411,I14 External EMF MCP 11,5,30,CWDGB'I14EB2WDA,I14 External MCP11 C2 Automation Stn,SV14I-BM-CWDG-01:EX:MCP11C2:WDA
-2104411,I14 External EMF MCP 11,5,31,CWDGB'I14EEMWDA,I14 External Electrical Meters Automation Stn,SV14I-BM-CWDG-01:EX:MET:WDA
-2104411,I14 External EMF MCP 11,5,32,CWDGB'I14EFKWDA,I14 External First Floor KNX Automation Stn,SV14I-BM-CWDG-01:EX:FFKNX:WDA
-2104411,I14 External EMF MCP 11,5,33,CWDGB'I14EGKWDA,I14 External Ground Floor KNX Automation Stn,SV14I-BM-CWDG-01:EX:GFKNX:WDA
 2104411,I14 External EMF MCP 11,5,35,CWDGB'I14EWDOrd,I14 External Watchdog Override,SV14I-BM-CWDG-01:EX:WDO
 2104411,I14 External EMF MCP 11,5,38,I14EPBC2'LTHWBlrs'BlrCtrl'LTHWBCo,I14E LTHW Boilers Changeover,SV14I-BM-EPBC-02:LTHW:BLRS:CHANGE
 2104411,I14 External EMF MCP 11,5,39,I14EPBC2'LTHWP0102'PumpCtrl'LTHWPCo,I14E LTHW AHU Pumps 01 & 02 Changeover,SV14I-BM-EPBC-02:LTHW:P01:P02:CHANGE
@@ -11618,8 +11432,6 @@ Device,Device description , type , inst ,Object BACnet name ,Object description,
 2104411,I14 External EMF MCP 11,5,42,I14EPBC2'LTHWP0304'PumpCtrl'LTHWPCo,I14E LTHW Stabilised CT Pumps 03 & 04 Changeover,SV14I-BM-EPBC-02:LTHW:P03:P04:CHANGE
 2104411,I14 External EMF MCP 11,5,43,I14EPBC2'LTHWP0304'PumpCtrl'P3Alm,I14E LTHW Stabilised CT Pump 03 Flow Alarm,SV14I-BM-EPBC-02:LTHW:P03:FLOW:ALARM
 2104411,I14 External EMF MCP 11,5,44,I14EPBC2'LTHWP0304'PumpCtrl'P4Alm,I14E LTHW Stabilised CT Pump 04 Flow Alarm,SV14I-BM-EPBC-02:LTHW:P04:FLOW:ALARM
-2104411,I14 External EMF MCP 11,5,55,CWDGB'I14E13WDA,I14 External MCP13 Automation Stn,SV14I-BM-CWDG-01:EX:MCP13:WDA
-2104411,I14 External EMF MCP 11,5,56,CWDGB'I14ECKWDA,I14 External C&S KNX Automation Stn,SV14I-BM-CWDG-01:EX:CSKNX:WDA
 2104412,I14 External EMF MCP 12,0,104,I14EPCC1'CHWP1718'Inputs'CHWFT,I14E CHW Pumps 17 & 18 Secondary Flow Temperature,SV14I-BM-EPCC-01:CHW:P17:P18:FLOW:TEMP
 2104412,I14 External EMF MCP 12,0,105,I14EPCC1'CHWP1718'Inputs'CHWPT,I14E CHW Pumps 17 & 18 Pressure Sensor,SV14I-BM-EPCC-01:CHW:P17:P18:P
 2104412,I14 External EMF MCP 12,0,106,I14EPCC1'CHWP1718'Inputs'CHWRT,I14E CHW Pumps 17 & 18 Secondary Return Temperature,SV14I-BM-EPCC-01:CHW:P17:P18:RET:TEMP
