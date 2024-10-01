@@ -351,8 +351,20 @@ Device,Device description,type,inst,Object BACnet name,Object description,EPICS 
 85101,Solar Panel Interface 01,0,119,Synchrotron'Roof'PVsQ(1)'Inv(3)'Op_State,Operating State Raw,SV-BM-SRPV-01:INV3:OPSTATE
 85101,Solar Panel Interface 01,0,139,Synchrotron'Roof'PVsQ(1)'Inv(5)'Op_State,Operating State Raw,SV-BM-SRPV-01:INV5:OPSTATE
 85101,Solar Panel Interface 01,0,159,Synchrotron'Roof'PVsQ(1)'Inv(4)'Op_State,Operating State Raw,SV-BM-SRPV-01:INV4:OPSTATE
-85101,Solar Panel Interface 01,0,184,Synchrotron'Roof'PVsQ(1)'Meters'Inv1'kW,Instantaneous Power,SV-BM-SRPV-01:METERS:INV1:KW
-85101,Solar Panel Interface 01,0,192,Synchrotron'Roof'PVsQ(1)'Meters'Inv7'kW,Instantaneous Power,SV-BM-SRPV-01:METERS:INV7:KW
+85101,Solar Panel Interface 01,0,177,Synchrotron'Roof'PVsQ(1)'Meters'Inv1'L1Amps,Inv 1 Line 1 Current,SV-BM-SRPV-01:METERS:INV1:L1AMPS
+85101,Solar Panel Interface 01,0,179,Synchrotron'Roof'PVsQ(1)'Meters'Inv1'L2Amps,Inv 1 Line 2 Current,SV-BM-SRPV-01:METERS:INV1:L2AMPS
+85101,Solar Panel Interface 01,0,180,Synchrotron'Roof'PVsQ(1)'Meters'Inv1'L3Amps,Inv 1 Line 3 Current,SV-BM-SRPV-01:METERS:INV1:L3AMPS
+85101,Solar Panel Interface 01,0,181,Synchrotron'Roof'PVsQ(1)'Meters'Inv1'L1Volts,Inv 1 Line 1 Voltage,SV-BM-SRPV-01:METERS:INV1:L1VOLTS
+85101,Solar Panel Interface 01,0,182,Synchrotron'Roof'PVsQ(1)'Meters'Inv1'L2Volts,Inv 1 Line 2 Voltage,SV-BM-SRPV-01:METERS:INV1:L2VOLTS
+85101,Solar Panel Interface 01,0,183,Synchrotron'Roof'PVsQ(1)'Meters'Inv1'L3Volts,Inv 1 Line 3 Voltage,SV-BM-SRPV-01:METERS:INV1:L3VOLTS
+85101,Solar Panel Interface 01,0,184,Synchrotron'Roof'PVsQ(1)'Meters'Inv1'kW,Inv 1 Instantaneous Power,SV-BM-SRPV-01:METERS:INV1:KW
+85101,Solar Panel Interface 01,0,186,Synchrotron'Roof'PVsQ(1)'Meters'Inv7'L1Amps,Inv 7 Line 1 Current,SV-BM-SRPV-01:METERS:INV7:L1AMPS
+85101,Solar Panel Interface 01,0,187,Synchrotron'Roof'PVsQ(1)'Meters'Inv7'L2Amps,Inv 7 Line 2 Current,SV-BM-SRPV-01:METERS:INV7:L2AMPS
+85101,Solar Panel Interface 01,0,188,Synchrotron'Roof'PVsQ(1)'Meters'Inv7'L3Amps,Inv 7 Line 3 Current,SV-BM-SRPV-01:METERS:INV7:L3AMPS
+85101,Solar Panel Interface 01,0,189,Synchrotron'Roof'PVsQ(1)'Meters'Inv7'L1Volts,Inv 7 Line 1 Voltage,SV-BM-SRPV-01:METERS:INV7:L1VOLTS
+85101,Solar Panel Interface 01,0,190,Synchrotron'Roof'PVsQ(1)'Meters'Inv7'L2Volts,Inv 7 Line 2 Voltage,SV-BM-SRPV-01:METERS:INV7:L2VOLTS
+85101,Solar Panel Interface 01,0,191,Synchrotron'Roof'PVsQ(1)'Meters'Inv7'L3Volts,Inv 7 Line 3 Voltage,SV-BM-SRPV-01:METERS:INV7:L3VOLTS
+85101,Solar Panel Interface 01,0,192,Synchrotron'Roof'PVsQ(1)'Meters'Inv7'kW,Inv 7 Instantaneous Power,SV-BM-SRPV-01:METERS:INV7:KW
 85101,Solar Panel Interface 01,2,149,Synchrotron'Roof'PVsQ(1)'Inv(1)'L3Amps,Line 3 Current (Scaled),SV-BM-SRPV-01:INV1:L3AMPS
 85101,Solar Panel Interface 01,2,150,Synchrotron'Roof'PVsQ(1)'Inv(1)'L1Amps,Line 1 Current (Scaled),SV-BM-SRPV-01:INV1:L1AMPS
 85101,Solar Panel Interface 01,2,151,Synchrotron'Roof'PVsQ(1)'Inv(1)'L2Amps,Line 2 Current (Scaled),SV-BM-SRPV-01:INV1:L2AMPS
@@ -443,88 +455,85 @@ Device,Device description,type,inst,Object BACnet name,Object description,EPICS 
 85101,Solar Panel Interface 01,2,357,Synchrotron'Roof'PVsQ(1)'Inv(8)'Frequency,Frequency (Scaled),SV-BM-SRPV-01:INV8:FREQUENCY
 85101,Solar Panel Interface 01,2,358,Synchrotron'Roof'PVsQ(1)'TotPwrQ1,Total Power for Quadrant 1 (Calc),SV-BM-SRPV-01:TOTPWRQ1
 85101,Solar Panel Interface 01,2,360,Synchrotron'Roof'PVsQ(1)'TotEnergyQ1,Total Energy for Quadrant 1 (Calc),SV-BM-SRPV-01:TOTENERGYQ1
-85102,Solar Panel Interface 02,0,18,Synchrotron'Roof'PVsQ(2)'Inv(10)'OpState,Operating State Raw,SV-BM-SRPV-02:INV10:OPSTATE
-85102,Solar Panel Interface 02,0,75,Synchrotron'Roof'PVsQ(2)'Inv(14)'OpState,Operating State Raw,SV-BM-SRPV-02:INV14:OPSTATE
-85102,Solar Panel Interface 02,0,99,Synchrotron'Roof'PVsQ(2)'Inv(9)'Op_State,Operating State Raw,SV-BM-SRPV-02:INV9:OPSTATE
-85102,Solar Panel Interface 02,0,119,Synchrotron'Roof'PVsQ(2)'Inv(11)'Op_State,Operating State Raw,SV-BM-SRPV-02:INV11:OPSTATE
-85102,Solar Panel Interface 02,0,139,Synchrotron'Roof'PVsQ(2)'Inv(13)'OpState,Operating State Raw,SV-BM-SRPV-02:INV13:OPSTATE
-85102,Solar Panel Interface 02,0,159,Synchrotron'Roof'PVsQ(2)'Inv(12)'Op_State,Operating State Raw,SV-BM-SRPV-02:INV12:OPSTATE
-85102,Solar Panel Interface 02,2,149,Synchrotron'Roof'PVsQ(2)'Inv(9)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-02:INV9:L3AMPS
-85102,Solar Panel Interface 02,2,150,Synchrotron'Roof'PVsQ(2)'Inv(9)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-02:INV9:L1AMPS
-85102,Solar Panel Interface 02,2,151,Synchrotron'Roof'PVsQ(2)'Inv(9)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-02:INV9:L2AMPS
-85102,Solar Panel Interface 02,2,152,Synchrotron'Roof'PVsQ(2)'Inv(9)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-02:INV9:LINE1V
-85102,Solar Panel Interface 02,2,153,Synchrotron'Roof'PVsQ(2)'Inv(9)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-02:INV9:LINE3V
-85102,Solar Panel Interface 02,2,154,Synchrotron'Roof'PVsQ(2)'Inv(9)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-02:INV9:LINE2V
-85102,Solar Panel Interface 02,2,226,Synchrotron'Roof'PVsQ(2)'Inv(9)'TotalKWh,Total Energy (Scaled),SV-BM-SRPV-02:INV9:TOTALKWH
-85102,Solar Panel Interface 02,2,227,Synchrotron'Roof'PVsQ(2)'Inv(9)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-02:INV9:INSTPOWER
-85102,Solar Panel Interface 02,2,228,Synchrotron'Roof'PVsQ(2)'Inv(9)'VA,Apparent Power (Scaled),SV-BM-SRPV-02:INV9:VA
-85102,Solar Panel Interface 02,2,229,Synchrotron'Roof'PVsQ(2)'Inv(9)'VAR,Reactive Power (Scaled),SV-BM-SRPV-02:INV9:VAR
-85102,Solar Panel Interface 02,2,230,Synchrotron'Roof'PVsQ(2)'Inv(9)'Hz,Frequency (Scaled),SV-BM-SRPV-02:INV9:HZ
-85102,Solar Panel Interface 02,2,259,Synchrotron'Roof'PVsQ(2)'Inv(10)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-02:INV10:L3AMPS
-85102,Solar Panel Interface 02,2,260,Synchrotron'Roof'PVsQ(2)'Inv(10)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-02:INV10:L1AMPS
-85102,Solar Panel Interface 02,2,261,Synchrotron'Roof'PVsQ(2)'Inv(10)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-02:INV10:L2AMPS
-85102,Solar Panel Interface 02,2,262,Synchrotron'Roof'PVsQ(2)'Inv(10)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-02:INV10:LINE1V
-85102,Solar Panel Interface 02,2,263,Synchrotron'Roof'PVsQ(2)'Inv(10)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-02:INV10:LINE3V
-85102,Solar Panel Interface 02,2,264,Synchrotron'Roof'PVsQ(2)'Inv(10)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-02:INV10:LINE2V
-85102,Solar Panel Interface 02,2,265,Synchrotron'Roof'PVsQ(2)'Inv(10)'TotalKWh,Total Energy (Scaled),SV-BM-SRPV-02:INV10:TOTALKWH
-85102,Solar Panel Interface 02,2,266,Synchrotron'Roof'PVsQ(2)'Inv(10)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-02:INV10:INSTPOWER
-85102,Solar Panel Interface 02,2,267,Synchrotron'Roof'PVsQ(2)'Inv(10)'VA,Apparent Power (Scaled),SV-BM-SRPV-02:INV10:VA
-85102,Solar Panel Interface 02,2,268,Synchrotron'Roof'PVsQ(2)'Inv(10)'VAR,Reactive Power (Scaled),SV-BM-SRPV-02:INV10:VAR
-85102,Solar Panel Interface 02,2,269,Synchrotron'Roof'PVsQ(2)'Inv(10)'Hz,Frequency (Scaled),SV-BM-SRPV-02:INV10:HZ
-85102,Solar Panel Interface 02,2,270,Synchrotron'Roof'PVsQ(2)'Inv(11)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-02:INV11:L3AMPS
-85102,Solar Panel Interface 02,2,271,Synchrotron'Roof'PVsQ(2)'Inv(11)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-02:INV11:L1AMPS
-85102,Solar Panel Interface 02,2,272,Synchrotron'Roof'PVsQ(2)'Inv(11)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-02:INV11:L2AMPS
-85102,Solar Panel Interface 02,2,273,Synchrotron'Roof'PVsQ(2)'Inv(11)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-02:INV11:LINE1V
-85102,Solar Panel Interface 02,2,274,Synchrotron'Roof'PVsQ(2)'Inv(11)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-02:INV11:LINE3V
-85102,Solar Panel Interface 02,2,275,Synchrotron'Roof'PVsQ(2)'Inv(11)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-02:INV11:LINE2V
-85102,Solar Panel Interface 02,2,276,Synchrotron'Roof'PVsQ(2)'Inv(11)'TotalKWh,Total Energy (Scaled),SV-BM-SRPV-02:INV11:TOTALKWH
-85102,Solar Panel Interface 02,2,277,Synchrotron'Roof'PVsQ(2)'Inv(11)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-02:INV11:INSTPOWER
-85102,Solar Panel Interface 02,2,278,Synchrotron'Roof'PVsQ(2)'Inv(11)'VA,Apparent Power (Scaled),SV-BM-SRPV-02:INV11:VA
-85102,Solar Panel Interface 02,2,279,Synchrotron'Roof'PVsQ(2)'Inv(11)'VAR,Reactive Power (Scaled),SV-BM-SRPV-02:INV11:VAR
-85102,Solar Panel Interface 02,2,280,Synchrotron'Roof'PVsQ(2)'Inv(11)'Hz,Frequency (Scaled),SV-BM-SRPV-02:INV11:HZ
-85102,Solar Panel Interface 02,2,281,Synchrotron'Roof'PVsQ(2)'Inv(12)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-02:INV12:L3AMPS
-85102,Solar Panel Interface 02,2,282,Synchrotron'Roof'PVsQ(2)'Inv(12)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-02:INV12:L1AMPS
-85102,Solar Panel Interface 02,2,283,Synchrotron'Roof'PVsQ(2)'Inv(12)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-02:INV12:L2AMPS
-85102,Solar Panel Interface 02,2,284,Synchrotron'Roof'PVsQ(2)'Inv(12)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-02:INV12:LINE1V
-85102,Solar Panel Interface 02,2,285,Synchrotron'Roof'PVsQ(2)'Inv(12)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-02:INV12:LINE3V
-85102,Solar Panel Interface 02,2,286,Synchrotron'Roof'PVsQ(2)'Inv(12)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-02:INV12:LINE2V
-85102,Solar Panel Interface 02,2,287,Synchrotron'Roof'PVsQ(2)'Inv(12)'TotalKWh,Total Energy (Scaled),SV-BM-SRPV-02:INV12:TOTALKWH
-85102,Solar Panel Interface 02,2,288,Synchrotron'Roof'PVsQ(2)'Inv(12)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-02:INV12:INSTPOWER
-85102,Solar Panel Interface 02,2,289,Synchrotron'Roof'PVsQ(2)'Inv(12)'VA,Apparent Power (Scaled),SV-BM-SRPV-02:INV12:VA
-85102,Solar Panel Interface 02,2,290,Synchrotron'Roof'PVsQ(2)'Inv(12)'VAR,Reactive Power (Scaled),SV-BM-SRPV-02:INV12:VAR
-85102,Solar Panel Interface 02,2,291,Synchrotron'Roof'PVsQ(2)'Inv(12)'Hz,Frequency (Scaled),SV-BM-SRPV-02:INV12:HZ
-85102,Solar Panel Interface 02,2,292,Synchrotron'Roof'PVsQ(2)'Inv(13)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-02:INV13:L3AMPS
-85102,Solar Panel Interface 02,2,293,Synchrotron'Roof'PVsQ(2)'Inv(13)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-02:INV13:L1AMPS
-85102,Solar Panel Interface 02,2,294,Synchrotron'Roof'PVsQ(2)'Inv(13)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-02:INV13:L2AMPS
-85102,Solar Panel Interface 02,2,295,Synchrotron'Roof'PVsQ(2)'Inv(13)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-02:INV13:LINE1V
-85102,Solar Panel Interface 02,2,296,Synchrotron'Roof'PVsQ(2)'Inv(13)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-02:INV13:LINE3V
-85102,Solar Panel Interface 02,2,297,Synchrotron'Roof'PVsQ(2)'Inv(13)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-02:INV13:LINE2V
-85102,Solar Panel Interface 02,2,298,Synchrotron'Roof'PVsQ(2)'Inv(13)'TotalKWh,Total Energy (Scaled),SV-BM-SRPV-02:INV13:TOTALKWH
-85102,Solar Panel Interface 02,2,299,Synchrotron'Roof'PVsQ(2)'Inv(13)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-02:INV13:INSTPOWER
-85102,Solar Panel Interface 02,2,300,Synchrotron'Roof'PVsQ(2)'Inv(13)'VA,Apparent Power (Scaled),SV-BM-SRPV-02:INV13:VA
-85102,Solar Panel Interface 02,2,301,Synchrotron'Roof'PVsQ(2)'Inv(13)'VAR,Reactive Power (Scaled),SV-BM-SRPV-02:INV13:VAR
-85102,Solar Panel Interface 02,2,302,Synchrotron'Roof'PVsQ(2)'Inv(13)'Hz,Frequency (Scaled),SV-BM-SRPV-02:INV13:HZ
-85102,Solar Panel Interface 02,2,325,Synchrotron'Roof'PVsQ(2)'Inv(14)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-02:INV14:L3AMPS
-85102,Solar Panel Interface 02,2,326,Synchrotron'Roof'PVsQ(2)'Inv(14)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-02:INV14:L1AMPS
-85102,Solar Panel Interface 02,2,327,Synchrotron'Roof'PVsQ(2)'Inv(14)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-02:INV14:L2AMPS
-85102,Solar Panel Interface 02,2,328,Synchrotron'Roof'PVsQ(2)'Inv(14)'Line1V,Line 1 Voltage (Scaled),SV-BM-SRPV-02:INV14:LINE1V
-85102,Solar Panel Interface 02,2,329,Synchrotron'Roof'PVsQ(2)'Inv(14)'Line3V,Line 3 Voltage (Scaled),SV-BM-SRPV-02:INV14:LINE3V
-85102,Solar Panel Interface 02,2,330,Synchrotron'Roof'PVsQ(2)'Inv(14)'Line2V,Line 2 Voltage (Scaled),SV-BM-SRPV-02:INV14:LINE2V
-85102,Solar Panel Interface 02,2,331,Synchrotron'Roof'PVsQ(2)'Inv(14)'TotalKWh,Total Energy (Scaled),SV-BM-SRPV-02:INV14:TOTALKWH
-85102,Solar Panel Interface 02,2,332,Synchrotron'Roof'PVsQ(2)'Inv(14)'InstPower,Instantaneous Power (Scaled),SV-BM-SRPV-02:INV14:INSTPOWER
-85102,Solar Panel Interface 02,2,333,Synchrotron'Roof'PVsQ(2)'Inv(14)'VA,Apparent Power (Scaled),SV-BM-SRPV-02:INV14:VA
-85102,Solar Panel Interface 02,2,334,Synchrotron'Roof'PVsQ(2)'Inv(14)'VAR,Reactive Power (Scaled),SV-BM-SRPV-02:INV14:VAR
-85102,Solar Panel Interface 02,2,335,Synchrotron'Roof'PVsQ(2)'Inv(14)'Hz,Frequency (Scaled),SV-BM-SRPV-02:INV14:HZ
-85102,Solar Panel Interface 02,2,358,Synchrotron'Roof'PVsQ(2)'TotMWh,Total Energy for Quadrant 2 (Calc),SV-BM-SRPV-02:TOTMWH
-85102,Solar Panel Interface 02,2,360,Synchrotron'Roof'PVsQ(2)'TotPwr(Q2),Total Power for Quadrant 2 (Calc),SV-BM-SRPV-02:TOTPWRQ2
+85102,Solar Panel Interface 02,0,18,Synchrotron'Roof'PVsQ(2)'Inv(10)'OpState,PVs Quadrant #2 - Solar Edge Inverter 10 - Operating State Raw,SV-BM-SRPV-02:INV10:OPSTATE
+85102,Solar Panel Interface 02,0,75,Synchrotron'Roof'PVsQ(2)'Inv(14)'OpState,PVs Quadrant #2 - Solar Edge Inverter 14 - Operating State Raw,SV-BM-SRPV-02:INV14:OPSTATE
+85102,Solar Panel Interface 02,0,99,Synchrotron'Roof'PVsQ(2)'Inv(9)'Op_State,PVs Quadrant #2 - Solar Edge Inverter 9 - Operating State Raw,SV-BM-SRPV-02:INV9:OPSTATE
+85102,Solar Panel Interface 02,0,119,Synchrotron'Roof'PVsQ(2)'Inv(11)'Op_State,PVs Quadrant #2 - Solar Edge Inverter 11 - Operating State Raw,SV-BM-SRPV-02:INV11:OPSTATE
+85102,Solar Panel Interface 02,0,139,Synchrotron'Roof'PVsQ(2)'Inv(13)'OpState,PVs Quadrant #2 - Solar Edge Inverter 13 - Operating State Raw,SV-BM-SRPV-02:INV13:OPSTATE
+85102,Solar Panel Interface 02,0,159,Synchrotron'Roof'PVsQ(2)'Inv(12)'Op_State,PVs Quadrant #2 - Solar Edge Inverter 12 - Operating State Raw,SV-BM-SRPV-02:INV12:OPSTATE
+85102,Solar Panel Interface 02,2,149,Synchrotron'Roof'PVsQ(2)'Inv(9)'L3Amps,PVs Quadrant #2 - Solar Edge Inverter 9 - Line Current 3 (Scaled),SV-BM-SRPV-02:INV9:L3AMPS
+85102,Solar Panel Interface 02,2,150,Synchrotron'Roof'PVsQ(2)'Inv(9)'L1Amps,PVs Quadrant #2 - Solar Edge Inverter 9 - Line Current 1 (Scaled),SV-BM-SRPV-02:INV9:L1AMPS
+85102,Solar Panel Interface 02,2,151,Synchrotron'Roof'PVsQ(2)'Inv(9)'L2Amps,PVs Quadrant #2 - Solar Edge Inverter 9 - Line Current 2 (Scaled),SV-BM-SRPV-02:INV9:L2AMPS
+85102,Solar Panel Interface 02,2,152,Synchrotron'Roof'PVsQ(2)'Inv(9)'Line1V,PVs Quadrant #2 - Solar Edge Inverter 9 - Line 1 Voltage (Scaled),SV-BM-SRPV-02:INV9:LINE1V
+85102,Solar Panel Interface 02,2,153,Synchrotron'Roof'PVsQ(2)'Inv(9)'Line3V,PVs Quadrant #2 - Solar Edge Inverter 9 - Line 3 Voltage (Scaled),SV-BM-SRPV-02:INV9:LINE3V
+85102,Solar Panel Interface 02,2,154,Synchrotron'Roof'PVsQ(2)'Inv(9)'Line2V,PVs Quadrant #2 - Solar Edge Inverter 9 - Line 2 Voltage (Scaled),SV-BM-SRPV-02:INV9:LINE2V
+85102,Solar Panel Interface 02,2,226,Synchrotron'Roof'PVsQ(2)'Inv(9)'TotalKWh,PVs Quadrant #2 - Solar Edge Inverter 9 - Total Energy (Scaled),SV-BM-SRPV-02:INV9:TOTALKWH
+85102,Solar Panel Interface 02,2,227,Synchrotron'Roof'PVsQ(2)'Inv(9)'InstPower,PVs Quadrant #2 - Solar Edge Inverter 9 - Instantaneous Power (Scaled),SV-BM-SRPV-02:INV9:INSTPOWER
+85102,Solar Panel Interface 02,2,228,Synchrotron'Roof'PVsQ(2)'Inv(9)'VA,PVs Quadrant #2 - Solar Edge Inverter 9 - Apparent Power (Scaled),SV-BM-SRPV-02:INV9:VA
+85102,Solar Panel Interface 02,2,229,Synchrotron'Roof'PVsQ(2)'Inv(9)'VAR,PVs Quadrant #2 - Solar Edge Inverter 9 - Reactive Power (Scaled),SV-BM-SRPV-02:INV9:VAR
+85102,Solar Panel Interface 02,2,230,Synchrotron'Roof'PVsQ(2)'Inv(9)'Hz,PVs Quadrant #2 - Solar Edge Inverter 9 - Frequency (Scaled),SV-BM-SRPV-02:INV9:HZ
+85102,Solar Panel Interface 02,2,259,Synchrotron'Roof'PVsQ(2)'Inv(10)'L3Amps,PVs Quadrant #2 - Solar Edge Inverter 10 - Line Current 3 (Scaled),SV-BM-SRPV-02:INV10:L3AMPS
+85102,Solar Panel Interface 02,2,260,Synchrotron'Roof'PVsQ(2)'Inv(10)'L1Amps,PVs Quadrant #2 - Solar Edge Inverter 10 - Line Current 1 (Scaled),SV-BM-SRPV-02:INV10:L1AMPS
+85102,Solar Panel Interface 02,2,261,Synchrotron'Roof'PVsQ(2)'Inv(10)'L2Amps,PVs Quadrant #2 - Solar Edge Inverter 10 - Line Current 2 (Scaled),SV-BM-SRPV-02:INV10:L2AMPS
+85102,Solar Panel Interface 02,2,262,Synchrotron'Roof'PVsQ(2)'Inv(10)'Line1V,PVs Quadrant #2 - Solar Edge Inverter 10 - Line 1 Voltage (Scaled),SV-BM-SRPV-02:INV10:LINE1V
+85102,Solar Panel Interface 02,2,263,Synchrotron'Roof'PVsQ(2)'Inv(10)'Line3V,PVs Quadrant #2 - Solar Edge Inverter 10 - Line 3 Voltage (Scaled),SV-BM-SRPV-02:INV10:LINE3V
+85102,Solar Panel Interface 02,2,264,Synchrotron'Roof'PVsQ(2)'Inv(10)'Line2V,PVs Quadrant #2 - Solar Edge Inverter 10 - Line 2 Voltage (Scaled),SV-BM-SRPV-02:INV10:LINE2V
+85102,Solar Panel Interface 02,2,265,Synchrotron'Roof'PVsQ(2)'Inv(10)'TotalKWh,PVs Quadrant #2 - Solar Edge Inverter 10 - Total Energy (Scaled),SV-BM-SRPV-02:INV10:TOTALKWH
+85102,Solar Panel Interface 02,2,266,Synchrotron'Roof'PVsQ(2)'Inv(10)'InstPower,PVs Quadrant #2 - Solar Edge Inverter 10 - Instantaneous Power (Scaled),SV-BM-SRPV-02:INV10:INSTPOWER
+85102,Solar Panel Interface 02,2,267,Synchrotron'Roof'PVsQ(2)'Inv(10)'VA,PVs Quadrant #2 - Solar Edge Inverter 10 - Apparent Power (Scaled),SV-BM-SRPV-02:INV10:VA
+85102,Solar Panel Interface 02,2,268,Synchrotron'Roof'PVsQ(2)'Inv(10)'VAR,PVs Quadrant #2 - Solar Edge Inverter 10 - Reactive Power (Scaled),SV-BM-SRPV-02:INV10:VAR
+85102,Solar Panel Interface 02,2,269,Synchrotron'Roof'PVsQ(2)'Inv(10)'Hz,PVs Quadrant #2 - Solar Edge Inverter 10 - Frequency (Scaled),SV-BM-SRPV-02:INV10:HZ
+85102,Solar Panel Interface 02,2,270,Synchrotron'Roof'PVsQ(2)'Inv(11)'L3Amps,PVs Quadrant #2 - Solar Edge Inverter 11 - Line Current 3 (Scaled),SV-BM-SRPV-02:INV11:L3AMPS
+85102,Solar Panel Interface 02,2,271,Synchrotron'Roof'PVsQ(2)'Inv(11)'L1Amps,PVs Quadrant #2 - Solar Edge Inverter 11 - Line Current 1 (Scaled),SV-BM-SRPV-02:INV11:L1AMPS
+85102,Solar Panel Interface 02,2,272,Synchrotron'Roof'PVsQ(2)'Inv(11)'L2Amps,PVs Quadrant #2 - Solar Edge Inverter 11 - Line Current 2 (Scaled),SV-BM-SRPV-02:INV11:L2AMPS
+85102,Solar Panel Interface 02,2,273,Synchrotron'Roof'PVsQ(2)'Inv(11)'Line1V,PVs Quadrant #2 - Solar Edge Inverter 11 - Line 1 Voltage (Scaled),SV-BM-SRPV-02:INV11:LINE1V
+85102,Solar Panel Interface 02,2,274,Synchrotron'Roof'PVsQ(2)'Inv(11)'Line3V,PVs Quadrant #2 - Solar Edge Inverter 11 - Line 3 Voltage (Scaled),SV-BM-SRPV-02:INV11:LINE3V
+85102,Solar Panel Interface 02,2,275,Synchrotron'Roof'PVsQ(2)'Inv(11)'Line2V,PVs Quadrant #2 - Solar Edge Inverter 11 - Line 2 Voltage (Scaled),SV-BM-SRPV-02:INV11:LINE2V
+85102,Solar Panel Interface 02,2,276,Synchrotron'Roof'PVsQ(2)'Inv(11)'TotalKWh,PVs Quadrant #2 - Solar Edge Inverter 11 - Total Energy (Scaled),SV-BM-SRPV-02:INV11:TOTALKWH
+85102,Solar Panel Interface 02,2,277,Synchrotron'Roof'PVsQ(2)'Inv(11)'InstPower,PVs Quadrant #2 - Solar Edge Inverter 11 - Instantaneous Power (Scaled),SV-BM-SRPV-02:INV11:INSTPOWER
+85102,Solar Panel Interface 02,2,278,Synchrotron'Roof'PVsQ(2)'Inv(11)'VA,PVs Quadrant #2 - Solar Edge Inverter 11 - Apparent Power (Scaled),SV-BM-SRPV-02:INV11:VA
+85102,Solar Panel Interface 02,2,279,Synchrotron'Roof'PVsQ(2)'Inv(11)'VAR,PVs Quadrant #2 - Solar Edge Inverter 11 - Reactive Power (Scaled),SV-BM-SRPV-02:INV11:VAR
+85102,Solar Panel Interface 02,2,280,Synchrotron'Roof'PVsQ(2)'Inv(11)'Hz,PVs Quadrant #2 - Solar Edge Inverter 11 - Frequency (Scaled),SV-BM-SRPV-02:INV11:HZ
+85102,Solar Panel Interface 02,2,281,Synchrotron'Roof'PVsQ(2)'Inv(12)'L3Amps,PVs Quadrant #2 - Solar Edge Inverter 12 - Line Current 3 (Scaled),SV-BM-SRPV-02:INV12:L3AMPS
+85102,Solar Panel Interface 02,2,282,Synchrotron'Roof'PVsQ(2)'Inv(12)'L1Amps,PVs Quadrant #2 - Solar Edge Inverter 12 - Line Current 1 (Scaled),SV-BM-SRPV-02:INV12:L1AMPS
+85102,Solar Panel Interface 02,2,283,Synchrotron'Roof'PVsQ(2)'Inv(12)'L2Amps,PVs Quadrant #2 - Solar Edge Inverter 12 - Line Current 2 (Scaled),SV-BM-SRPV-02:INV12:L2AMPS
+85102,Solar Panel Interface 02,2,284,Synchrotron'Roof'PVsQ(2)'Inv(12)'Line1V,PVs Quadrant #2 - Solar Edge Inverter 12 - Line 1 Voltage (Scaled),SV-BM-SRPV-02:INV12:LINE1V
+85102,Solar Panel Interface 02,2,285,Synchrotron'Roof'PVsQ(2)'Inv(12)'Line3V,PVs Quadrant #2 - Solar Edge Inverter 12 - Line 3 Voltage (Scaled),SV-BM-SRPV-02:INV12:LINE3V
+85102,Solar Panel Interface 02,2,286,Synchrotron'Roof'PVsQ(2)'Inv(12)'Line2V,PVs Quadrant #2 - Solar Edge Inverter 12 - Line 2 Voltage (Scaled),SV-BM-SRPV-02:INV12:LINE2V
+85102,Solar Panel Interface 02,2,287,Synchrotron'Roof'PVsQ(2)'Inv(12)'TotalKWh,PVs Quadrant #2 - Solar Edge Inverter 12 - Total Energy (Scaled),SV-BM-SRPV-02:INV12:TOTALKWH
+85102,Solar Panel Interface 02,2,288,Synchrotron'Roof'PVsQ(2)'Inv(12)'InstPower,PVs Quadrant #2 - Solar Edge Inverter 12 - Instantaneous Power (Scaled),SV-BM-SRPV-02:INV12:INSTPOWER
+85102,Solar Panel Interface 02,2,289,Synchrotron'Roof'PVsQ(2)'Inv(12)'VA,PVs Quadrant #2 - Solar Edge Inverter 12 - Apparent Power (Scaled),SV-BM-SRPV-02:INV12:VA
+85102,Solar Panel Interface 02,2,290,Synchrotron'Roof'PVsQ(2)'Inv(12)'VAR,PVs Quadrant #2 - Solar Edge Inverter 12 - Reactive Power (Scaled),SV-BM-SRPV-02:INV12:VAR
+85102,Solar Panel Interface 02,2,291,Synchrotron'Roof'PVsQ(2)'Inv(12)'Hz,PVs Quadrant #2 - Solar Edge Inverter 12 - Frequency (Scaled),SV-BM-SRPV-02:INV12:HZ
+85102,Solar Panel Interface 02,2,292,Synchrotron'Roof'PVsQ(2)'Inv(13)'L3Amps,PVs Quadrant #2 - Solar Edge Inverter 13 - Line Current 3 (Scaled),SV-BM-SRPV-02:INV13:L3AMPS
+85102,Solar Panel Interface 02,2,293,Synchrotron'Roof'PVsQ(2)'Inv(13)'L1Amps,PVs Quadrant #2 - Solar Edge Inverter 13 - Line Current 1 (Scaled),SV-BM-SRPV-02:INV13:L1AMPS
+85102,Solar Panel Interface 02,2,294,Synchrotron'Roof'PVsQ(2)'Inv(13)'L2Amps,PVs Quadrant #2 - Solar Edge Inverter 13 - Line Current 2 (Scaled),SV-BM-SRPV-02:INV13:L2AMPS
+85102,Solar Panel Interface 02,2,295,Synchrotron'Roof'PVsQ(2)'Inv(13)'Line1V,PVs Quadrant #2 - Solar Edge Inverter 13 - Line 1 Voltage (Scaled),SV-BM-SRPV-02:INV13:LINE1V
+85102,Solar Panel Interface 02,2,296,Synchrotron'Roof'PVsQ(2)'Inv(13)'Line3V,PVs Quadrant #2 - Solar Edge Inverter 13 - Line 3 Voltage (Scaled),SV-BM-SRPV-02:INV13:LINE3V
+85102,Solar Panel Interface 02,2,297,Synchrotron'Roof'PVsQ(2)'Inv(13)'Line2V,PVs Quadrant #2 - Solar Edge Inverter 13 - Line 2 Voltage (Scaled),SV-BM-SRPV-02:INV13:LINE2V
+85102,Solar Panel Interface 02,2,298,Synchrotron'Roof'PVsQ(2)'Inv(13)'TotalKWh,PVs Quadrant #2 - Solar Edge Inverter 13 - Total Energy (Scaled),SV-BM-SRPV-02:INV13:TOTALKWH
+85102,Solar Panel Interface 02,2,299,Synchrotron'Roof'PVsQ(2)'Inv(13)'InstPower,PVs Quadrant #2 - Solar Edge Inverter 13 - Instantaneous Power (Scaled),SV-BM-SRPV-02:INV13:INSTPOWER
+85102,Solar Panel Interface 02,2,300,Synchrotron'Roof'PVsQ(2)'Inv(13)'VA,PVs Quadrant #2 - Solar Edge Inverter 13 - Apparent Power (Scaled),SV-BM-SRPV-02:INV13:VA
+85102,Solar Panel Interface 02,2,301,Synchrotron'Roof'PVsQ(2)'Inv(13)'VAR,PVs Quadrant #2 - Solar Edge Inverter 13 - Reactive Power (Scaled),SV-BM-SRPV-02:INV13:VAR
+85102,Solar Panel Interface 02,2,302,Synchrotron'Roof'PVsQ(2)'Inv(13)'Hz,PVs Quadrant #2 - Solar Edge Inverter 13 - Frequency (Scaled),SV-BM-SRPV-02:INV13:HZ
+85102,Solar Panel Interface 02,2,325,Synchrotron'Roof'PVsQ(2)'Inv(14)'L3Amps,PVs Quadrant #2 - Solar Edge Inverter 14 - Line Current 3 (Scaled),SV-BM-SRPV-02:INV14:L3AMPS
+85102,Solar Panel Interface 02,2,326,Synchrotron'Roof'PVsQ(2)'Inv(14)'L1Amps,PVs Quadrant #2 - Solar Edge Inverter 14 - Line Current 1 (Scaled),SV-BM-SRPV-02:INV14:L1AMPS
+85102,Solar Panel Interface 02,2,327,Synchrotron'Roof'PVsQ(2)'Inv(14)'L2Amps,PVs Quadrant #2 - Solar Edge Inverter 14 - Line Current 2 (Scaled),SV-BM-SRPV-02:INV14:L2AMPS
+85102,Solar Panel Interface 02,2,328,Synchrotron'Roof'PVsQ(2)'Inv(14)'Line1V,PVs Quadrant #2 - Solar Edge Inverter 14 - Line 1 Voltage (Scaled),SV-BM-SRPV-02:INV14:LINE1V
+85102,Solar Panel Interface 02,2,329,Synchrotron'Roof'PVsQ(2)'Inv(14)'Line3V,PVs Quadrant #2 - Solar Edge Inverter 14 - Line 3 Voltage (Scaled),SV-BM-SRPV-02:INV14:LINE3V
+85102,Solar Panel Interface 02,2,330,Synchrotron'Roof'PVsQ(2)'Inv(14)'Line2V,PVs Quadrant #2 - Solar Edge Inverter 14 - Line 2 Voltage (Scaled),SV-BM-SRPV-02:INV14:LINE2V
+85102,Solar Panel Interface 02,2,331,Synchrotron'Roof'PVsQ(2)'Inv(14)'TotalKWh,PVs Quadrant #2 - Solar Edge Inverter 14 - Total Energy (Scaled),SV-BM-SRPV-02:INV14:TOTALKWH
+85102,Solar Panel Interface 02,2,332,Synchrotron'Roof'PVsQ(2)'Inv(14)'InstPower,PVs Quadrant #2 - Solar Edge Inverter 14 - Instantaneous Power (Scaled),SV-BM-SRPV-02:INV14:INSTPOWER
+85102,Solar Panel Interface 02,2,333,Synchrotron'Roof'PVsQ(2)'Inv(14)'VA,PVs Quadrant #2 - Solar Edge Inverter 14 - Apparent Power (Scaled),SV-BM-SRPV-02:INV14:VA
+85102,Solar Panel Interface 02,2,334,Synchrotron'Roof'PVsQ(2)'Inv(14)'VAR,PVs Quadrant #2 - Solar Edge Inverter 14 - Reactive Power (Scaled),SV-BM-SRPV-02:INV14:VAR
+85102,Solar Panel Interface 02,2,335,Synchrotron'Roof'PVsQ(2)'Inv(14)'Hz,PVs Quadrant #2 - Solar Edge Inverter 14 - Frequency (Scaled),SV-BM-SRPV-02:INV14:HZ
+85102,Solar Panel Interface 02,2,358,Synchrotron'Roof'PVsQ(2)'TotMWh,PVs Quadrant #2 - Total Energy for Quadrant 2 (Calc),SV-BM-SRPV-02:TOTMWH
+85102,Solar Panel Interface 02,2,360,Synchrotron'Roof'PVsQ(2)'TotPwr(Q2),PVs Quadrant #2 - Total Power for Quadrant 2 (Calc),SV-BM-SRPV-02:TOTPWRQ2
 85103,Solar Panel Interface 03,0,18,Synchrotron'Roof'PVsQ(3)'Inv(16)'OpState,Operating State Raw,SV-BM-SRPV-03:INV16:OPSTATE
-85103,Solar Panel Interface 03,0,37,Synchrotron'Roof'PVsQ(3)'Inv(21)'OpState,Operating state Raw,SV-BM-SRPV-03:INV21:OPSTATE
-85103,Solar Panel Interface 03,0,56,Synchrotron'Roof'PVsQ(3)'Inv(22)'OpState,Operating state Raw,SV-BM-SRPV-03:INV22:OPSTATE
-85103,Solar Panel Interface 03,0,75,Synchrotron'Roof'PVsQ(3)'Inv(20)'OpState,Operating state Raw,SV-BM-SRPV-03:INV20:OPSTATE
-85103,Solar Panel Interface 03,0,99,Synchrotron'Roof'PVsQ(3)'Inv(15)'OpState,Operating State Raw,SV-BM-SRPV-03:INV15:OPSTATE
-85103,Solar Panel Interface 03,0,119,Synchrotron'Roof'PVsQ(3)'Inv(17)'OpState,Operating state Raw,SV-BM-SRPV-03:INV17:OPSTATE
-85103,Solar Panel Interface 03,0,139,Synchrotron'Roof'PVsQ(3)'Inv(19)'OpState,Operating state Raw,SV-BM-SRPV-03:INV19:OPSTATE
-85103,Solar Panel Interface 03,0,159,Synchrotron'Roof'PVsQ(3)'Inv(18)'OpState,Operating state Raw,SV-BM-SRPV-03:INV18:OPSTATE
+85103,Solar Panel Interface 03,0,37,Synchrotron'Roof'PVsQ(3)'Inv(21)'OpState,Operating State Raw,SV-BM-SRPV-03:INV21:OPSTATE
+85103,Solar Panel Interface 03,0,75,Synchrotron'Roof'PVsQ(3)'Inv(20)'OpState,Operating State Raw,SV-BM-SRPV-03:INV20:OPSTATE
+85103,Solar Panel Interface 03,0,119,Synchrotron'Roof'PVsQ(3)'Inv(17)'OpState,Operating State Raw,SV-BM-SRPV-03:INV17:OPSTATE
+85103,Solar Panel Interface 03,0,159,Synchrotron'Roof'PVsQ(3)'Inv(18)'OpState,Operating State Raw,SV-BM-SRPV-03:INV18:OPSTATE
 85103,Solar Panel Interface 03,2,149,Synchrotron'Roof'PVsQ(3)'Inv(15)'L3Amps,Line Current 3 (Scaled),SV-BM-SRPV-03:INV15:L3AMPS
 85103,Solar Panel Interface 03,2,150,Synchrotron'Roof'PVsQ(3)'Inv(15)'L1Amps,Line Current 1 (Scaled),SV-BM-SRPV-03:INV15:L1AMPS
 85103,Solar Panel Interface 03,2,151,Synchrotron'Roof'PVsQ(3)'Inv(15)'L2Amps,Line Current 2 (Scaled),SV-BM-SRPV-03:INV15:L2AMPS
@@ -613,16 +622,10 @@ Device,Device description,type,inst,Object BACnet name,Object description,EPICS 
 85103,Solar Panel Interface 03,2,355,Synchrotron'Roof'PVsQ(3)'Inv(22)'VA,Apparent Power (Scaled),SV-BM-SRPV-03:INV22:VA
 85103,Solar Panel Interface 03,2,356,Synchrotron'Roof'PVsQ(3)'Inv(22)'VAR,Reactive Power (Scaled),SV-BM-SRPV-03:INV22:VAR
 85103,Solar Panel Interface 03,2,357,Synchrotron'Roof'PVsQ(3)'Inv(22)'Hz,Frequency (Scaled),SV-BM-SRPV-03:INV22:HZ
-85103,Solar Panel Interface 03,2,358,Synchrotron'Roof'PVsQ(3)'TotMWh,Total Cumulative Energy,SV-BM-SRPV-03:TOTMWH
-85103,Solar Panel Interface 03,2,359,Synchrotron'Roof'PVsQ(3)'TotKW,Total Instantaneous Power,SV-BM-SRPV-03:TOTKW
-85104,Solar Panel Interface 04,0,199,Synchrotron'Roof'PVsQ(4)'Inv(23)'OpStateRaw,Operating State Raw,SV-BM-SRPV-04:INV23:OPSTATERAW
-85104,Solar Panel Interface 04,0,339,Synchrotron'Roof'PVsQ(4)'Inv(24)'OpStateRaw,Operating State Raw,SV-BM-SRPV-04:INV24:OPSTATERAW
-85104,Solar Panel Interface 04,0,359,Synchrotron'Roof'PVsQ(4)'Inv(25)'OpStateRaw,Operating State Raw,SV-BM-SRPV-04:INV25:OPSTATERAW
-85104,Solar Panel Interface 04,0,379,Synchrotron'Roof'PVsQ(4)'Inv(26)'OpStateRaw,Operating State Raw,SV-BM-SRPV-04:INV26:OPSTATERAW
-85104,Solar Panel Interface 04,0,399,Synchrotron'Roof'PVsQ(4)'Inv(27)'OpStateRaw,Operating State Raw,SV-BM-SRPV-04:INV27:OPSTATERAW
-85104,Solar Panel Interface 04,0,419,Synchrotron'Roof'PVsQ(4)'Inv(28)'OpStateRaw,Operating State Raw,SV-BM-SRPV-04:INV28:OPSTATERAW
-85104,Solar Panel Interface 04,2,358,Synchrotron'Roof'PVsQ(4)'TotMWh,Total Cumultaive Energy,SV-BM-SRPV-04:TOTMWH
-85104,Solar Panel Interface 04,2,359,Synchrotron'Roof'PVsQ(4)'KW,Total Instantaneous Power,SV-BM-SRPV-04:KW
+85103,Solar Panel Interface 03,2,358,Synchrotron'Roof'PVsQ(3)'TotMWh,Total Energy for Quadrant 3 (Calc),SV-BM-SRPV-03:TOTMWH
+85103,Solar Panel Interface 03,2,359,Synchrotron'Roof'PVsQ(3)'TotKW,Total Power for Quadrant 3(Calc),SV-BM-SRPV-03:TOTKW
+85104,Solar Panel Interface 04,2,358,Synchrotron'Roof'PVsQ(4)'TotMWh,Total Energy for Quadrant 4,SV-BM-SRPV-04:TOTMWH
+85104,Solar Panel Interface 04,2,359,Synchrotron'Roof'PVsQ(4)'KW,Total Power for Quadrant 4 (Calc),SV-BM-SRPV-04:KW
 85104,Solar Panel Interface 04,2,368,Synchrotron'Roof'PVsQ(4)'Inv(23)'L1Amps,Line 1 Current (Scaled),SV-BM-SRPV-04:INV23:L1AMPS
 85104,Solar Panel Interface 04,2,369,Synchrotron'Roof'PVsQ(4)'Inv(23)'L2Amps,Line 2 Current (Scaled),SV-BM-SRPV-04:INV23:L2AMPS
 85104,Solar Panel Interface 04,2,370,Synchrotron'Roof'PVsQ(4)'Inv(23)'L3Amps,Line 3 Current Scaled,SV-BM-SRPV-04:INV23:L3AMPS
