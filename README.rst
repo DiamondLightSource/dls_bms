@@ -1,7 +1,7 @@
 dls_bms
 ===========================
 
-A Python module supporting the auomation of tasks associated
+A Python module supporting the automation of tasks associated
 with the DLS BMS system and its use from EPICS.
 
 The BMS support module implements some automation to support interfacing
