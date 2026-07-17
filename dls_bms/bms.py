@@ -915,7 +915,7 @@ def isPvInMaster(pvName):
 def generatePvNames(args, config, startingDuplicates):
     """
     Point of entry to generation of PV names.
-    Goes through the CSV file and so-ordinates generation of PV names.
+    Goes through the CSV file and co-ordinates generation of PV names.
 
     Args:
         args (`GenPvNameArgs`): a container holding the command line arguments
